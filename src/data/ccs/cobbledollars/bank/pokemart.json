@@ -1,62 +1,1402 @@
-  [
-    {
-      "tag": "minecraft:logs",
-      "price": "10"
-    },
-    {
-      "tag": "cobblemon:apricorns",
-      "price": "10"
-    },
-    {
-      "item": "minecraft:gold_nugget",
-      "price": "500"
-    },
-    {
-      "item": "minecraft:gold_ingot",
-      "price": "4500"
-    },
-    {
-      "item": "minecraft:gold_block",
-      "price": "40500"
-    },
-    {
-      "item": "cobblemon:relic_coin",
-      "price": "500"
-    },
-    {
-      "item": "cobblemon:relic_coin_pouch",
-      "price": "4500"
-    },
-    {
-      "item": "cobblemon:relic_coin_sack",
-      "price": "40500"
-    },
-    {
-      "tag": "cobblemon:tier_1_poke_balls",
-      "price": "1000"
-    },
-    {
-      "tag": "cobblemon:tier_2_poke_balls",
-      "price": "3000"
-    },
-    {
-      "tag": "cobblemon:tier_3_poke_balls",
-      "price": "6000"
-    },
-    {
-      "tag": "cobblemon:potions",
-      "price": "100"
-    },
-    {
-      "tag": "cobblemon:berries",
-      "price": "50"
-    },
-    {
-      "tag": "cobblemon:pokedex",
-      "price": "15000"
-    },
-    {
-      "item": "cobblemon:technical_machine",
-      "price": "10000"
-    }
-  ]
+[
+  {
+    "items": [
+      {
+        "item": "minecraft:gold_nugget"
+      },
+      {
+        "item": "minecraft:emerald"
+      },
+      {
+        "item": "cobblemon:relic_coin"
+      }
+    ],
+    "price": "50"
+  },
+  {
+    "items": [
+      {
+        "item": "minecraft:gold_ingot"
+      },
+      {
+        "item": "minecraft:emerald_block"
+      },
+      {
+        "item": "cobblemon:relic_coin_pouch"
+      }
+    ],
+    "price": "450"
+  },
+  {
+    "items": [
+      {
+        "item": "minecraft:gold_block"
+      },
+      {
+        "item": "cobblemon:relic_coin_sack"
+      }
+    ],
+    "price": "4050"
+  },
+  {
+    "items": [
+      {
+        "item": "cobblemon:black_apricorn"
+      },
+      {
+        "item": "cobblemon:blue_apricorn"
+      },
+      {
+        "item": "cobblemon:green_apricorn"
+      },
+      {
+        "item": "cobblemon:pink_apricorn"
+      },
+      {
+        "item": "cobblemon:red_apricorn"
+      },
+      {
+        "item": "cobblemon:white_apricorn"
+      },
+      {
+        "item": "cobblemon:yellow_apricorn"
+      },
+      {
+        "item": "cobblemon:aprijuice_red"
+      },
+      {
+        "item": "cobblemon:aprijuice_yellow"
+      },
+      {
+        "item": "cobblemon:aprijuice_green"
+      },
+      {
+        "item": "cobblemon:aprijuice_blue"
+      },
+      {
+        "item": "cobblemon:aprijuice_pink"
+      },
+      {
+        "item": "cobblemon:aprijuice_black"
+      },
+      {
+        "item": "cobblemon:aprijuice_white"
+      }
+    ],
+    "price": "10"
+  },
+  {
+    "items": [
+      {
+        "item": "cobblemon:poke_ball"
+      },
+      {
+        "item": "cobblemon:citrine_ball"
+      },
+      {
+        "item": "cobblemon:verdant_ball"
+      },
+      {
+        "item": "cobblemon:azure_ball"
+      },
+      {
+        "item": "cobblemon:roseate_ball"
+      },
+      {
+        "item": "cobblemon:slate_ball"
+      },
+      {
+        "item": "cobblemon:premier_ball"
+      },
+      {
+        "item": "cobblemon:safari_ball"
+      },
+      {
+        "item": "cobblemon:heal_ball"
+      },
+      {
+        "item": "cobblemon:ancient_poke_ball"
+      },
+      {
+        "item": "cobblemon:ancient_citrine_ball"
+      },
+      {
+        "item": "cobblemon:ancient_verdant_ball"
+      },
+      {
+        "item": "cobblemon:ancient_azure_ball"
+      },
+      {
+        "item": "cobblemon:ancient_roseate_ball"
+      },
+      {
+        "item": "cobblemon:ancient_slate_ball"
+      },
+      {
+        "item": "cobblemon:ancient_ivory_ball"
+      },
+      {
+        "item": "cobblemon:ancient_feather_ball"
+      },
+      {
+        "item": "cobblemon:ancient_heavy_ball"
+      }
+    ],
+    "price": "100"
+  },
+  {
+    "items": [
+      {
+        "item": "cobblemon:great_ball"
+      },
+      {
+        "item": "cobblemon:fast_ball"
+      },
+      {
+        "item": "cobblemon:level_ball"
+      },
+      {
+        "item": "cobblemon:lure_ball"
+      },
+      {
+        "item": "cobblemon:heavy_ball"
+      },
+      {
+        "item": "cobblemon:friend_ball"
+      },
+      {
+        "item": "cobblemon:moon_ball"
+      },
+      {
+        "item": "cobblemon:sport_ball"
+      },
+      {
+        "item": "cobblemon:park_ball"
+      },
+      {
+        "item": "cobblemon:net_ball"
+      },
+      {
+        "item": "cobblemon:dive_ball"
+      },
+      {
+        "item": "cobblemon:nest_ball"
+      },
+      {
+        "item": "cobblemon:ancient_great_ball"
+      },
+      {
+        "item": "cobblemon:ancient_wing_ball"
+      },
+      {
+        "item": "cobblemon:ancient_leaden_ball"
+      }
+    ],
+    "price": "300"
+  },
+  {
+    "items": [
+      {
+        "item": "cobblemon:ultra_ball"
+      },
+      {
+        "item": "cobblemon:love_ball"
+      },
+      {
+        "item": "cobblemon:repeat_ball"
+      },
+      {
+        "item": "cobblemon:timer_ball"
+      },
+      {
+        "item": "cobblemon:luxury_ball"
+      },
+      {
+        "item": "cobblemon:dusk_ball"
+      },
+      {
+        "item": "cobblemon:quick_ball"
+      },
+      {
+        "item": "cobblemon:ancient_ultra_ball"
+      },
+      {
+        "item": "cobblemon:ancient_jet_ball"
+      },
+      {
+        "item": "cobblemon:ancient_gigaton_ball"
+      }
+    ],
+    "price": "600"
+  },
+  {
+    "item": "cobblemon:potion",
+    "price": "150"
+  },
+  {
+    "item": "cobblemon:super_potion",
+    "price": "350"
+  },
+  {
+    "item": "cobblemon:hyper_potion",
+    "price": "600"
+  },
+  {
+    "item": "cobblemon:revive",
+    "price": "750"
+  },
+  {
+    "item": "cobblemon:max_revive",
+    "price": "2000"
+  },
+  {
+    "item": "cobblemon:max_potion",
+    "price": "1250"
+  },
+  {
+    "item": "cobblemon:ether",
+    "price": "600"
+  },
+  {
+    "item": "cobblemon:max_ether",
+    "price": "1000"
+  },
+  {
+    "item": "cobblemon:elixir",
+    "price": "1500"
+  },
+  {
+    "item": "cobblemon:max_elixir",
+    "price": "2250"
+  },
+  {
+    "item": "cobblemon:full_restore",
+    "price": "1500"
+  },
+  {
+    "item": "cobblemon:antidote",
+    "price": "100"
+  },
+  {
+    "item": "cobblemon:paralyze_heal",
+    "price": "100"
+  },
+  {
+    "items": [
+      {
+        "item": "cobblemon:awakening"
+      },
+      {
+        "item": "cobblemon:burn_heal"
+      },
+      {
+        "item": "cobblemon:ice_heal"
+      }
+    ],
+    "price": "125"
+  },
+  {
+    "item": "cobblemon:full_heal",
+    "price": "300"
+  },
+  {
+    "items": [
+      {
+        "item": "cobblemon:jaboca_berry"
+      },
+      {
+        "item": "cobblemon:rowap_berry"
+      },
+      {
+        "item": "cobblemon:babiri_berry"
+      },
+      {
+        "item": "cobblemon:charti_berry"
+      },
+      {
+        "item": "cobblemon:chilan_berry"
+      },
+      {
+        "item": "cobblemon:chople_berry"
+      },
+      {
+        "item": "cobblemon:coba_berry"
+      },
+      {
+        "item": "cobblemon:colbur_berry"
+      },
+      {
+        "item": "cobblemon:haban_berry"
+      },
+      {
+        "item": "cobblemon:kasib_berry"
+      },
+      {
+        "item": "cobblemon:kebia_berry"
+      },
+      {
+        "item": "cobblemon:occa_berry"
+      },
+      {
+        "item": "cobblemon:passho_berry"
+      },
+      {
+        "item": "cobblemon:payapa_berry"
+      },
+      {
+        "item": "cobblemon:rindo_berry"
+      },
+      {
+        "item": "cobblemon:roseli_berry"
+      },
+      {
+        "item": "cobblemon:shuca_berry"
+      },
+      {
+        "item": "cobblemon:tanga_berry"
+      },
+      {
+        "item": "cobblemon:wacan_berry"
+      },
+      {
+        "item": "cobblemon:yache_berry"
+      },
+      {
+        "item": "cobblemon:razz_berry"
+      },
+      {
+        "item": "cobblemon:bluk_berry"
+      },
+      {
+        "item": "cobblemon:nanab_berry"
+      },
+      {
+        "item": "cobblemon:wepear_berry"
+      },
+      {
+        "item": "cobblemon:pinap_berry"
+      },
+      {
+        "item": "cobblemon:cornn_berry"
+      },
+      {
+        "item": "cobblemon:magost_berry"
+      },
+      {
+        "item": "cobblemon:rabuta_berry"
+      },
+      {
+        "item": "cobblemon:nomel_berry"
+      },
+      {
+        "item": "cobblemon:pomeg_berry"
+      },
+      {
+        "item": "cobblemon:kelpsy_berry"
+      },
+      {
+        "item": "cobblemon:qualot_berry"
+      },
+      {
+        "item": "cobblemon:hondew_berry"
+      },
+      {
+        "item": "cobblemon:grepa_berry"
+      },
+      {
+        "item": "cobblemon:tamato_berry"
+      },
+      {
+        "item": "cobblemon:spelon_berry"
+      },
+      {
+        "item": "cobblemon:pamtre_berry"
+      },
+      {
+        "item": "cobblemon:watmel_berry"
+      },
+      {
+        "item": "cobblemon:durin_berry"
+      },
+      {
+        "item": "cobblemon:belue_berry"
+      },
+      {
+        "item": "cobblemon:hopo_berry"
+      },
+      {
+        "item": "cobblemon:oran_berry"
+      },
+      {
+        "item": "cobblemon:sitrus_berry"
+      },
+      {
+        "item": "cobblemon:enigma_berry"
+      }
+    ],
+    "price": "50"
+  },
+  {
+    "items": [
+      {
+        "item": "cobblemon:cheri_berry"
+      },
+      {
+        "item": "cobblemon:chesto_berry"
+      },
+      {
+        "item": "cobblemon:pecha_berry"
+      },
+      {
+        "item": "cobblemon:rawst_berry"
+      },
+      {
+        "item": "cobblemon:aspear_berry"
+      },
+      {
+        "item": "cobblemon:persim_berry"
+      },
+      {
+        "item": "cobblemon:lum_berry"
+      },
+      {
+        "item": "cobblemon:touga_berry"
+      },
+      {
+        "item": "cobblemon:eggant_berry"
+      }
+    ],
+    "price": "10"
+  },
+  {
+    "items": [
+      {
+        "item": "cobblemon:leppa_berry"
+      },
+      {
+        "item": "cobblemon:hopo_berry"
+      }
+    ],
+    "price": "20"
+  },
+  {
+    "items": [
+      {
+        "item": "cobblemon:pomeg_berry"
+      },
+      {
+        "item": "cobblemon:kelpsy_berry"
+      },
+      {
+        "item": "cobblemon:qualot_berry"
+      },
+      {
+        "item": "cobblemon:hondew_berry"
+      },
+      {
+        "item": "cobblemon:grepa_berry"
+      },
+      {
+        "item": "cobblemon:tamato_berry"
+      },
+      {
+        "item": "cobblemon:kee_berry"
+      },
+      {
+        "item": "cobblemon:maranga_berry"
+      },
+      {
+        "item": "cobblemon:liechi_berry"
+      },
+      {
+        "item": "cobblemon:ganlon_berry"
+      },
+      {
+        "item": "cobblemon:salac_berry"
+      },
+      {
+        "item": "cobblemon:petaya_berry"
+      },
+      {
+        "item": "cobblemon:apicot_berry"
+      },
+      {
+        "item": "cobblemon:lansat_berry"
+      },
+      {
+        "item": "cobblemon:starf_berry"
+      },
+      {
+        "item": "cobblemon:micle_berry"
+      },
+      {
+        "item": "cobblemon:custap_berry"
+      }
+    ],
+    "price": "50"
+  },
+  {
+    "items": [
+      {
+        "item": "cobblemon:campfire_pot_black"
+      },
+      {
+        "item": "cobblemon:campfire_pot_blue"
+      },
+      {
+        "item": "cobblemon:campfire_pot_green"
+      },
+      {
+        "item": "cobblemon:campfire_pot_pink"
+      },
+      {
+        "item": "cobblemon:campfire_pot_red"
+      },
+      {
+        "item": "cobblemon:campfire_pot_white"
+      },
+      {
+        "item": "cobblemon:campfire_pot_yellow"
+      },
+      {
+        "item": "cobblemon:healing_machine"
+      },
+      {
+        "item": "cobblemon:pc"
+      },
+      {
+        "item": "cobblemon:pasture"
+      },
+      {
+        "item": "cobblemon:restoration_tank"
+      },
+      {
+        "item": "cobblemon:monitor"
+      },
+      {
+        "item": "cobblemon:damaged_monitor"
+      },
+      {
+        "item": "cobblemon:fossil_analyzer"
+      },
+      {
+        "item": "cobblemon:tm_machine"
+      },
+      {
+        "item": "cobblemon:poke_rod"
+      },
+      {
+        "item": "cobblemon:slate_rod"
+      },
+      {
+        "item": "cobblemon:azure_rod"
+      },
+      {
+        "item": "cobblemon:verdant_rod"
+      },
+      {
+        "item": "cobblemon:roseate_rod"
+      },
+      {
+        "item": "cobblemon:citrine_rod"
+      },
+      {
+        "item": "cobblemon:great_rod"
+      },
+      {
+        "item": "cobblemon:ultra_rod"
+      },
+      {
+        "item": "cobblemon:master_rod"
+      },
+      {
+        "item": "cobblemon:safari_rod"
+      },
+      {
+        "item": "cobblemon:fast_rod"
+      },
+      {
+        "item": "cobblemon:level_rod"
+      },
+      {
+        "item": "cobblemon:lure_rod"
+      },
+      {
+        "item": "cobblemon:heavy_rod"
+      },
+      {
+        "item": "cobblemon:love_rod"
+      },
+      {
+        "item": "cobblemon:friend_rod"
+      },
+      {
+        "item": "cobblemon:moon_rod"
+      },
+      {
+        "item": "cobblemon:sport_rod"
+      },
+      {
+        "item": "cobblemon:net_rod"
+      },
+      {
+        "item": "cobblemon:dive_rod"
+      },
+      {
+        "item": "cobblemon:nest_rod"
+      },
+      {
+        "item": "cobblemon:repeat_rod"
+      },
+      {
+        "item": "cobblemon:timer_rod"
+      },
+      {
+        "item": "cobblemon:luxury_rod"
+      },
+      {
+        "item": "cobblemon:premier_rod"
+      },
+      {
+        "item": "cobblemon:dusk_rod"
+      },
+      {
+        "item": "cobblemon:heal_rod"
+      },
+      {
+        "item": "cobblemon:quick_rod"
+      },
+      {
+        "item": "cobblemon:cherish_rod"
+      },
+      {
+        "item": "cobblemon:park_rod"
+      },
+      {
+        "item": "cobblemon:dream_rod"
+      },
+      {
+        "item": "cobblemon:beast_rod"
+      },
+      {
+        "item": "cobblemon:ancient_poke_rod"
+      },
+      {
+        "item": "cobblemon:ancient_slate_rod"
+      },
+      {
+        "item": "cobblemon:ancient_azure_rod"
+      },
+      {
+        "item": "cobblemon:ancient_verdant_rod"
+      },
+      {
+        "item": "cobblemon:ancient_roseate_rod"
+      },
+      {
+        "item": "cobblemon:ancient_citrine_rod"
+      },
+      {
+        "item": "cobblemon:ancient_ivory_rod"
+      },
+      {
+        "item": "cobblemon:ancient_great_rod"
+      },
+      {
+        "item": "cobblemon:ancient_ultra_rod"
+      },
+      {
+        "item": "cobblemon:ancient_feather_rod"
+      },
+      {
+        "item": "cobblemon:ancient_wing_rod"
+      },
+      {
+        "item": "cobblemon:ancient_jet_rod"
+      },
+      {
+        "item": "cobblemon:ancient_heavy_rod"
+      },
+      {
+        "item": "cobblemon:ancient_leaden_rod"
+      },
+      {
+        "item": "cobblemon:ancient_gigaton_rod"
+      },
+      {
+        "item": "cobblemon:ancient_origin_rod"
+      }
+    ],
+    "price": "50"
+  },
+  {
+    "items": [
+      {
+        "item": "cobblemon:normal_gem"
+      },
+      {
+        "item": "cobblemon:fire_gem"
+      },
+      {
+        "item": "cobblemon:water_gem"
+      },
+      {
+        "item": "cobblemon:grass_gem"
+      },
+      {
+        "item": "cobblemon:electric_gem"
+      },
+      {
+        "item": "cobblemon:rock_gem"
+      },
+      {
+        "item": "cobblemon:ground_gem"
+      },
+      {
+        "item": "cobblemon:bug_gem"
+      },
+      {
+        "item": "cobblemon:poison_gem"
+      },
+      {
+        "item": "cobblemon:ghost_gem"
+      },
+      {
+        "item": "cobblemon:psychic_gem"
+      },
+      {
+        "item": "cobblemon:dark_gem"
+      },
+      {
+        "item": "cobblemon:fairy_gem"
+      },
+      {
+        "item": "cobblemon:dragon_gem"
+      },
+      {
+        "item": "cobblemon:ice_gem"
+      },
+      {
+        "item": "cobblemon:fighting_gem"
+      },
+      {
+        "item": "cobblemon:flying_gem"
+      },
+      {
+        "item": "cobblemon:steel_gem"
+      },
+      {
+        "item": "cobblemon:electric_seed"
+      },
+      {
+        "item": "cobblemon:grassy_seed"
+      },
+      {
+        "item": "cobblemon:misty_seed"
+      },
+      {
+        "item": "cobblemon:psychic_seed"
+      }
+    ],
+    "price": "100"
+  },
+  {
+    "items": [
+      {
+        "item": "cobblemon:ability_shield"
+      },
+      {
+        "item": "cobblemon:absorb_bulb"
+      },
+      {
+        "item": "cobblemon:air_balloon"
+      },
+      {
+        "item": "cobblemon:assault_vest"
+      },
+      {
+        "item": "cobblemon:big_root"
+      },
+      {
+        "item": "cobblemon:binding_band"
+      },
+      {
+        "item": "cobblemon:black_belt"
+      },
+      {
+        "item": "cobblemon:black_glasses"
+      },
+      {
+        "item": "cobblemon:black_sludge"
+      },
+      {
+        "item": "cobblemon:blunder_policy"
+      },
+      {
+        "item": "cobblemon:bright_powder"
+      },
+      {
+        "item": "cobblemon:cell_battery"
+      },
+      {
+        "item": "cobblemon:charcoal_stick"
+      },
+      {
+        "item": "cobblemon:choice_band"
+      },
+      {
+        "item": "cobblemon:choice_scarf"
+      },
+      {
+        "item": "cobblemon:choice_specs"
+      },
+      {
+        "item": "cobblemon:cleanse_tag"
+      },
+      {
+        "item": "cobblemon:clear_amulet"
+      },
+      {
+        "item": "cobblemon:covert_cloak"
+      },
+      {
+        "item": "cobblemon:damp_rock"
+      },
+      {
+        "item": "cobblemon:destiny_knot"
+      },
+      {
+        "item": "cobblemon:deep_sea_scale"
+      },
+      {
+        "item": "cobblemon:deep_sea_tooth"
+      },
+      {
+        "item": "cobblemon:dragon_fang"
+      },
+      {
+        "item": "cobblemon:eject_button"
+      },
+      {
+        "item": "cobblemon:eject_pack"
+      },
+      {
+        "item": "cobblemon:everstone"
+      },
+      {
+        "item": "cobblemon:eviolite"
+      },
+      {
+        "item": "cobblemon:exp_share"
+      },
+      {
+        "item": "cobblemon:expert_belt"
+      },
+      {
+        "item": "cobblemon:fairy_feather"
+      },
+      {
+        "item": "cobblemon:flame_orb"
+      },
+      {
+        "item": "cobblemon:float_stone"
+      },
+      {
+        "item": "cobblemon:focus_band"
+      },
+      {
+        "item": "cobblemon:focus_sash"
+      },
+      {
+        "item": "cobblemon:grip_claw"
+      },
+      {
+        "item": "cobblemon:hard_stone"
+      },
+      {
+        "item": "cobblemon:heat_rock"
+      },
+      {
+        "item": "cobblemon:heavy_duty_boots"
+      },
+      {
+        "item": "cobblemon:icy_rock"
+      },
+      {
+        "item": "cobblemon:iron_ball"
+      },
+      {
+        "item": "cobblemon:kings_rock"
+      },
+      {
+        "item": "cobblemon:lagging_tail"
+      },
+      {
+        "item": "cobblemon:leftovers"
+      },
+      {
+        "item": "cobblemon:life_orb"
+      },
+      {
+        "item": "cobblemon:light_ball"
+      },
+      {
+        "item": "cobblemon:light_clay"
+      },
+      {
+        "item": "cobblemon:loaded_dice"
+      },
+      {
+        "item": "cobblemon:lucky_egg"
+      },
+      {
+        "item": "cobblemon:luminous_moss"
+      },
+      {
+        "item": "cobblemon:magnet"
+      },
+      {
+        "item": "cobblemon:medicinal_leek"
+      },
+      {
+        "item": "cobblemon:mental_herb"
+      },
+      {
+        "item": "cobblemon:metal_powder"
+      },
+      {
+        "item": "cobblemon:metal_coat"
+      },
+      {
+        "item": "cobblemon:metronome"
+      },
+      {
+        "item": "cobblemon:miracle_seed"
+      },
+      {
+        "item": "cobblemon:mirror_herb"
+      },
+      {
+        "item": "cobblemon:muscle_band"
+      },
+      {
+        "item": "cobblemon:mystic_water"
+      },
+      {
+        "item": "cobblemon:never_melt_ice"
+      },
+      {
+        "item": "cobblemon:poison_barb"
+      },
+      {
+        "item": "cobblemon:power_anklet"
+      },
+      {
+        "item": "cobblemon:power_band"
+      },
+      {
+        "item": "cobblemon:power_belt"
+      },
+      {
+        "item": "cobblemon:power_bracer"
+      },
+      {
+        "item": "cobblemon:power_herb"
+      },
+      {
+        "item": "cobblemon:power_lens"
+      },
+      {
+        "item": "cobblemon:power_weight"
+      },
+      {
+        "item": "cobblemon:protective_pads"
+      },
+      {
+        "item": "cobblemon:punching_glove"
+      },
+      {
+        "item": "cobblemon:quick_claw"
+      },
+      {
+        "item": "cobblemon:quick_powder"
+      },
+      {
+        "item": "cobblemon:razor_claw"
+      },
+      {
+        "item": "cobblemon:razor_fang"
+      },
+      {
+        "item": "cobblemon:red_card"
+      },
+      {
+        "item": "cobblemon:ring_target"
+      },
+      {
+        "item": "cobblemon:rocky_helmet"
+      },
+      {
+        "item": "cobblemon:room_service"
+      },
+      {
+        "item": "cobblemon:safety_goggles"
+      },
+      {
+        "item": "cobblemon:scope_lens"
+      },
+      {
+        "item": "cobblemon:sharp_beak"
+      },
+      {
+        "item": "cobblemon:shed_shell"
+      },
+      {
+        "item": "cobblemon:shell_bell"
+      },
+      {
+        "item": "cobblemon:silk_scarf"
+      },
+      {
+        "item": "cobblemon:silver_powder"
+      },
+      {
+        "item": "cobblemon:smoke_ball"
+      },
+      {
+        "item": "cobblemon:smooth_rock"
+      },
+      {
+        "item": "cobblemon:soft_sand"
+      },
+      {
+        "item": "cobblemon:soothe_bell"
+      },
+      {
+        "item": "cobblemon:spell_tag"
+      },
+      {
+        "item": "cobblemon:sticky_barb"
+      },
+      {
+        "item": "cobblemon:terrain_extender"
+      },
+      {
+        "item": "cobblemon:throat_spray"
+      },
+      {
+        "item": "cobblemon:toxic_orb"
+      },
+      {
+        "item": "cobblemon:twisted_spoon"
+      },
+      {
+        "item": "cobblemon:utility_umbrella"
+      },
+      {
+        "item": "cobblemon:weakness_policy"
+      },
+      {
+        "item": "cobblemon:white_herb"
+      },
+      {
+        "item": "cobblemon:wide_lens"
+      },
+      {
+        "item": "cobblemon:wise_glasses"
+      },
+      {
+        "item": "cobblemon:zoom_lens"
+      },
+      {
+        "item": "minecraft:bone"
+      },
+      {
+        "item": "minecraft:snowball"
+      },
+      {
+        "item": "cobblemon:helix_fossil"
+      },
+      {
+        "item": "cobblemon:dome_fossil"
+      },
+      {
+        "item": "cobblemon:old_amber_fossil"
+      },
+      {
+        "item": "cobblemon:root_fossil"
+      },
+      {
+        "item": "cobblemon:claw_fossil"
+      },
+      {
+        "item": "cobblemon:skull_fossil"
+      },
+      {
+        "item": "cobblemon:armor_fossil"
+      },
+      {
+        "item": "cobblemon:cover_fossil"
+      },
+      {
+        "item": "cobblemon:plume_fossil"
+      },
+      {
+        "item": "cobblemon:jaw_fossil"
+      },
+      {
+        "item": "cobblemon:sail_fossil"
+      },
+      {
+        "item": "cobblemon:fossilized_bird"
+      },
+      {
+        "item": "cobblemon:fossilized_fish"
+      },
+      {
+        "item": "cobblemon:fossilized_drake"
+      },
+      {
+        "item": "cobblemon:fossilized_dino"
+      }
+    ],
+    "price": "500"
+  },
+  {
+    "items": [
+      {
+        "item": "cobblemon:pokedex_red"
+      },
+      {
+        "item": "cobblemon:pokedex_green"
+      },
+      {
+        "item": "cobblemon:pokedex_blue"
+      },
+      {
+        "item": "cobblemon:pokedex_yellow"
+      },
+      {
+        "item": "cobblemon:pokedex_pink"
+      },
+      {
+        "item": "cobblemon:pokedex_black"
+      },
+      {
+        "item": "cobblemon:pokedex_white"
+      }
+    ],
+    "price": "1500"
+  },
+  {
+    "item": "cobblemon:technical_machine",
+    "price": "500"
+  },
+  {
+    "items": [
+      {
+        "item": "cobblemon:hp_up"
+      },
+      {
+        "item": "cobblemon:protein"
+      },
+      {
+        "item": "cobblemon:iron"
+      },
+      {
+        "item": "cobblemon:calcium"
+      },
+      {
+        "item": "cobblemon:zinc"
+      },
+      {
+        "item": "cobblemon:carbos"
+      },
+      {
+        "item": "cobblemon:pp_up"
+      },
+      {
+        "item": "cobblemon:pp_max"
+      }
+    ],
+    "price": "4500"
+  },
+  {
+    "items": [
+      {
+        "item": "cobblemon:dawn_stone"
+      },
+      {
+        "item": "cobblemon:dusk_stone"
+      },
+      {
+        "item": "cobblemon:fire_stone"
+      },
+      {
+        "item": "cobblemon:ice_stone"
+      },
+      {
+        "item": "cobblemon:leaf_stone"
+      },
+      {
+        "item": "cobblemon:moon_stone"
+      },
+      {
+        "item": "cobblemon:shiny_stone"
+      },
+      {
+        "item": "cobblemon:sun_stone"
+      },
+      {
+        "item": "cobblemon:thunder_stone"
+      },
+      {
+        "item": "cobblemon:water_stone"
+      },
+      {
+        "item": "cobblemon:link_cable"
+      },
+      {
+        "item": "cobblemon:dragon_scale"
+      },
+      {
+        "item": "cobblemon:kings_rock"
+      },
+      {
+        "item": "cobblemon:metal_coat"
+      },
+      {
+        "item": "cobblemon:upgrade"
+      },
+      {
+        "item": "cobblemon:dubious_disc"
+      },
+      {
+        "item": "cobblemon:deep_sea_scale"
+      },
+      {
+        "item": "cobblemon:deep_sea_tooth"
+      },
+      {
+        "item": "cobblemon:electirizer"
+      },
+      {
+        "item": "cobblemon:magmarizer"
+      },
+      {
+        "item": "cobblemon:oval_stone"
+      },
+      {
+        "item": "cobblemon:protector"
+      },
+      {
+        "item": "cobblemon:reaper_cloth"
+      },
+      {
+        "item": "cobblemon:prism_scale"
+      },
+      {
+        "item": "cobblemon:sachet"
+      },
+      {
+        "item": "cobblemon:whipped_dream"
+      },
+      {
+        "item": "cobblemon:strawberry_sweet"
+      },
+      {
+        "item": "cobblemon:love_sweet"
+      },
+      {
+        "item": "cobblemon:berry_sweet"
+      },
+      {
+        "item": "cobblemon:clover_sweet"
+      },
+      {
+        "item": "cobblemon:flower_sweet"
+      },
+      {
+        "item": "cobblemon:star_sweet"
+      },
+      {
+        "item": "cobblemon:ribbon_sweet"
+      },
+      {
+        "item": "cobblemon:sweet_apple"
+      },
+      {
+        "item": "cobblemon:tart_apple"
+      },
+      {
+        "item": "cobblemon:syrupy_apple"
+      },
+      {
+        "item": "cobblemon:galarica_cuff"
+      },
+      {
+        "item": "cobblemon:galarica_wreath"
+      },
+      {
+        "item": "cobblemon:black_augurite"
+      },
+      {
+        "item": "cobblemon:peat_block"
+      },
+      {
+        "item": "cobblemon:razor_claw"
+      },
+      {
+        "item": "cobblemon:razor_fang"
+      },
+      {
+        "item": "cobblemon:auspicious_armor"
+      },
+      {
+        "item": "cobblemon:malicious_armor"
+      },
+      {
+        "item": "cobblemon:shell_helmet"
+      },
+      {
+        "item": "cobblemon:metal_alloy"
+      },
+      {
+        "item": "cobblemon:scroll_of_darkness"
+      },
+      {
+        "item": "cobblemon:scroll_of_waters"
+      }
+    ],
+    "price": "2500"
+  },
+  {
+    "items": [
+      {
+        "item": "cobblemon:x_attack"
+      },
+      {
+        "item": "cobblemon:x_defence"
+      },
+      {
+        "item": "cobblemon:x_special_attack"
+      },
+      {
+        "item": "cobblemon:x_special_defence"
+      },
+      {
+        "item": "cobblemon:x_speed"
+      },
+      {
+        "item": "cobblemon:x_accuracy"
+      },
+      {
+        "item": "cobblemon:dire_hit"
+      },
+      {
+        "item": "cobblemon:guard_spec"
+      }
+    ],
+    "price": "200"
+  }
+]

@@ -2,7 +2,7 @@
     "enabled": true,
     "spawns": [
         {
-            "id": "lass",
+            "id": "ccs_npc_lass",
             "npc": "ccs:lass",
             "presets": [
                 "ccs:cities"

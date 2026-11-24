@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "min": 5,
+        "max": 10
+      },
+      "entries": [
+        {
+          "type": "loot_table",
+          "weight": 5,
+          "value": "ccs:groups/potions"
+        },
+        {
+          "type": "loot_table",
+          "weight": 5,
+          "value": "ccs:groups/remedies"
+        },
+        {
+          "type": "item",
+          "weight": 5,
+          "name": "minecraft:air"
+        }
+      ]
+    }
+  ]
+}

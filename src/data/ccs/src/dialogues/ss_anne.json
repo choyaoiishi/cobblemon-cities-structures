@@ -1,0 +1,101 @@
+{
+    "1": {
+        "lines": [
+            "The passengers are restless from this long voyage.",
+            "You might be challenged by the more bored ones!"
+        ]
+    },
+    "2": {
+        "lines": [
+            "This ship, she is a luxury liner for Trainers of the world!",
+            "At every port, we hold parties with invited Trainers."
+        ]
+    },
+    "gary": {
+        "lines": [
+            "Bonjour!",
+            "Imagine seeing you here!",
+            "Were you really invited?!",
+            "So how's your Pokédex coming?",
+            "Different kinds are everywhere.",
+            "Crawl around in grassy areas, and look hard for them."
+        ],
+        "battle": [
+            "rival_gary",
+            "Here, let me see what you caught!",
+            "Humph! At least you're raising your Pokémon!",
+            "I heard there was a CUT master on board. But he was just a seasick old man! You should go see him, too. Smell ya!",
+            "30",
+            "ccs:kanto/ss_anne/gary"
+        ]
+    },
+    "3": {
+        "lines": [
+            "Whew!",
+            "Scrubbing decks is hard work!"
+        ]
+    },
+    "4": {
+        "lines": [
+            "Urf... I feel ill...",
+            "I got seasick, so I stepped out to get some air..."
+        ]
+    },
+    "5": {
+        "lines": [
+            "You, mon petit!",
+            "We're busy here!",
+            "Out of the way!"
+        ]
+    },
+    "6": {
+        "lines": [
+            "I'm so busy I'm getting dizzy!",
+            "You have to give me room here!"
+        ]
+    },
+    "7": {
+        "lines": [
+            "Hum-de-hum-de-ho...",
+            "I peel spuds every day!",
+            "Hum-hum..."
+        ]
+    },
+    "8": {
+        "lines": [
+            "Snivel... Sniff...",
+            "I only get to peel onions...",
+            "Snivel..."
+        ]
+    },
+    "9": {
+        "lines": [
+            "Ooargh...",
+            "I feel hideous...",
+            "Urrp! Seasick..."
+        ]
+    },
+    "10": {
+        "lines": [
+            "Waiter, I would like a cherry pie, please!"
+        ]
+    },
+    "11": {
+        "lines": [
+            "You insolent pup!"
+        ],
+        "battle": [
+            "gentleman",
+            "How dare you barge in!",
+            "Humph! You rude child! You have no sense of courtesy!",
+            "I wish to be left alone! Get out!",
+            "30"
+        ]
+    },
+    "12": {
+        "lines": [
+            "I've journeyed far and wide, but in all my travels I've never seen any Pokémon sleep like this!",
+            "It was really something else!"
+        ]
+    }
+}

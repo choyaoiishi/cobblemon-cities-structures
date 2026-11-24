@@ -2,7 +2,7 @@
     "enabled": true,
     "spawns": [
         {
-            "id": "scientist",
+            "id": "ccs_npc_scientist",
             "npc": "ccs:scientist",
             "presets": [
                 "ccs:cities"

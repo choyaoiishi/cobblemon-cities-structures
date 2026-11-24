@@ -2,7 +2,7 @@
     "enabled": true,
     "spawns": [
         {
-            "id": "gentleman",
+            "id": "ccs_npc_gentleman",
             "npc": "ccs:gentleman",
             "presets": [
                 "ccs:cities"

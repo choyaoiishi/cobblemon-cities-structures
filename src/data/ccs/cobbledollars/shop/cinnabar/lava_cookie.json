@@ -4,15 +4,15 @@
     "offers": [
       {
         "item": "cobblemon:lava_cookie",
-        "price": "1000"
+        "price": "100"
       },
       {
         "item": "minecraft:cooked_beef",
-        "price": "1000"
+        "price": "100"
       },
       {
         "item": "minecraft:cooked_chicken",
-        "price": "1000"
+        "price": "100"
       }
     ]
   }

@@ -66,6 +66,7 @@
       "lines": [
         "Humph! You have proven your worth! Here! Take the Soul Badge!"
       ],
+      "escapeAction": "q.dialogue.input();",
       "input": [
         "v.reward_type='tm';",
         "v.reward='toxic';",

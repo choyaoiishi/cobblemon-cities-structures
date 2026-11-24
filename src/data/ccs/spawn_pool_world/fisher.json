@@ -2,7 +2,7 @@
     "enabled": true,
     "spawns": [
         {
-            "id": "fisher",
+            "id": "ccs_npc_fisher",
             "npc": "ccs:fisher",
             "presets": [
                 "ccs:cities"
@@ -12,10 +12,19 @@
             "bucket": "common",
             "weight": 0.005,
             "level": "1",
+            "weightMultiplier": {
+                "multiplier": 20.0,
+                "condition": {
+                    "structures": [
+                        "ccs:ss_anne"
+                    ]
+                }
+            },
             "condition": {
                 "canSeeSky": true,
                 "structures": [
-                    "ccs:cerulean"
+                    "ccs:cerulean",
+                    "ccs:ss_anne"
                 ]
             }
         }

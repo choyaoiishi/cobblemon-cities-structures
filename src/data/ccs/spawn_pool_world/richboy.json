@@ -2,7 +2,7 @@
     "enabled": true,
     "spawns": [
         {
-            "id": "richboy",
+            "id": "ccs_npc_richboy",
             "npc": "ccs:richboy",
             "presets": [
                 "ccs:cities"

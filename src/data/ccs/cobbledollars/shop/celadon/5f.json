@@ -4,35 +4,35 @@
     "offers": [
       {
         "item": "cobblemon:x_attack",
-        "price": "5500"
+        "price": "550"
       },
       {
         "item": "cobblemon:x_defence",
-        "price": "5000"
+        "price": "500"
       },
       {
         "item": "cobblemon:x_special_attack",
-        "price": "3500"
+        "price": "350"
       },
       {
         "item": "cobblemon:x_special_defence",
-        "price": "3500"
+        "price": "350"
       },
       {
         "item": "cobblemon:x_speed",
-        "price": "3500"
+        "price": "350"
       },
       {
         "item": "cobblemon:x_accuracy",
-        "price": "9500"
+        "price": "950"
       },
       {
         "item": "cobblemon:dire_hit",
-        "price": "6500"
+        "price": "650"
       },
       {
         "item": "cobblemon:guard_spec",
-        "price": "7000"
+        "price": "700"
       }
     ]
   },
@@ -41,27 +41,27 @@
     "offers": [
       {
         "item": "cobblemon:protein",
-        "price": "98000"
+        "price": "9800"
       },
       {
         "item": "cobblemon:iron",
-        "price": "98000"
+        "price": "9800"
       },
       {
         "item": "cobblemon:calcium",
-        "price": "98000"
+        "price": "9800"
       },
       {
         "item": "cobblemon:zinc",
-        "price": "98000"
+        "price": "9800"
       },
       {
         "item": "cobblemon:carbos",
-        "price": "98000"
+        "price": "9800"
       },
       {
         "item": "cobblemon:hp_up",
-        "price": "98000"
+        "price": "9800"
       }
     ]
   }

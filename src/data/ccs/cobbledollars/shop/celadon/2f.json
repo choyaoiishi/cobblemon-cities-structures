@@ -4,15 +4,15 @@
     "offers": [
       {
         "item": "cobblemon:poke_ball",
-        "price": "2000"
+        "price": "200"
       },
       {
         "item": "cobblemon:great_ball",
-        "price": "6000"
+        "price": "600"
       },
       {
         "item": "cobblemon:ultra_ball",
-        "price": "12000"
+        "price": "1200"
       }
     ]
   },
@@ -20,28 +20,33 @@
     "name": "Cures",
     "offers": [
       {
-        "item": "cobblemon:antidote",
-        "price": "1000"
+        "items": [
+          {
+            "item": "cobblemon:antidote"
+          },
+          {
+            "item": "cobblemon:paralyze_heal"
+          }
+        ],
+        "price": "200"
       },
       {
-        "item": "cobblemon:paralyze_heal",
-        "price": "2000"
-      },
-      {
-        "item": "cobblemon:awakening",
-        "price": "2500"
-      },
-      {
-        "item": "cobblemon:burn_heal",
-        "price": "2500"
-      },
-      {
-        "item": "cobblemon:ice_heal",
-        "price": "2500"
+        "items": [
+          {
+            "item": "cobblemon:awakening"
+          },
+          {
+            "item": "cobblemon:burn_heal"
+          },
+          {
+            "item": "cobblemon:ice_heal"
+          }
+        ],
+        "price": "250"
       },
       {
         "item": "cobblemon:full_heal",
-        "price": "6000"
+        "price": "600"
       }
     ]
   },
@@ -50,19 +55,19 @@
     "offers": [
       {
         "item": "cobblemon:potion",
-        "price": "3000"
+        "price": "300"
       },
       {
         "item": "cobblemon:super_potion",
-        "price": "7000"
+        "price": "700"
       },
       {
         "item": "cobblemon:hyper_potion",
-        "price": "12000"
+        "price": "1200"
       },
       {
         "item": "cobblemon:revive",
-        "price": "15000"
+        "price": "1500"
       }
     ]
   }

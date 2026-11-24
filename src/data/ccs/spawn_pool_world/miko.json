@@ -2,7 +2,7 @@
     "enabled": true,
     "spawns": [
         {
-            "id": "miko",
+            "id": "ccs_npc_miko",
             "npc": "ccs:miko",
             "presets": [
                 "ccs:cities"

@@ -66,6 +66,7 @@
       "lines": [
         "Wow! You're too much! All right! You can have the Cascade Badge to show you beat me!"
       ],
+      "escapeAction": "q.dialogue.input();",
       "input": [
         "v.reward_type='tm';",
         "v.reward='waterpulse';",

@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "cobbleversebadges:kanto_league_trophy",
+      "required": false
+    },
+    {
+      "id": "badgebox:master_ribbon",
+      "required": false
+    }
+  ]
+}

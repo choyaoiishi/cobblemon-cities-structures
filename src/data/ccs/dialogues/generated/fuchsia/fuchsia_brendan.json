@@ -76,6 +76,7 @@
       "lines": [
         "I feel the gap between us shrinking each time. I know I can do it! But, thanks for being a sport as always."
       ],
+      "escapeAction": "q.dialogue.input();",
       "input": [
         "v.reward_type='tm';",
         "v.reward='rocksmash';",

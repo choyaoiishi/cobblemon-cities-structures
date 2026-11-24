@@ -1,1 +1,1 @@
-give @s cobbleversebadges:kanto_soul_badge 1
+loot give @s loot ccs:soul_badge

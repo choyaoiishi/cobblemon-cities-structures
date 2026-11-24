@@ -76,6 +76,7 @@
       "lines": [
         "Oh! I concede defeat. You are remarkably strong. I must confer you the Rainbow Badge."
       ],
+      "escapeAction": "q.dialogue.input();",
       "input": [
         "v.reward_type='tm';",
         "v.reward='gigadrain';",

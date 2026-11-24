@@ -2,7 +2,7 @@
     "enabled": true,
     "spawns": [
         {
-            "id": "camper",
+            "id": "ccs_npc_camper",
             "npc": "ccs:camper",
             "presets": [
                 "ccs:cities"

@@ -66,6 +66,7 @@
       "lines": [
         "I'm shocked! But, a loss is a loss. I admit I didn't work hard enough to win! You earned the Marsh Badge!"
       ],
+      "escapeAction": "q.dialogue.input();",
       "input": [
         "v.reward_type='tm';",
         "v.reward='trickroom';",

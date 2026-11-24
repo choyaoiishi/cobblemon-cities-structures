@@ -2,7 +2,7 @@
     "enabled": true,
     "spawns": [
         {
-            "id": "guitarist",
+            "id": "ccs_npc_guitarist",
             "npc": "ccs:guitarist",
             "presets": [
                 "ccs:cities"

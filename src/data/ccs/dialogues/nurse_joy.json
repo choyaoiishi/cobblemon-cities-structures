@@ -27,8 +27,13 @@
     {
       "id": "greeting",
       "speaker": "npc",
-      "lines": ["Hello, and welcome to the Pokémon Center.","We restore your tired Pokémon to full health."],
-      "input": "q.dialogue.set_page(v.landing_page);",
+      "lines": [
+        "Hello, and welcome to the Pokémon Center.",
+        "We restore your tired Pokémon to full health."
+      ],
+      "input": [
+        "q.dialogue.set_page(v.landing_page);"
+      ],
       "clientActions": [
         "q.face.play_animation('win');"
       ]
@@ -36,7 +41,9 @@
     {
       "id": "no_healer",
       "speaker": "npc",
-      "lines": ["I can't find my healing machine..."],
+      "lines": [
+        "I can't find my healing machine..."
+      ],
       "clientActions": [
         "q.face.play_animation('lose');"
       ],
@@ -45,19 +52,25 @@
     {
       "id": "full_health",
       "speaker": "npc",
-      "lines": ["Your Pokémon are at full health!"],
+      "lines": [
+        "Your Pokémon are at full health!"
+      ],
       "input": "q.dialogue.close();"
     },
     {
       "id": "no_charge",
       "speaker": "npc",
-      "lines": ["The machines are busy! Please come back later!"],
+      "lines": [
+        "The machines are busy! Please come back later!"
+      ],
       "input": "q.dialogue.close();"
     },
     {
       "id": "has_charge",
       "speaker": "npc",
-      "lines": ["Would you like to rest your Pokémon?"],
+      "lines": [
+        "Would you like to rest your Pokémon?"
+      ],
       "input": {
         "type": "option",
         "vertical": false,
@@ -83,7 +96,9 @@
     {
       "id": "bye",
       "speaker": "npc",
-      "lines": ["We hope to see you again!"],
+      "lines": [
+        "We hope to see you again!"
+      ],
       "input": "q.dialogue.close();"
     }
   ]

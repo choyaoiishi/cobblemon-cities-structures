@@ -1,1 +1,1 @@
-give @s cobbleversebadges:kanto_rainbow_badge 1
+loot give @s loot ccs:rainbow_badge

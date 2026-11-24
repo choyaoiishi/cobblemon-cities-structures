@@ -1,1 +1,1 @@
-give @s cobbleversebadges:kanto_marsh_badge 1
+loot give @s loot ccs:marsh_badge

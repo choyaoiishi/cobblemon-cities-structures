@@ -3,7 +3,7 @@
 		"coins": [
 			[
 				"air",
-				10
+				20
 			],
 			[
 				"c:relic_coin",
@@ -17,11 +17,11 @@
 		"candies": [
 			[
 				"c:exp_candy_xs",
-				20
+				100
 			],
 			[
 				"c:exp_candy_s",
-				15
+				50
 			],
 			[
 				"c:exp_candy_m",
@@ -39,7 +39,7 @@
 		"candies_tier_2": [
 			[
 				"c:exp_candy_m",
-				20
+				50
 			],
 			[
 				"c:exp_candy_l",
@@ -365,15 +365,15 @@
 		"potions": [
 			[
 				"glass_bottle",
-				30
+				50
 			],
 			[
 				"c:medicinal_brew",
-				30
+				50
 			],
 			[
 				"c:potion",
-				30
+				50
 			],
 			[
 				"c:super_potion",
@@ -395,7 +395,7 @@
 		"potions_tier_2": [
 			[
 				"c:super_potion",
-				30
+				50
 			],
 			[
 				"c:hyper_potion",
@@ -457,6 +457,10 @@
 			]
 		],
 		"gems": [
+			[
+				"air",
+				10
+			],
 			[
 				"c:bug_gem",
 				1
@@ -563,12 +567,12 @@
 		"pokeballs": [
 			[
 				"c:poke_ball",
-				30,
+				50,
 				"1-5"
 			],
 			[
 				"c:great_ball",
-				15,
+				10,
 				"1-5"
 			],
 			[
@@ -828,6 +832,15 @@
 				]
 			]
 		},
+		"raw_foods": {
+			"rolls": "5-10",
+			"entries": [
+				[
+					"ccs:groups/raw_foods",
+					5
+				]
+			]
+		},
 		"fridge": {
 			"rolls": "5-10",
 			"entries": [
@@ -942,6 +955,23 @@
 				[
 					"ccs:groups/evolution_stones",
 					1
+				]
+			]
+		},
+		"first_aid": {
+			"rolls": "5-10",
+			"entries": [
+				[
+					"ccs:groups/potions",
+					5
+				],
+				[
+					"ccs:groups/remedies",
+					5
+				],
+				[
+					"air",
+					5
 				]
 			]
 		}

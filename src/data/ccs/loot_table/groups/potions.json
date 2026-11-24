@@ -6,17 +6,17 @@
       "entries": [
         {
           "type": "item",
-          "weight": 30,
+          "weight": 50,
           "name": "minecraft:glass_bottle"
         },
         {
           "type": "item",
-          "weight": 30,
+          "weight": 50,
           "name": "cobblemon:medicinal_brew"
         },
         {
           "type": "item",
-          "weight": 30,
+          "weight": 50,
           "name": "cobblemon:potion"
         },
         {

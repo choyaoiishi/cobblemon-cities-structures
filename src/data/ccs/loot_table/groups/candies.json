@@ -6,12 +6,12 @@
       "entries": [
         {
           "type": "item",
-          "weight": 20,
+          "weight": 100,
           "name": "cobblemon:exp_candy_xs"
         },
         {
           "type": "item",
-          "weight": 15,
+          "weight": 50,
           "name": "cobblemon:exp_candy_s"
         },
         {

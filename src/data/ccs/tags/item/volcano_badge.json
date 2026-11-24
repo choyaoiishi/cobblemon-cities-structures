@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "cobblemonpokemonbadges:volcano_badge",
+      "required": false
+    },
+    {
+      "id": "cobbleversebadges:kanto_volcano_badge",
+      "required": false
+    }
+  ]
+}

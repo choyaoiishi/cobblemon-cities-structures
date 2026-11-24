@@ -4,18 +4,18 @@
     "offers": [
       {
         "item": "minecraft:coal_ore",
-        "price": "500"
+        "price": "50"
       },{
         "item": "minecraft:copper_ore",
-        "price": "1000"
+        "price": "100"
       },
       {
         "item": "minecraft:iron_ore",
-        "price": "2500"
+        "price": "250"
       },
       {
         "item": "minecraft:gold_ore",
-        "price": "4500"
+        "price": "450"
       }
     ]
   }

@@ -6,6 +6,11 @@
       "entries": [
         {
           "type": "item",
+          "weight": 10,
+          "name": "minecraft:air"
+        },
+        {
+          "type": "item",
           "weight": 1,
           "name": "cobblemon:bug_gem"
         },

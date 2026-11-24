@@ -36,6 +36,7 @@
     "lines": [
       "#win_text"
     ],
+    "escapeAction": "q.dialogue.input();",
     "input": [
       "v.reward_type='#reward_type';",
       "v.reward='#reward_value';",

@@ -4,15 +4,15 @@
     "offers": [
       {
         "item": "minecraft:carrot",
-        "price": "100"
+        "price": "10"
       },
       {
         "item": "minecraft:potato",
-        "price": "100"
+        "price": "10"
       },
       {
         "item": "minecraft:beetroot",
-        "price": "100"
+        "price": "10"
       }
     ]
   },
@@ -21,7 +21,7 @@
     "offers": [
       {
         "item": "cobblemon:growth_mulch",
-        "price": "3000"
+        "price": "300"
       }
     ]
   }

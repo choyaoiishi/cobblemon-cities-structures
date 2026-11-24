@@ -1,1 +1,1 @@
-give @s cobbleversebadges:kanto_league_trophy 1
+loot give @s loot ccs:kanto_league_trophy

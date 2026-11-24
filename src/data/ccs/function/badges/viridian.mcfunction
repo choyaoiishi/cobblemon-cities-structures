@@ -1,1 +1,1 @@
-give @s cobbleversebadges:kanto_earth_badge 1
+loot give @s loot ccs:earth_badge

@@ -51,7 +51,7 @@
       ],
       "input": [
         "v.min_level=15;",
-        "v.advancement='ccs:kanto/pewter/brock';",
+        "v.advancement='ccs:kanto/pewter/brock#leader_brock_019e';",
         "q.npc.data.advancement=v.advancement;",
         "q.npc.data.trainer_id='leader_brock';",
         "q.dialogue.close();",
@@ -66,6 +66,7 @@
       "lines": [
         "I took you for granted. As proof of your victory, here's the Boulder Badge! That's an official Pok\u00e9mon League Badge!"
       ],
+      "escapeAction": "q.dialogue.input();",
       "input": [
         "v.reward_type='tm';",
         "v.reward='rocktomb';",

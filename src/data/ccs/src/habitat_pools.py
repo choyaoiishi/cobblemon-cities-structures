@@ -31,6 +31,7 @@ def generate_habitat_pools():
       spawn_entry = {
           "species": species,
           "bucket": bucket,
+          "modifiers": "aspect=attack_player",
           "spawnablePositionType": "grounded",
           "weight": float(weight),
           "levelRange": default_level,

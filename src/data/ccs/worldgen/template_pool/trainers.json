@@ -1,0 +1,6 @@
+{
+    "template_pools": "ccs:trainers",
+    "fallback": "minecraft:empty",
+    "elements": [
+    ]
+}

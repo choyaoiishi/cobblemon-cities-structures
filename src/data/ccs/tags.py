@@ -39,7 +39,11 @@ TOWN_BIOMES = {
     ],
     "indigo_plateau": [
         "#cobblemon:is_peak"
+    ],
+    "ss_anne": [
+        "#cobblemon:is_lukewarm_and_temperate_ocean"
     ]
+
 }
 
 OUTPUT_DIR = "./tags/worldgen/biome"

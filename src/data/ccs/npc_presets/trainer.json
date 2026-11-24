@@ -4,10 +4,7 @@
     ""
   ],
   "hideNameTag": true,
-  "isMovable": false,
   "canDespawn": true,
-  "isInvulnerable": true,
-  "allowProjectileHits": false,
   "ai": [
     {
       "type": "apply_behaviours",
@@ -16,7 +13,9 @@
         "cobblemon:wanders",
         "cobblemon:looks_around",
         "cobblemon:battler",
-        "cobblemon:battle_scripts"
+        "cobblemon:battle_scripts",
+        "cobblemon:retaliates",
+        "cobblemon:fights_melee"
       ]
     },
     {

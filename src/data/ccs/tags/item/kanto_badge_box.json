@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "cobbleversebadges:kanto_badge_box",
+      "required": false
+    },
+    {
+      "id": "badgebox:badgesbox_ribbon",
+      "required": false
+    }
+  ]
+}

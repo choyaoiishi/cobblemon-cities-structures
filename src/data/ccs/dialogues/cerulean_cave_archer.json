@@ -162,6 +162,7 @@
       "lines": [
         "You might be the strongest trainer I've ever faced."
       ],
+      "escapeAction": "q.dialogue.input();",
       "input": [
         "q.dialogue.set_page('10');"
       ]

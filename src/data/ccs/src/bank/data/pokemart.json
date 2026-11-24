@@ -1,0 +1,199 @@
+  [
+    {
+      "items": [
+        {
+          "item": "minecraft:gold_nugget"
+        },
+        {
+          "item": "minecraft:emerald"
+        },
+        {
+          "item": "cobblemon:relic_coin"
+        }
+      ],
+      "price": "50"
+    },
+    {
+      "items": [
+        {
+          "item": "minecraft:gold_ingot"
+        },
+        {
+          "item": "minecraft:emerald_block"
+        },
+        {
+          "item": "cobblemon:relic_coin_pouch"
+        }
+      ],
+      "price": "450"
+    },
+    {
+      "items": [
+        {
+          "item": "minecraft:gold_block"
+        },
+        {
+          "item": "cobblemon:relic_coin_sack"
+        }
+      ],
+      "price": "4050"
+    },
+    {
+      "tags": [
+        "apricorns",
+        "aprijuices"
+      ],
+      "price": "10"
+    },
+    {
+      "tag": "tier_1_poke_balls",
+      "price": "100"
+    },
+    {
+      "tag": "tier_2_poke_balls",
+      "price": "300"
+    },
+    {
+      "tag": "tier_3_poke_balls",
+      "price": "600"
+    },
+    {
+      "item": "cobblemon:potion",
+      "price": "150"
+    },
+    {
+      "item": "cobblemon:super_potion",
+      "price": "350"
+    },
+    {
+      "item": "cobblemon:hyper_potion",
+      "price": "600"
+    },
+    {
+      "item": "cobblemon:revive",
+      "price": "750"
+    },
+    {
+      "item": "cobblemon:max_revive",
+      "price": "2000"
+    },
+    {
+      "item": "cobblemon:max_potion",
+      "price": "1250"
+    },
+    {
+      "item": "cobblemon:ether",
+      "price": "600"
+    },
+    {
+      "item": "cobblemon:max_ether",
+      "price": "1000"
+    },
+    {
+      "item": "cobblemon:elixir",
+      "price": "1500"
+    },
+    {
+      "item": "cobblemon:max_elixir",
+      "price": "2250"
+    },
+    {
+      "item": "cobblemon:full_restore",
+      "price": "1500"
+    },
+    {
+      "item": "cobblemon:antidote",
+      "price": "100"
+    },
+    {
+      "item": "cobblemon:paralyze_heal",
+      "price": "100"
+    },
+    {
+      "items": [
+        {
+          "item": "cobblemon:awakening"
+        },
+        {
+          "item": "cobblemon:burn_heal"
+        },
+        {
+          "item": "cobblemon:ice_heal"
+        }
+      ],
+      "price": "125"
+    },
+    {
+      "item": "cobblemon:full_heal",
+      "price": "300"
+    },
+    {
+      "tags": [
+        "berries/damaging",
+        "berries/damage_reduction",
+        "berries/non_battle",
+        "berries/hp_recovery"
+      ],
+      "price": "50"
+    },
+    {
+      "tag": "berries/status_recovery",
+      "price": "10"
+    },
+    {
+      "tag": "berries/pp_recovery",
+      "price": "20"
+    },
+    {
+      "tags": [
+        "berries/friendship",
+        "berries/stat_buff"
+      ],
+      "price": "50"
+    },
+    {
+      "tags": [
+        "campfire_pots",
+        "machines",
+        "poke_rods"
+      ],
+      "price": "50"
+    },
+    {
+      "tags": [
+        "type_gems",
+        "held/terrain_seeds"
+      ],
+      "price": "100"
+    },
+    {
+      "tags": [
+        "held/is_held_item",
+        "fossils"
+      ],
+      "price": "500"
+    },
+    {
+      "tag": "pokedex",
+      "price": "1500"
+    },
+    {
+      "item": "cobblemon:technical_machine",
+      "price": "500"
+    },
+    {
+      "tag": "vitamins",
+      "price": "4500"
+    },
+    {
+      "tags": [
+        "evolution_stones",
+        "evolution_items"
+      ],
+      "price": "2500"
+    },
+    {
+      "tag": "battle_items",
+      "price": "200"
+    }
+  ]

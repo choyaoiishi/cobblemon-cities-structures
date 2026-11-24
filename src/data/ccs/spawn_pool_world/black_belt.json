@@ -2,7 +2,7 @@
     "enabled": true,
     "spawns": [
         {
-            "id": "black_belt",
+            "id": "ccs_npc_black_belt",
             "npc": "ccs:black_belt",
             "presets": [
                 "ccs:cities"

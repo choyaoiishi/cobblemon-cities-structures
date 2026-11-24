@@ -1,1 +1,1 @@
-give @s cobbleversebadges:kanto_volcano_badge 1
+loot give @s loot ccs:volcano_badge

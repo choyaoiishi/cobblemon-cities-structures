@@ -1,0 +1,42 @@
+{
+	"boulder_badge":[
+		"cobblemonpokemonbadges:boulder_badge",
+		"cobbleversebadges:kanto_boulder_badge"
+	],
+	"cascade_badge": [
+		"cobblemonpokemonbadges:cascade_badge",
+		"cobbleversebadges:kanto_cascade_badge"
+	],
+	"rainbow_badge": [
+		"cobblemonpokemonbadges:rainbow_badge",
+		"cobbleversebadges:kanto_rainbow_badge"
+	],
+	"volcano_badge": [
+		"cobblemonpokemonbadges:volcano_badge",
+		"cobbleversebadges:kanto_volcano_badge"
+	],
+	"soul_badge": [
+		"cobblemonpokemonbadges:soul_badge",
+		"cobbleversebadges:kanto_soul_badge"
+	],
+	"marsh_badge": [
+		"cobblemonpokemonbadges:marsh_badge",
+		"cobbleversebadges:kanto_marsh_badge"
+	],
+	"thunder_badge": [
+		"cobblemonpokemonbadges:thunder_badge",
+		"cobbleversebadges:kanto_thunder_badge"
+	],
+	"earth_badge": [
+		"cobblemonpokemonbadges:earth_badge",
+		"cobbleversebadges:kanto_earth_badge"
+	],
+	"kanto_badge_box": [
+		"cobbleversebadges:kanto_badge_box",
+		"badgebox:badgesbox_ribbon"
+	],
+	"kanto_league_trophy":[
+		"cobbleversebadges:kanto_league_trophy",
+		"badgebox:master_ribbon"
+	]
+}

@@ -1,3 +1,24 @@
+### 24-11-2026 - 1.0.19
+#### add
+- random trainers can now be defeated physically, and they will fight back
+- pokemon tower coffin pokemon will now physically attack player
+- cerulean cave pokemon will now attack player
+- added many more sellable items in the pokemart
+- added support for cobblemon badgebox and cobblemon pokemon badges
+- added ss anne
+- added sailor to random trainers
+
+#### change
+- npcs now have different sizes: kids are smaller
+- pokemart sales now use item format instead of tags because tags sometimes fail
+- all prices are lowered by one zero to match the original game and cobbledollars economy
+- lowered the drop chance for higher-tier candies
+
+#### fix
+- escaping a win dialogue no longer carries the win status to another trainer
+- random trainers now stop spawning when npc spawning is set to disable all or essential only
+- fixed the give badge function showing an error in the console
+
 ### 20-11-2026 - 1.0.18
 - save npc data on the npc instead of player so player data does not get bloated
 - oak will now rate your pokedex and gives rewards

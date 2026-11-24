@@ -2,7 +2,7 @@
     "enabled": true,
     "spawns": [
         {
-            "id": "medium",
+            "id": "ccs_npc_medium",
             "npc": "ccs:medium",
             "presets": [
                 "ccs:cities"

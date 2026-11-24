@@ -1,0 +1,26 @@
+{
+  "configurations": [
+    {
+      "activity": "minecraft:idle",
+      "condition": "q.entity.has_aspect('attack_player')",
+      "tasksByPriority": {
+        "7": [
+          {
+            "chance": 1.0,
+            "entityCondition": "q.entity.is_player()",
+            "type": "cobblemon:hate_entity"
+          }
+        ],
+        "8": [
+          "stop_attacking_if_target_invalid",
+          "move_to_attack_target"
+        ],
+        "9": [
+          "melee_attack"
+        ]
+      },
+      "type": "add_tasks_to_activity"
+    }
+  ],
+  "visible": false
+}

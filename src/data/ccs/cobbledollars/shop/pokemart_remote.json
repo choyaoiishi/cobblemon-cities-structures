@@ -4,15 +4,15 @@
     "offers": [
       {
         "item": "cobblemon:poke_ball",
-        "price": "2500"
+        "price": "250"
       },
       {
         "item": "cobblemon:great_ball",
-        "price": "7500"
+        "price": "750"
       },
       {
         "item": "cobblemon:ultra_ball",
-        "price": "15000"
+        "price": "1500"
       }
     ]
   },
@@ -20,28 +20,33 @@
     "name": "Cures",
     "offers": [
       {
-        "item": "cobblemon:antidote",
-        "price": "1500"
+        "items": [
+          {
+            "item": "cobblemon:antidote"
+          },
+          {
+            "item": "cobblemon:paralyze_heal"
+          }
+        ],
+        "price": "250"
       },
       {
-        "item": "cobblemon:paralyze_heal",
-        "price": "3000"
-      },
-      {
-        "item": "cobblemon:awakening",
-        "price": "4000"
-      },
-      {
-        "item": "cobblemon:burn_heal",
-        "price": "4000"
-      },
-      {
-        "item": "cobblemon:ice_heal",
-        "price": "4000"
+        "items": [
+          {
+            "item": "cobblemon:awakening"
+          },
+          {
+            "item": "cobblemon:burn_heal"
+          },
+          {
+            "item": "cobblemon:ice_heal"
+          }
+        ],
+        "price": "300"
       },
       {
         "item": "cobblemon:full_heal",
-        "price": "9000"
+        "price": "650"
       }
     ]
   },
@@ -50,19 +55,19 @@
     "offers": [
       {
         "item": "cobblemon:potion",
-        "price": "3500"
+        "price": "350"
       },
       {
         "item": "cobblemon:super_potion",
-        "price": "8000"
+        "price": "750"
       },
       {
         "item": "cobblemon:hyper_potion",
-        "price": "14000"
+        "price": "1250"
       },
       {
         "item": "cobblemon:revive",
-        "price": "17500"
+        "price": "1550"
       }
     ]
   },
@@ -71,7 +76,7 @@
     "offers": [
       {
         "item": "minecraft:cooked_beef",
-        "price": "2000",
+        "price": "200",
         "components": {
           "minecraft:custom_name": "[{\"text\":\"Jerky\",\"italic\":false}]",
           "minecraft:food": {
@@ -91,7 +96,7 @@
       },
       {
         "item": "cobblemon:lumiose_galette",
-        "price": "1000",
+        "price": "100",
         "components": {
           "minecraft:custom_name": "[{\"text\":\"Hard bread\",\"italic\":false}]",
           "minecraft:food": {

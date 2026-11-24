@@ -96,6 +96,7 @@
       "lines": [
         "...Things shouldn't be this way!"
       ],
+      "escapeAction": "q.dialogue.input();",
       "input": [
         "t.next_page = q.run_script('ccs:battle__landing_win');",
         "q.dialogue.set_page(t.next_page);"

@@ -142,7 +142,7 @@
             "isSelectable": "v.data.kit_received!=1",
             "action": [
               "q.run_command('execute as ' + q.player.username() + ' run function ccs:starter_kit');",
-              "q.player.play_sound_on_server('ccs:item_get', 'blocks');",
+              "q.player.play_sound_on_server('ccs:item_get','blocks');",
               "v.data.kit_received = 1; q.player.save_data();",
               "q.dialogue.set_page('kit_received');"
             ]

@@ -76,6 +76,7 @@
       "lines": [
         "Years of being defeated as a Gym Leader have changed my perspective, although I haven't been humbled like that in a while. "
       ],
+      "escapeAction": "q.dialogue.input();",
       "input": [
         "v.reward_type='tm';",
         "v.reward='dragonpulse';",

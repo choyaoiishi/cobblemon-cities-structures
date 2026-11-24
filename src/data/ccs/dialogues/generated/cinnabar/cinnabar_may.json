@@ -66,6 +66,7 @@
       "lines": [
         "I may as well see how skilled you are myself! I see why Brendan looks up to you now."
       ],
+      "escapeAction": "q.dialogue.input();",
       "input": [
         "v.reward_type='pokemon';",
         "v.reward='torchic';",

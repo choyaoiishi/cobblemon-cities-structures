@@ -4,15 +4,15 @@
     "offers": [
       {
         "item": "cobblemon:casteliacone",
-        "price": "1000"
+        "price": "100"
       },
       {
         "item": "cobblemon:open_faced_sandwich",
-        "price": "2500"
+        "price": "250"
       },
       {
         "item": "cobblemon:berry_juice",
-        "price": "500"
+        "price": "50"
       }
     ]
   }

@@ -2,7 +2,7 @@
     "enabled": true,
     "spawns": [
         {
-            "id": "youngster",
+            "id": "ccs_npc_youngster",
             "npc": "ccs:youngster",
             "presets": [
                 "ccs:cities"

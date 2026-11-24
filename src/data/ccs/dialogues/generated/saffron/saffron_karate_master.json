@@ -66,6 +66,7 @@
       "lines": [
         "Hwa! Arrgh! Beaten!"
       ],
+      "escapeAction": "q.dialogue.input();",
       "input": [
         "v.reward_type='pokemon';",
         "v.reward='Hitmonchan';",

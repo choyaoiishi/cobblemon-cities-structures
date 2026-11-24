@@ -66,6 +66,7 @@
       "lines": [
         "Whoa! You're the real deal, kid! Fine then, take the Thunder Badge!"
       ],
+      "escapeAction": "q.dialogue.input();",
       "input": [
         "v.reward_type='tm';",
         "v.reward='shockwave';",

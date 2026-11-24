@@ -2,7 +2,7 @@
     "enabled": true,
     "spawns": [
         {
-            "id": "breeder",
+            "id": "ccs_npc_breeder",
             "npc": "ccs:breeder",
             "presets": [
                 "ccs:cities"

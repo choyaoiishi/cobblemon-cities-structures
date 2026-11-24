@@ -72,7 +72,7 @@
       "input": [
         "q.run_command('loot give ' + q.player.username() + ' loot ccs:maps/pewter');",
         "q.player.play_sound_on_server('ccs:item_get','blocks');",
-                "t.player = q.player.username();",
+        "t.player = q.player.username();",
         "q.set_variable(q.npc.data, t.player + '_map_gave', 1);",
         "q.dialogue.close();"
       ]

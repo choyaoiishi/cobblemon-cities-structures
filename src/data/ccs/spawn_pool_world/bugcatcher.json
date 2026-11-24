@@ -2,7 +2,7 @@
     "enabled": true,
     "spawns": [
         {
-            "id": "bugcatcher",
+            "id": "ccs_npc_bugcatcher",
             "npc": "ccs:bugcatcher",
             "presets": [
                 "ccs:cities"

@@ -4,19 +4,19 @@
     "offers": [
       {
         "item": "cobblemon:slate_ball",
-        "price": "2000"
+        "price": "200"
       },
       {
         "item": "cobblemon:heavy_ball",
-        "price": "6500"
+        "price": "650"
       },
       {
         "item": "cobblemon:moon_ball",
-        "price": "6500"
+        "price": "650"
       },
       {
         "item": "cobblemon:timer_ball",
-        "price": "12500"
+        "price": "1250"
       }
       
     ]
@@ -26,11 +26,11 @@
     "offers": [
       {
         "item": "cobblemon:x_attack",
-        "price": "5500"
+        "price": "550"
       },
       {
         "item": "cobblemon:x_defence",
-        "price": "5000"
+        "price": "500"
       }
     ]
   }

@@ -56,6 +56,7 @@
       "lines": [
         "I have burnt out! You have earned the Volcano Badge!"
       ],
+      "escapeAction": "q.dialogue.input();",
       "input": [
         "v.reward_type='tm';",
         "v.reward='fireblast';",

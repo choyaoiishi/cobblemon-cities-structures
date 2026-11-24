@@ -1,0 +1,32 @@
+{
+    "enabled": true,
+    "spawns": [
+        {
+            "id": "ccs_npc_sailor",
+            "npc": "ccs:sailor",
+            "presets": [
+                "ccs:cities"
+            ],
+            "type": "npc",
+            "context": "grounded",
+            "bucket": "common",
+            "weight": 0.005,
+            "level": "1",
+            "weightMultiplier": {
+                "multiplier": 2000.0,
+                "condition": {
+                    "structures": [
+                        "ccs:ss_anne"
+                    ]
+                }
+            },
+            "condition": {
+                "canSeeSky": true,
+                "structures": [
+                    "ccs:cerulean",
+                    "ccs:ss_anne"
+                ]
+            }
+        }
+    ]
+}

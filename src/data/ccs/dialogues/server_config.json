@@ -129,6 +129,8 @@
             "value": "all",
             "action": [
               "q.run_command('/data modify storage ccs:config config.npcs_enabled set value \"all\"');",
+              "v.data.npcs_enabled = 'all';",
+              "v.server.save_data();",
               "q.dialogue.set_page('npc_spawning_done')"
             ]
           },
@@ -178,6 +180,8 @@
             "value": "confirm",
             "action": [
               "q.run_command('/data modify storage ccs:config config.npcs_enabled set value \"' + v.pending_mode + '\"');",
+              "v.data.npcs_enabled = v.pending_mode;",
+              "v.server.save_data();",
               "q.dialogue.set_page('npc_spawning_done')"
             ]
           },

@@ -2,7 +2,7 @@
     "enabled": true,
     "spawns": [
         {
-            "id": "swimmer",
+            "id": "ccs_npc_swimmer",
             "npc": "ccs:swimmer",
             "presets": [
                 "ccs:cities"

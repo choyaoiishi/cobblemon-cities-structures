@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "cobblemonpokemonbadges:rainbow_badge",
+      "required": false
+    },
+    {
+      "id": "cobbleversebadges:kanto_rainbow_badge",
+      "required": false
+    }
+  ]
+}

@@ -168,7 +168,7 @@
         "type": "auto-continue",
         "delay": 0.5,
         "allowSkip": false,
-        "action": "v.jackpot = (v.num_1 == v.num_2) && (v.num_2 == v.num_3); v.win = (v.num_1 == v.num_2) || (v.num_2 == v.num_3) || (v.num_1 == v.num_3); v.next_page = v.jackpot ? 'jackpot' : (v.win ? 'win' : 'lose'); q.player.play_sound_on_server('ccs:slot_machine/' + v.next_page, 'blocks'); q.dialogue.set_page(v.next_page);"
+        "action": "v.jackpot = (v.num_1 == v.num_2) && (v.num_2 == v.num_3); v.win = (v.num_1 == v.num_2) || (v.num_2 == v.num_3) || (v.num_1 == v.num_3); v.next_page = v.jackpot ? 'jackpot' : (v.win ? 'win' : 'lose'); q.player.play_sound_on_server('ccs:slot_machine/' + v.next_page,'blocks'); q.dialogue.set_page(v.next_page);"
       }
     },
     {

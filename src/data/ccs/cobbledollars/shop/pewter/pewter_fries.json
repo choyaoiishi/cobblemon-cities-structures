@@ -4,15 +4,15 @@
     "offers": [
       {
         "item": "cobblemon:pewter_crunchies",
-        "price": "1000"
+        "price": "100"
       },
       {
         "item": "minecraft:bread",
-        "price": "500"
+        "price": "50"
       },
       {
         "item": "minecraft:baked_potato",
-        "price": "500"
+        "price": "50"
       }
     ]
   }

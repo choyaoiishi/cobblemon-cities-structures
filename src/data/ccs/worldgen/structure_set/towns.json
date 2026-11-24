@@ -16,6 +16,10 @@
 			"weight": 1
 		},
 		{
+			"structure": "ccs:ss_anne",
+			"weight": 1
+		},
+		{
 			"structure": "ccs:pokecenter",
 			"weight": 1
 		},

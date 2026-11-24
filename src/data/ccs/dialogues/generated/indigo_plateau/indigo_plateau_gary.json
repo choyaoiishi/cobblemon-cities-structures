@@ -116,6 +116,7 @@
       "lines": [
         "No! That can't be! You beat me at my best! After all that work to become the League Champ?"
       ],
+      "escapeAction": "q.dialogue.input();",
       "input": [
         "t.next_page = q.run_script('ccs:battle__landing_win');",
         "q.dialogue.set_page(t.next_page);"

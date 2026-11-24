@@ -2,7 +2,7 @@
     "enabled": true,
     "spawns": [
         {
-            "id": "psychic",
+            "id": "ccs_npc_psychic",
             "npc": "ccs:psychic",
             "presets": [
                 "ccs:cities"
