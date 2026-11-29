@@ -1,3 +1,11 @@
+### 29-11-2026 - 1.0.20
+#### change
+- move misty's archaludon to her final team
+
+#### fix
+- fix leaders having wrong pokemon count at higher level
+- stop skitty from despawning in the ss anne
+
 ### 24-11-2026 - 1.0.19
 #### add
 - random trainers can now be defeated physically, and they will fight back

@@ -16,16 +16,18 @@ q.player.party.highest_level < 40 ? {
 
 q.player.party.highest_level < 70 ? {
 	return q.array(
+		'frogadier moves=icepunch,rocktomb,flipturn,grassknot nature=lonely held_item=cobblemon:eviolite ability=protean',
+		'floatzel moves=waterpulse,flipturn,icywind,hiddenpower nature=timid held_item=cobblemon:mystic_water ability=technician',
 		'ferrothorn moves=leechseed,gyroball,powerwhip,thunderwave nature=relaxed held_item=cobblemon:rocky_helmet ability=ironbarbs',
 		'gorebyss moves=shellsmash,surf,icebeam,moonblast nature=timid held_item=cobblemon:focus_sash ability=dazzling',
 		'palafin moves=jetpunch,waterfall,drainpunch,bulkup nature=jolly held_item=cobblemon:mystic_water ability=moldbreaker aspect=hero-form',
-		'archaludon moves=bodypress,electroshot,dragonpulse,flashcannon nature=calm held_item=cobblemon:assault_vest ability=stamina',
 		'kingdra moves=hydropump,dracobarrage,hurricane,flipturn nature=modest held_item=cobblemon:life_orb ability=swiftswim',
 		'gyarados moves=dragondance,waterfall,crunch,earthquake nature=jolly ability=moldbreaker aspect=mega'
 	);
 };
 
 return q.array(
+	'archaludon moves=bodypress,electroshot,dragonpulse,flashcannon nature=calm held_item=cobblemon:assault_vest ability=stamina',
     'pikachu moves=thunder,hurricane,electroweb,fakeout nature=timid held_item=cobblemon:light_ball ability=lightningrod',
     'goodra moves=dracobarrage,flashcannon,thunder,muddywater nature=bold held_item=cobblemon:assault_vest ability=gooey aspect=hisuian',
     'kingdra moves=dracobarrage,hydropump,muddywater,hurricane nature=timid held_item=cobblemon:life_orb ability=swiftswim',
