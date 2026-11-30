@@ -51,7 +51,7 @@
       ],
       "input": [
         "v.min_level=15;",
-        "v.advancement='ccs:kanto/pewter/brock#leader_brock_019e';",
+        "v.advancement='ccs:kanto/pewter/brock';",
         "q.npc.data.advancement=v.advancement;",
         "q.npc.data.trainer_id='leader_brock';",
         "q.dialogue.close();",

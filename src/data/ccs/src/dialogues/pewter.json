@@ -98,7 +98,7 @@
             "I took you for granted. As proof of your victory, here's the Boulder Badge! That's an official Pokémon League Badge!",
             "There are all kinds of trainers in the world! You appear to be very gifted as a Pokémon trainer! Go to the Gym in Cerulean and test your abilities!",
             "15",
-            "ccs:kanto/pewter/brock#leader_brock_019e"
+            "ccs:kanto/pewter/brock"
         ],
         "reward":[
             "tm",

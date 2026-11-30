@@ -1,3 +1,7 @@
+### 30-11-2026 - 1.0.21
+#### fix
+- fix defeating brock not granting advancement and badge
+
 ### 29-11-2026 - 1.0.20
 #### change
 - move misty's archaludon to her final team
