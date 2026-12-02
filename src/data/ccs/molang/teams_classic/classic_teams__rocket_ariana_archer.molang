@@ -1,0 +1,14 @@
+
+v.pokeball = 'great_ball';
+
+return q.array(
+    'electrode',
+	'golbat',
+	'magmar',
+	'weezing',
+	'houndoom',
+    'arbok',
+    'vileplume',
+    'murkrow',
+    'muk'
+    );

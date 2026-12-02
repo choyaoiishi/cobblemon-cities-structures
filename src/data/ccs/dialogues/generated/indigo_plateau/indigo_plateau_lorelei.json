@@ -1,4 +1,8 @@
 {
+  "initializationAction": [
+    "t.next_page = q.run_script('ccs:battle__landing');",
+    "q.dialogue.set_page(t.next_page);"
+  ],
   "speakers": {
     "npc": {
       "name": {
@@ -10,18 +14,21 @@
   },
   "pages": [
     {
-      "id": "line_0",
+      "id": "battle",
       "speaker": "npc",
-      "lines": [],
-      "input": {
-        "type": "auto-continue",
-        "delay": 0.01,
-        "allowSkip": false,
-        "action": [
-          "t.next_page = q.run_script('ccs:battle__landing');",
-          "q.dialogue.set_page(t.next_page);"
-        ]
-      }
+      "lines": [
+        "Hahaha! Are you ready?"
+      ],
+      "input": [
+        "v.min_level=85;",
+        "v.advancement='ccs:kanto/indigo_plateau/room_1';",
+        "q.npc.data.advancement=v.advancement;",
+        "q.npc.data.trainer_id='elite_lorelei';",
+        "q.dialogue.close();",
+        "!q.is_blank(v.min_level) ? {q.npc.data.min_level=v.min_level;};",
+        "!q.is_blank(v.advancement) ?{ q.run_command('/execute at @e[type=marker,tag=elite_lorelei,limit=1,sort=nearest] run tp ' + q.player.username() + ' ~ ~ ~ facing entity ' + q.npc.uuid() );};",
+        "q.npc.start_battle(q.player, 'single');"
+      ]
     },
     {
       "id": "line_1",
@@ -71,23 +78,6 @@
       ],
       "input": [
         "q.dialogue.set_page('battle');"
-      ]
-    },
-    {
-      "id": "battle",
-      "speaker": "npc",
-      "lines": [
-        "Hahaha! Are you ready?"
-      ],
-      "input": [
-        "v.min_level=85;",
-        "v.advancement='ccs:kanto/indigo_plateau/room_1';",
-        "q.npc.data.advancement=v.advancement;",
-        "q.npc.data.trainer_id='elite_lorelei';",
-        "q.dialogue.close();",
-        "!q.is_blank(v.min_level) ? {q.npc.data.min_level=v.min_level;};",
-        "!q.is_blank(v.advancement) ?{ q.run_command('/execute at @e[type=marker,tag=elite_lorelei,limit=1,sort=nearest] run tp ' + q.player.username() + ' ~ ~ ~ facing entity ' + q.npc.uuid() );};",
-        "q.npc.start_battle(q.player, 'single');"
       ]
     },
     {

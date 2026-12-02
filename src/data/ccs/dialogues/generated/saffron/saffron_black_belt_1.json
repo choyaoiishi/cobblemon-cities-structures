@@ -1,4 +1,8 @@
 {
+  "initializationAction": [
+    "t.next_page = q.run_script('ccs:battle__landing');",
+    "q.dialogue.set_page(t.next_page);"
+  ],
   "speakers": {
     "npc": {
       "name": {
@@ -9,31 +13,6 @@
     }
   },
   "pages": [
-    {
-      "id": "line_0",
-      "speaker": "npc",
-      "lines": [],
-      "input": {
-        "type": "auto-continue",
-        "delay": 0.01,
-        "allowSkip": false,
-        "action": [
-          "t.next_page = q.run_script('ccs:battle__landing');",
-          "q.dialogue.set_page(t.next_page);"
-        ]
-      }
-    },
-    {
-      "id": "line_1",
-      "speaker": "npc",
-      "lines": [],
-      "input": {
-        "type": "auto-continue",
-        "delay": 0.01,
-        "allowSkip": false,
-        "action": "q.dialogue.set_page('battle')"
-      }
-    },
     {
       "id": "battle",
       "speaker": "npc",
@@ -50,6 +29,17 @@
         "!q.is_blank(v.advancement) ?{ q.run_command('/execute at @e[type=marker,tag=black_belt,limit=1,sort=nearest] run tp ' + q.player.username() + ' ~ ~ ~ facing entity ' + q.npc.uuid() );};",
         "q.npc.start_battle(q.player, 'single');"
       ]
+    },
+    {
+      "id": "line_1",
+      "speaker": "npc",
+      "lines": [],
+      "input": {
+        "type": "auto-continue",
+        "delay": 0.01,
+        "allowSkip": false,
+        "action": "q.dialogue.set_page('battle')"
+      }
     },
     {
       "id": "win",

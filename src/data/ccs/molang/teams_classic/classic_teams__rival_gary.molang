@@ -1,0 +1,60 @@
+
+v.pokeball = 'ultra_ball';
+
+q.player.party.highest_level < 20 ? {
+	return q.array(
+    'pidgeotto',
+    'abra',
+    'rattata',
+    'charmander'
+);
+};
+
+q.player.party.highest_level < 30 ? {
+	return q.array(
+   'pidgeotto',
+    'exeggcute',
+    'gyarados',
+    'kadabra',
+    'charmeleon'
+	);
+};
+q.player.party.highest_level < 50 ? {
+return q.array(
+    'pidgeot',
+    'rhyhorn',
+    'exeggcute',
+    'gyarados',
+    'alakazam',
+    'charizard'
+);
+};
+q.player.party.highest_level < 80 ? {
+return q.array(
+    'heracross',
+    'charizard',
+    'alakazam',
+    'aerodactyl',
+    'arcanine',
+    'gyarados',
+    'machamp',
+    'exeggutor',
+    'tyranitar',
+    'pidgeot',
+    'rhydon'
+	);
+};
+
+return q.array(
+    'heracross',
+    'charizard',
+    'alakazam',
+    'aerodactyl',
+    'arcanine',
+    'gyarados',
+    'machamp',
+    'exeggutor',
+    'tyranitar',
+    'pidgeot',
+    'rhyperior'
+);

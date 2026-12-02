@@ -1,0 +1,3 @@
+q.config.leaders_team == 'classic' ? return 'Classic';
+
+return 'Custom';

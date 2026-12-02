@@ -1,0 +1,12 @@
+
+v.pokeball = 'fast_ball';
+
+return q.array(
+    'hitmontop',
+    'hitmonlee',
+    'hitmonchan',
+    'hariyama',
+    'lucario',
+    'machamp',
+    'poliwrath'
+);

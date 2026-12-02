@@ -2,7 +2,7 @@
   "configurations": [
     {
       "activity": "minecraft:idle",
-      "condition": "q.entity.has_aspect('attack_player')",
+      "condition": "q.entity.has_aspect('attack_player') && q.entity.is_wild",
       "tasksByPriority": {
         "7": [
           {

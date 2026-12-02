@@ -1,0 +1,5 @@
+q.config.npcs_enabled == 'none' ? return 'None';
+
+q.config.npcs_enabled == 'essential_only' ? return 'Essential only';
+
+return 'All';

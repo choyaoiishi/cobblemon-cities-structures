@@ -1,3 +1,23 @@
+### 02-12-2026 - 1.0.22
+#### add
+- new server config for leaders team: 
+	- classic: teams from main game
+	- custom: teams from modded roms
+- new classic teams for leaders, elites, rivals and rockets.
+
+#### change
+- aggresive pokemon wont attack players anymore after being caught
+- remove mega aspect from koga's toxtricity 
+- remove surge's pawmot
+- trainer below level 50 now get random ivs and evs. higher level trainers get minimum ivs and evs.
+- add has usable pokemon check before starting trainer chat
+- change server config menu so current value shows directly
+
+#### fix
+- trainer level cap now is 100
+- limited each battle to 1 mega pokemon
+- fixed wrong pokemon counts on some unique trainers
+
 ### 30-11-2026 - 1.0.21
 #### fix
 - fix defeating brock not granting advancement and badge

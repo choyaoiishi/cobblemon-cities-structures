@@ -1,0 +1,11 @@
+
+v.pokeball = 'luxury_ball';
+
+return q.array(
+    'alakazam held_item=cobblemon:colbur_berry',
+    'hypno held_item=cobblemon:sitrus_berry',
+    'mrmime held_item=cobblemon:kasib_berry',
+    'slowking held_item=cobblemon:ganlon_berry',
+    'espeon held_item=cobblemon:petaya_berry',
+    'jynx held_item=cobblemon:salac_berry'
+);

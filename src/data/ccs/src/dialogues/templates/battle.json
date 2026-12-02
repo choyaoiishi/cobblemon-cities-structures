@@ -1,19 +1,5 @@
 [
   {
-    "id": "line_0",
-    "speaker": "npc",
-    "lines": [],
-    "input": {
-      "type": "auto-continue",
-      "delay": 0.01,
-      "allowSkip": false,
-      "action": [
-        "t.next_page = q.run_script('ccs:battle__landing');",
-        "q.dialogue.set_page(t.next_page);"
-      ]
-    }
-  },
-  {
     "id": "battle",
     "speaker": "npc",
     "lines": [

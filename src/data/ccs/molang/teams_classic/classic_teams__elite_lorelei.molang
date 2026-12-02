@@ -1,0 +1,12 @@
+
+v.pokeball = 'dive_ball';
+
+return q.array(
+	'dewgong',
+    'cloyster',
+    'piloswine',
+    'jynx',
+    'lapras',
+    'slowbro',
+    'sandslash aspect=alolan'
+);

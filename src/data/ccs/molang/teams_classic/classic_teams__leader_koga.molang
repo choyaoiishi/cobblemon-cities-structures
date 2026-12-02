@@ -1,0 +1,11 @@
+
+v.pokeball = 'dusk_ball';
+
+return q.array(
+    'skuntank',
+    'venomoth',
+    'toxicroak',
+    'swalot held_item=cobblemon:leftovers',
+    'crobat held_item=cobblemon:sitrus_berry',
+    'muk held_item=cobblemon:black_sludge'
+);

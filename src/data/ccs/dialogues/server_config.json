@@ -1,4 +1,8 @@
 {
+  "initializationAction": [
+    "q.set_query('server', q.player.world.server);",
+    "q.set_query('config', q.server.data);"
+  ],
   "speakers": {
     "npc": {
       "name": "Server Config",
@@ -12,21 +16,6 @@
   },
   "pages": [
     {
-      "id": "init",
-      "speaker": "npc",
-      "lines": [],
-      "input": {
-        "type": "auto-continue",
-        "delay": 0.01,
-        "allowSkip": false,
-        "action": [
-          "v.server = q.player.world.server();",
-          "v.data = v.server.data();",
-          "q.dialogue.set_page('main_menu')"
-        ]
-      }
-    },
-    {
       "id": "main_menu",
       "speaker": "npc",
       "lines": [
@@ -37,47 +26,62 @@
         "vertical": true,
         "options": [
           {
-            "text": "Silph Co. Rewards",
+            "text": {
+              "type": "expression",
+              "expression": "'Silph Co. Rewards: ' + q.run_script('ccs:config_silph_reward')"
+            },
             "value": "silph_reward",
             "action": [
-              "v.status_script = 'reward__silph_status';",
               "q.dialogue.set_page('silph_rewards_menu')"
             ]
           },
           {
-            "text": "NPC Spawning",
-            "value": "disable_npc",
+            "text": {
+              "type": "expression",
+              "expression": "'NPC Spawning Mode: ' + q.run_script('ccs:config_npc_spawning')"
+            },
+            "value": "npc_spawning",
             "action": [
-              "q.dialogue.set_page('npc_spawning_menu')"
+              "q.dialogue.set_page('npc_spawning')"
             ]
           },
           {
-            "text": "Oak's Welcome",
+            "text": {
+              "type": "expression",
+              "expression": "'Oak\\'s Welcome: ' + q.run_script('ccs:config_oak_welcome')"
+            },
             "value": "oak_welcome",
             "action": [
-              "v.status_script = 'config__oak_welcome_status';",
-              "q.dialogue.set_page('oak_welcome_menu')"
+              "q.dialogue.set_page('oak_welcome')"
             ]
           },
           {
-            "text": "Close Menu",
-            "value": "close",
+            "text": {
+              "type": "expression",
+              "expression": "'Leaders Team: ' + q.run_script('ccs:config_leaders_team')"
+            },
+            "value": "leaders_team",
             "action": [
-              "q.dialogue.close();"
+              "q.dialogue.set_page('leaders_team')"
             ]
+          },
+          {
+            "text": "Close",
+            "value": "close",
+            "action": "q.dialogue.close();"
+            
           }
         ]
       }
     },
     {
-      "id": "oak_welcome_menu",
+      "id": "silph_rewards_menu",
       "speaker": "npc",
       "lines": [
-        "Should Professor Oak welcome new players?",
-        " ",
+        "§nSilph Co. rewards",
         {
           "type": "expression",
-          "expression": "'Current: ' + q.run_script('ccs:' + v.status_script);"
+          "expression": "'Current: ' + q.run_script('ccs:config_silph_reward')"
         }
       ],
       "input": {
@@ -85,23 +89,23 @@
         "vertical": true,
         "options": [
           {
-            "text": "Yes",
-            "value": "yes",
-            "isSelectable": "v.data.disable_oak_welcome == 1",
+            "text": "Fixed",
+            "value": "fixed",
+            "isSelectable": "q.config.silph_random_rewards == 1",
             "action": [
-              "v.data.disable_oak_welcome = 0;",
-              "v.server.save_data();",
-              "q.dialogue.set_page('setting_updated')"
+              "q.config.silph_random_rewards = 0;",
+              "q.server.save_data();",
+              "q.dialogue.set_page('silph_rewards_menu')"
             ]
           },
           {
-            "text": "No",
-            "value": "no",
-            "isSelectable": "v.data.disable_oak_welcome == 0",
+            "text": "Random",
+            "value": "random",
+            "isSelectable": "q.config.silph_random_rewards == 0",
             "action": [
-              "v.data.disable_oak_welcome = 1;",
-              "v.server.save_data();",
-              "q.dialogue.set_page('setting_updated')"
+              "q.config.silph_random_rewards = 1;",
+              "q.server.save_data();",
+              "q.dialogue.set_page('silph_rewards_menu')"
             ]
           },
           {
@@ -115,28 +119,34 @@
       }
     },
     {
-      "id": "npc_spawning_menu",
+      "id": "npc_spawning",
       "speaker": "npc",
       "lines": [
-        "Select NPC Spawning Mode:"
+        "§nNPC Spawning Mode",
+        {
+          "type": "expression",
+          "expression": "'Current: ' + q.run_script('ccs:config_npc_spawning')"
+        }
       ],
       "input": {
         "type": "option",
         "vertical": true,
         "options": [
           {
-            "text": "Spawn All NPCs",
+            "text": "All",
             "value": "all",
+            "isSelectable": "q.config.npcs_enabled != 'all'",
             "action": [
               "q.run_command('/data modify storage ccs:config config.npcs_enabled set value \"all\"');",
-              "v.data.npcs_enabled = 'all';",
-              "v.server.save_data();",
-              "q.dialogue.set_page('npc_spawning_done')"
+              "q.config.npcs_enabled = 'all';",
+              "q.server.save_data();",
+              "q.dialogue.set_page('npc_spawning')"
             ]
           },
           {
-            "text": "Essential Only",
+            "text": "Nurse and shopkeepers only",
             "value": "essential_only",
+            "isSelectable": "q.config.npcs_enabled != 'essential_only'",
             "action": [
               "v.pending_mode = 'essential_only';",
               "q.dialogue.set_page('confirm_npc_wipe')"
@@ -145,6 +155,7 @@
           {
             "text": "Disable All NPCs",
             "value": "none",
+            "isSelectable": "q.config.npcs_enabled != 'none'",
             "action": [
               "v.pending_mode = 'none';",
               "q.dialogue.set_page('confirm_npc_wipe')"
@@ -180,40 +191,29 @@
             "value": "confirm",
             "action": [
               "q.run_command('/data modify storage ccs:config config.npcs_enabled set value \"' + v.pending_mode + '\"');",
-              "v.data.npcs_enabled = v.pending_mode;",
-              "v.server.save_data();",
-              "q.dialogue.set_page('npc_spawning_done')"
+              "q.config.npcs_enabled = v.pending_mode;",
+              "q.server.save_data();",
+              "q.dialogue.set_page('npc_spawning')"
             ]
           },
           {
             "text": "Cancel",
             "value": "cancel",
             "action": [
-              "q.dialogue.set_page('npc_spawning_menu')"
+              "q.dialogue.set_page('npc_spawning')"
             ]
           }
         ]
       }
     },
     {
-      "id": "npc_spawning_done",
+      "id": "oak_welcome",
       "speaker": "npc",
       "lines": [
-        "NPC setting updated."
-      ],
-      "input": [
-        "q.dialogue.set_page('main_menu');"
-      ]
-    },
-    {
-      "id": "silph_rewards_menu",
-      "speaker": "npc",
-      "lines": [
-        "Set Silph Co. rewards type:",
-        " ",
+        "§nProf Oak welcome new players",
         {
           "type": "expression",
-          "expression": "'Current: ' + q.run_script('ccs:' + v.status_script);"
+          "expression": "'Current: ' + q.run_script('ccs:config_oak_welcome')"
         }
       ],
       "input": {
@@ -221,23 +221,23 @@
         "vertical": true,
         "options": [
           {
-            "text": "Fixed",
-            "value": "fixed",
-            "isSelectable": "v.data.silph_random_rewards == 1",
+            "text": "Yes",
+            "value": "yes",
+            "isSelectable": "q.config.disable_oak_welcome != 0",
             "action": [
-              "v.data.silph_random_rewards = 0;",
-              "v.server.save_data();",
-              "q.dialogue.set_page('setting_updated')"
+              "q.config.disable_oak_welcome = 0;",
+              "q.server.save_data();",
+              "q.dialogue.set_page('oak_welcome')"
             ]
           },
           {
-            "text": "Random",
-            "value": "random",
-            "isSelectable": "v.data.silph_random_rewards == 0",
+            "text": "No",
+            "value": "no",
+            "isSelectable": "q.config.disable_oak_welcome != 1",
             "action": [
-              "v.data.silph_random_rewards = 1;",
-              "v.server.save_data();",
-              "q.dialogue.set_page('setting_updated')"
+              "q.config.disable_oak_welcome = 1;",
+              "q.server.save_data();",
+              "q.dialogue.set_page('oak_welcome')"
             ]
           },
           {
@@ -251,17 +251,48 @@
       }
     },
     {
-      "id": "setting_updated",
+      "id": "leaders_team",
       "speaker": "npc",
       "lines": [
+        "§nLeaders Team",
         {
           "type": "expression",
-          "expression": "'Updated to: ' + q.run_script('ccs:' + v.status_script);"
+          "expression": "'Current: ' + q.run_script('ccs:config_leaders_team')"
         }
       ],
-      "input": [
-        "q.dialogue.set_page('main_menu');"
-      ]
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Classic (teams from main games)",
+            "value": "classic",
+            "isSelectable": "q.config.leaders_team != 'classic'",
+            "action": [
+              "q.config.leaders_team = 'classic';",
+              "q.server.save_data();",
+              "q.dialogue.set_page('leaders_team')"
+            ]
+          },
+          {
+            "text": "Custom (teams from modded roms)",
+            "value": "custom",
+            "isSelectable": "q.config.leaders_team != 'custom'",
+            "action": [
+              "q.config.leaders_team = 'custom';",
+              "q.server.save_data();",
+              "q.dialogue.set_page('leaders_team')"
+            ]
+          },
+          {
+            "text": "Back",
+            "value": "back",
+            "action": [
+              "q.dialogue.set_page('main_menu')"
+            ]
+          }
+        ]
+      }
     }
   ]
 }

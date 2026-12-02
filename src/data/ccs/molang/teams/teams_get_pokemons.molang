@@ -1,0 +1,18 @@
+t.trainer_id = q.run_script('ccs:get_trainer_id');
+
+t.is_unique = q.is_included(t.trainer_id, 'elite_') || q.is_included(t.trainer_id, 'leader_') || q.is_included(t.trainer_id, 'rival_') || q.is_included(t.trainer_id, 'rocket_');
+
+t.is_unique ? {
+    q.run_script('ccs:set_loop_count');
+};
+
+q.config.leaders_team != 'classic' ? {
+    return q.run_script('ccs:teams__' + t.trainer_id);
+};
+
+! t.is_unique ? {
+    return q.run_script('ccs:teams__' + t.trainer_id);
+};
+
+return q.run_script('ccs:classic_teams__' + t.trainer_id);
+

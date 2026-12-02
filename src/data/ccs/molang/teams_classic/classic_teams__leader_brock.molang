@@ -1,0 +1,30 @@
+
+v.pokeball = 'heavy_ball';
+
+q.player.party.highest_level < 30 ? {
+	return q.array(
+		'geodude',
+		'onix'
+	);
+};
+
+q.player.party.highest_level < 50 ? {
+	return q.array(
+		'graveler',
+		'rhyhorn',
+		'omastar',
+		'kabutops',
+		'onix',
+		'golem',
+		'relicanth'
+	);
+};
+
+return q.array(
+	'onix held_item=cobblemon:eviolite',
+	'golem held_item=cobblemon:lum_berry',
+	'kabutops held_item=cobblemon:focus_sash',
+	'tyranitar held_item=cobblemon:chople_berry',
+	'aerodactyl held_item=cobblemon:choice_scarf',
+	'rhyperior held_item=cobblemon:expert_belt'
+);

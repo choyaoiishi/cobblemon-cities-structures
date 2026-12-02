@@ -1,0 +1,7 @@
+v.pokeball = 'fast_ball';
+
+return q.array(
+    'hitmonlee',
+    'hitmonchan',
+    'poliwrath'
+);

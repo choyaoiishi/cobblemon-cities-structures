@@ -1,4 +1,8 @@
 {
+  "initializationAction": [
+    "t.next_page = q.run_script('ccs:battle__landing');",
+    "q.dialogue.set_page(t.next_page);"
+  ],
   "speakers": {
     "npc": {
       "name": {
@@ -10,18 +14,21 @@
   },
   "pages": [
     {
-      "id": "line_0",
+      "id": "battle",
       "speaker": "npc",
-      "lines": [],
-      "input": {
-        "type": "auto-continue",
-        "delay": 0.01,
-        "allowSkip": false,
-        "action": [
-          "t.next_page = q.run_script('ccs:battle__landing');",
-          "q.dialogue.set_page(t.next_page);"
-        ]
-      }
+      "lines": [
+        "Well, I could use a warm-up before I face Blaine."
+      ],
+      "input": [
+        "v.min_level=50;",
+        "v.advancement='ccs:kanto/cinnabar/may';",
+        "q.npc.data.advancement=v.advancement;",
+        "q.npc.data.trainer_id='rival_may';",
+        "q.dialogue.close();",
+        "!q.is_blank(v.min_level) ? {q.npc.data.min_level=v.min_level;};",
+        "!q.is_blank(v.advancement) ?{ q.run_command('/execute at @e[type=marker,tag=rival_may,limit=1,sort=nearest] run tp ' + q.player.username() + ' ~ ~ ~ facing entity ' + q.npc.uuid() );};",
+        "q.npc.start_battle(q.player, 'single');"
+      ]
     },
     {
       "id": "line_1",
@@ -41,23 +48,6 @@
       ],
       "input": [
         "q.dialogue.set_page('battle');"
-      ]
-    },
-    {
-      "id": "battle",
-      "speaker": "npc",
-      "lines": [
-        "Well, I could use a warm-up before I face Blaine."
-      ],
-      "input": [
-        "v.min_level=50;",
-        "v.advancement='ccs:kanto/cinnabar/may';",
-        "q.npc.data.advancement=v.advancement;",
-        "q.npc.data.trainer_id='rival_may';",
-        "q.dialogue.close();",
-        "!q.is_blank(v.min_level) ? {q.npc.data.min_level=v.min_level;};",
-        "!q.is_blank(v.advancement) ?{ q.run_command('/execute at @e[type=marker,tag=rival_may,limit=1,sort=nearest] run tp ' + q.player.username() + ' ~ ~ ~ facing entity ' + q.npc.uuid() );};",
-        "q.npc.start_battle(q.player, 'single');"
       ]
     },
     {

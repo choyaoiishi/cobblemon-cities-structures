@@ -1,4 +1,4 @@
-q.run_script('ccs:set_loop_count');
+
 v.pokeball = 'great_ball';
 
 return q.array(

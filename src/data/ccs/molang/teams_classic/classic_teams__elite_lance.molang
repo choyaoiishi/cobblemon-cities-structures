@@ -1,0 +1,11 @@
+
+v.pokeball = 'timer_ball';
+
+return q.array(
+    'haxorus held_item=cobblemon:choice_scarf',
+    'hydreigon held_item=cobblemon:chople_berry',
+    'dragonite held_item=cobblemon:focus_sash',
+    'salamence held_item=cobblemon:expert_belt',
+    'kingdra held_item=cobblemon:scope_lens',
+    'flygon held_item=cobblemon:power_herb'
+);

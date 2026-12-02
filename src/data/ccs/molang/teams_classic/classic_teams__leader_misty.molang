@@ -1,0 +1,33 @@
+
+v.pokeball = 'net_ball';
+
+q.player.party.highest_level < 40 ? {
+	return q.array(
+		'staryu',
+		'starmie'
+	);
+};
+
+q.player.party.highest_level < 60 ? {
+	return q.array(
+		'golduck',
+		'quagsire',
+		'lapras',
+		'starmie',
+		'lanturn',
+		'floatzel',
+		'milotic'
+	);
+};
+
+return q.array(
+	'starmie held_item=cobblemon:petaya_berry',
+	'golduck held_item=cobblemon:water_gem',
+	'seaking held_item=cobblemon:wacan_berry',
+	'lapras held_item=cobblemon:ganlon_berry',
+	'slowbro held_item=cobblemon:apicot_berry',
+	'blastoise held_item=cobblemon:salac_berry',
+	'jellicent held_item=cobblemon:colbur_berry',
+	'swanna held_item=cobblemon:wacan_berry',
+	'carracosta held_item=cobblemon:chople_berry'
+);

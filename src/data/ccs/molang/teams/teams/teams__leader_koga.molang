@@ -7,5 +7,5 @@ return q.array(
     'drapion moves=wickedblow,crosspoison nature=adamant held_item=cobblemon:choice_scarf ability=sniper',
     'krookodile moves=wickedblow,earthquake,closecombat,stoneedge nature=adamant held_item=cobblemon:black_glasses ability=moxie',
     'nidoking moves=earthpower,poisonjab,icebeam,thunderbolt nature=rash held_item=cobblemon:life_orb ability=sheerforce',
-    'toxtricity moves=boomburst,overdrive,drainpunch,hiddenpower nature=rash ability=punkrock aspect=mega'
+    'toxtricity moves=boomburst,overdrive,drainpunch,hiddenpower nature=rash ability=punkrock'
 );

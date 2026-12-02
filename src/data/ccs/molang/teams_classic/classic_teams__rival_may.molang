@@ -1,0 +1,10 @@
+
+v.pokeball = 'love_ball';
+
+return q.array(
+    'swellow',
+    'raichu',
+    'wailord',
+    'breloom',
+    'blaziken'
+);

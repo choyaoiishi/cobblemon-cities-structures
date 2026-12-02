@@ -1,0 +1,35 @@
+
+v.pokeball = 'friend_ball';
+
+q.player.party.highest_level < 20 ? {
+	return q.array(
+    'treecko',
+    'wailmer'
+);
+};
+
+q.player.party.highest_level < 30 ? {
+return q.array(
+    'slugma',
+    'wailmer',
+    'grovyle'
+);
+};
+q.player.party.highest_level < 50 ? {
+return q.array(
+     'swellow',
+    'magcargo',
+    'wailord',
+    'raichu',
+    'sceptile'
+);
+};
+
+return q.array(
+    'swellow',
+    'raichu',
+    'magcargo',
+    'wailord',
+    'sceptile',
+    'tropius'
+);

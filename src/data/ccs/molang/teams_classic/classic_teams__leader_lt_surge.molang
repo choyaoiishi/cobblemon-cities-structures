@@ -1,0 +1,21 @@
+
+v.pokeball = 'fast_ball';
+
+q.player.party.highest_level < 50 ? {
+	return q.array(
+		'raichu',
+		'electrode',
+		'electrode',
+		'magneton',
+		'electabuzz'
+	);
+};
+
+return q.array(
+	'raichu held_item=cobblemon:life_orb',
+	'electrode held_item=cobblemon:focus_sash',
+	'magnezone held_item=cobblemon:air_balloon',
+	'electivire held_item=cobblemon:expert_belt',
+	'jolteon held_item=cobblemon:shuca_berry',
+	'lanturn held_item=cobblemon:wide_lens'
+);

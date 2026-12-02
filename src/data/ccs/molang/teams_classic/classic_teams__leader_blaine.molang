@@ -1,0 +1,11 @@
+
+v.pokeball = 'ultra_ball';
+
+return q.array(
+	'arcanine held_item=cobblemon:focus_sash',
+	'ninetales held_item=cobblemon:charti_berry',
+	'charizard held_item=cobblemon:life_orb',
+	'magmortar held_item=cobblemon:choice_scarf',
+	'flareon held_item=cobblemon:passho_berry',
+	'rapidash held_item=cobblemon:shuca_berry'
+);

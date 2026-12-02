@@ -1,0 +1,9 @@
+
+v.pokeball = 'great_ball';
+
+return q.array(
+    'arbok',
+    'vileplume',
+    'murkrow',
+    'muk'
+);

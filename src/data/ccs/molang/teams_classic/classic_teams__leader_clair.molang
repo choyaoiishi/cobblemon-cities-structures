@@ -1,0 +1,11 @@
+
+v.pokeball = 'ultra_ball';
+
+return q.array(
+    'kingdra held_item=cobblemon:chesto_berry',
+    'dragonite held_item=cobblemon:yache_berry',
+    'altaria held_item=cobblemon:leftovers',
+    'salamence held_item=cobblemon:dragon_gem',
+    'druddigon held_item=cobblemon:rocky_helmet',
+    'garchomp held_item=cobblemon:focus_sash'
+);

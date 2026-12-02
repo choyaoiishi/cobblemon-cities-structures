@@ -1,0 +1,24 @@
+
+v.pokeball = 'love_ball';
+
+q.player.party.highest_level < 70 ? {
+	return q.array(
+    'vileplume',
+    'jumpluff',
+    'tangrowth',
+    'victreebel',
+    'bellossom',
+    'roserade',
+    'shiftry'
+);
+};
+
+return q.array(
+    'vileplume held_item=cobblemon:grass_gem',
+    'venusaur held_item=cobblemon:sitrus_berry',
+    'victreebel held_item=cobblemon:salac_berry',
+    'exeggutor held_item=cobblemon:tanga_berry',
+    'tangrowth held_item=cobblemon:liechi_berry',
+    'bellossom held_item=cobblemon:fighting gem',
+    'cradily held_item=cobblemon:leftovers'
+);

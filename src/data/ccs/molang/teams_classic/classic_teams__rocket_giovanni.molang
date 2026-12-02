@@ -1,0 +1,38 @@
+
+v.pokeball = 'dusk_ball';
+
+q.player.party.highest_level < 60 ? {
+	return q.array(
+    'rhyhorn',
+    'kangaskhan',
+    'nidoking',
+    'nidoqueen',
+    'sandslash',
+    'marowak',
+    'dugtrio'
+);
+};
+
+q.player.party.highest_level < 70 ? {
+	return q.array(
+    'honchkrow',
+    'kangaskhan',
+    'nidoking',
+    'nidoqueen',
+    'sandslash',
+    'marowak',
+    'dugtrio'
+);
+};
+
+return q.array(
+    'honchkrow',
+    'kangaskhan',
+    'rhyperior held_item=cobblemon:life_orb',
+    'garchomp held_item=cobblemon:choice_scarf',
+    'nidoking held_item=cobblemon:choice_specs',
+    'gliscor held_item=cobblemon:flying_gem',
+    'krookodile held_item=cobblemon:expert_belt',
+    'hippowdon held_item=cobblemon:quick_claw',
+    'nidoqueen held_item=cobblemon:passho_berry'
+);

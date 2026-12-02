@@ -1,3 +1,0 @@
-v.data.silph_random_rewards == 1 ? return 'Random';
-
-return 'Fixed';

@@ -1,0 +1,11 @@
+
+v.pokeball = 'dusk_ball';
+
+return q.array(
+	'gengar',
+    'crobat',
+    'misdreavus',
+    'arbok',
+    'marowak aspect=alolan',
+    'gengar held_item=cobblemon:chesto_berry'
+);

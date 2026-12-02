@@ -1,4 +1,4 @@
-q.run_script('ccs:set_loop_count');
+
 v.pokeball = 'net_ball';
 
 q.player.party.highest_level < 40 ? {

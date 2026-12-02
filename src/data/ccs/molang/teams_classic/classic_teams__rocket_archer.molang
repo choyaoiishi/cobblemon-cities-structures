@@ -1,0 +1,28 @@
+
+v.pokeball = 'great_ball';
+
+q.player.party.highest_level < 35 ? {
+	return q.array(
+	'voltorb',
+	'zubat',
+	'koffing',
+	'houndour'
+	);
+};
+
+q.player.party.highest_level < 70 ? {
+	return q.array(
+	'electrode',
+	'golbat',
+	'weezing',
+	'houndoom'
+	);
+};
+
+return q.array(
+    'electrode',
+	'golbat',
+	'magmar',
+	'weezing',
+	'houndoom'
+);

@@ -1,3 +1,10 @@
+!q.player.party.has_usable_pokemon ? {
+	q.player.tell('&7&oYou have no usable Pokémon!');
+	q.dialogue.close();
+	return 'bye';
+};
+
+
 q.npc.data.battle_back_to_back == 1 && q.player.data.win == 1 ? return 'battle_2';
 
 q.player.data.win == 1 ? return 'win';
