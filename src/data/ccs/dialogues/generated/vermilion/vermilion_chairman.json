@@ -1,4 +1,11 @@
 {
+  "initializationAction": [
+    "v.reward_type='item';",
+    "v.reward='cobblemon:rare_candy';",
+    "t.reward_landing = q.run_script('ccs:reward__landing');",
+    "t.next_page = t.reward_landing == 'reward_give' ? 'line_1' : t.reward_landing;",
+    "q.dialogue.set_page(t.next_page)"
+  ],
   "speakers": {
     "npc": {
       "name": {
@@ -9,57 +16,6 @@
     }
   },
   "pages": [
-    {
-      "id": "line_0",
-      "speaker": "npc",
-      "lines": [],
-      "input": {
-        "type": "auto-continue",
-        "delay": 0.01,
-        "allowSkip": false,
-        "action": [
-          "v.reward_type='item';",
-          "v.reward='cobblemon:rare_candy';",
-          "t.reward_landing = q.run_script('ccs:reward__landing');",
-          "t.next_page = t.reward_landing == 'reward_give' ? 'line_1' : t.reward_landing;",
-          "q.dialogue.set_page(t.next_page)"
-        ]
-      }
-    },
-    {
-      "id": "reward_give",
-      "speaker": "npc",
-      "lines": [
-        "Thanks for hearing me out. I want you to have this!"
-      ],
-      "input": [
-        "q.run_script('ccs:give_reward');",
-        "q.dialogue.set_page('reward_gave');"
-      ]
-    },
-    {
-      "id": "reward_gave",
-      "speaker": "npc",
-      "lines": [
-        "It's a rare candy that makes Pok\u00e9mon stronger. I prefer making my Pok\u00e9mon stronger by battling, so you can have it."
-      ],
-      "input": [
-        "q.dialogue.close();"
-      ]
-    },
-    {
-      "id": "bye",
-      "speaker": "npc",
-      "lines": [],
-      "input": {
-        "type": "auto-continue",
-        "delay": 0.01,
-        "allowSkip": false,
-        "action": [
-          "q.dialogue.close();"
-        ]
-      }
-    },
     {
       "id": "line_1",
       "speaker": "npc",
@@ -279,6 +235,40 @@
       "input": [
         "q.dialogue.set_page('reward_give');"
       ]
+    },
+    {
+      "id": "reward_give",
+      "speaker": "npc",
+      "lines": [
+        "Thanks for hearing me out. I want you to have this!"
+      ],
+      "input": [
+        "q.run_script('ccs:give_reward');",
+        "q.dialogue.set_page('reward_gave');"
+      ]
+    },
+    {
+      "id": "reward_gave",
+      "speaker": "npc",
+      "lines": [
+        "It's a rare candy that makes Pok\u00e9mon stronger. I prefer making my Pok\u00e9mon stronger by battling, so you can have it."
+      ],
+      "input": [
+        "q.dialogue.close();"
+      ]
+    },
+    {
+      "id": "bye",
+      "speaker": "npc",
+      "lines": [],
+      "input": {
+        "type": "auto-continue",
+        "delay": 0.01,
+        "allowSkip": false,
+        "action": [
+          "q.dialogue.close();"
+        ]
+      }
     }
   ]
 }

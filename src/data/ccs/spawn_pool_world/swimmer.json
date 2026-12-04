@@ -15,7 +15,7 @@
             "condition": {
                 "canSeeSky": true,
                 "structures": [
-                    "ccs:cerulean"
+                   "#ccs:cities_with_water"
                 ]
             }
         }

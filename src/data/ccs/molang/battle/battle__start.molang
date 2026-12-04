@@ -1,0 +1,2 @@
+t.battle_type = q.npc.data.battle_type == 0 ? 'single' : q.npc.data.battle_type;
+q.npc.start_battle(q.player, t.battle_type);

@@ -1,4 +1,8 @@
 {
+  "initializationAction": [
+    "v.bank = 'pokemart';",
+    "q.dialogue.set_page('shop_1');"
+  ],
   "speakers": {
     "npc": {
       "name": {
@@ -18,20 +22,6 @@
       "input": [
         "q.dialogue.set_page('shop');"
       ]
-    },
-    {
-      "id": "shop",
-      "speaker": "npc",
-      "lines": [],
-      "input": {
-        "type": "auto-continue",
-        "delay": 0.01,
-        "allowSkip": false,
-        "action": [
-          "v.bank = 'pokemart';",
-          "q.dialogue.set_page('shop_1');"
-        ]
-      }
     },
     {
       "id": "shop_1",

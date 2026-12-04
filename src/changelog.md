@@ -1,3 +1,17 @@
+### 04-12-2026 - 1.0.23
+#### add
+- add #cities_with_water tag so water trainers can spawn there
+
+#### fix
+- add back the missing scientist in pewter museum
+- fix random trainers not spawning by default
+
+#### change
+- random trainers now use cobblemon:spawns/is_civilization for better mod support and to let city pokemon spawn
+- add cities to cobblemon's is_civilization tag
+- add #bca:villages to cobblemon's is_civilization tag so random trainers can spawn there too
+- add battle flow hooks so the rctmod datapack can change things
+
 ### 02-12-2026 - 1.0.22
 #### add
 - new server config for leaders team: 

@@ -4,6 +4,7 @@
 	return 'bye';
 };
 
+q.run_script('ccs:battle__pre_landing');
 
 q.npc.data.battle_back_to_back == 1 && q.player.data.win == 1 ? return 'battle_2';
 

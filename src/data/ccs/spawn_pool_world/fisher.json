@@ -23,8 +23,7 @@
             "condition": {
                 "canSeeSky": true,
                 "structures": [
-                    "ccs:cerulean",
-                    "ccs:ss_anne"
+                    "#ccs:cities_with_water"
                 ]
             }
         }

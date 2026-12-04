@@ -13,7 +13,7 @@
             "weight": 0.005,
             "level": "1",
             "weightMultiplier": {
-                "multiplier": 2000.0,
+                "multiplier": 20.0,
                 "condition": {
                     "structures": [
                         "ccs:ss_anne"
@@ -23,8 +23,7 @@
             "condition": {
                 "canSeeSky": true,
                 "structures": [
-                    "ccs:cerulean",
-                    "ccs:ss_anne"
+                    "#ccs:cities_with_water"
                 ]
             }
         }

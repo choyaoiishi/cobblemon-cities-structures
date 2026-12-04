@@ -1,4 +1,13 @@
 {
+  "initializationAction": [
+    "v.target_id='slowbro';",
+    "v.target_name='Slowbro';",
+    "v.pokemon_id='lickitung';",
+    "v.pokemon_name='Lickitung';",
+    "v.nickname='Marc';",
+    "t.next_page = q.run_script('ccs:trade__landing');",
+    "q.dialogue.set_page(t.next_page)"
+  ],
   "speakers": {
     "npc": {
       "name": {
@@ -9,25 +18,6 @@
     }
   },
   "pages": [
-    {
-      "id": "line_0",
-      "speaker": "npc",
-      "lines": [],
-      "input": {
-        "type": "auto-continue",
-        "delay": 0.01,
-        "allowSkip": false,
-        "action": [
-          "v.target_id='slowbro';",
-          "v.target_name='Slowbro';",
-          "v.pokemon_id='lickitung';",
-          "v.pokemon_name='Lickitung';",
-          "v.nickname='Marc';",
-          "t.next_page = q.run_script('ccs:trade__landing');",
-          "q.dialogue.set_page(t.next_page)"
-        ]
-      }
-    },
     {
       "id": "line_1",
       "speaker": "npc",

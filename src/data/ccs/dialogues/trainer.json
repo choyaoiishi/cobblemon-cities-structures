@@ -48,8 +48,8 @@
       ],
       "input": [
         "q.dialogue.close();",
-        "q.npc.start_battle(q.player, 'single');"
-      ]
+        "q.run_script('ccs:battle__start');"
+    ]
     },
     {
       "id": "win",

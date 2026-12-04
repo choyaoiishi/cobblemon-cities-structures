@@ -26,4 +26,6 @@ q.npc.config.dialogue_selection != 0 ? {
 	q.run_command('/loot spawn ' + q.npc.x() + ' ' + q.npc.y() + ' ' + q.npc.z() + ' loot ccs:trainers/' + t.loot);
 };
 
+q.run_script('ccs:battle__win_end');
+
 q.npc.run_dialogue(q.player, t.dialogue);

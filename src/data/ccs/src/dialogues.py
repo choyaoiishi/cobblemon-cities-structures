@@ -11,45 +11,43 @@ shop_template_path = src_dialogues_dir / "templates" / "shop.json"
 route_template_path = src_dialogues_dir / "templates" / "route.json"
 output_dialogues_dir = base_dir / ".." / "dialogues" / "generated"
 
-battle_init_action = [
-    "t.next_page = q.run_script('ccs:battle__landing');",
-    "q.dialogue.set_page(t.next_page);",
-]
+
+def load_json_object(path_obj):
+    # read json object safely from template file
+    if not path_obj.exists():
+        return {}
+    data = json.loads(path_obj.read_text(encoding="utf-8"))
+    return data if isinstance(data, dict) else {}
+
+
+def build_line_pages(lines, final_action):
+    # build dialogue pages from text lines
+    line_pages = []
+    total = len(lines)
+    for i, text in enumerate(lines):
+        p_num = i + 1
+        action = (
+            final_action
+            if p_num == total
+            else [f"q.dialogue.set_page('line_{p_num + 1}');"]
+        )
+        line_pages.append({
+            "id": f"line_{p_num}",
+            "speaker": "npc",
+            "lines": [text],
+            "input": action,
+        })
+    return line_pages
 
 
 def build_dialogue_files():
-    # load base and template files
-    base_template = (
-        json.loads(template_path.read_text(encoding="utf-8"))
-        if template_path.exists()
-        else {}
-    )
-
-    reward_raw = (
-        reward_template_path.read_text(encoding="utf-8")
-        if reward_template_path.exists()
-        else "[]"
-    )
-    battle_raw = (
-        battle_template_path.read_text(encoding="utf-8")
-        if battle_template_path.exists()
-        else "[]"
-    )
-    trade_raw = (
-        trade_template_path.read_text(encoding="utf-8")
-        if trade_template_path.exists()
-        else "[]"
-    )
-    shop_raw = (
-        shop_template_path.read_text(encoding="utf-8")
-        if shop_template_path.exists()
-        else "[]"
-    )
-    route_raw = (
-        route_template_path.read_text(encoding="utf-8")
-        if route_template_path.exists()
-        else "{}"
-    )
+    # load base and template json objects
+    base_template = load_json_object(template_path)
+    reward_template = load_json_object(reward_template_path)
+    battle_template = load_json_object(battle_template_path)
+    trade_template = load_json_object(trade_template_path)
+    shop_template = load_json_object(shop_template_path)
+    route_template = load_json_object(route_template_path)
 
     for json_file in src_dialogues_dir.glob("*.json"):
         prefix_name = json_file.stem
@@ -146,44 +144,40 @@ def build_dialogue_files():
                 "#bye_text": s_bye_text,
             }
 
+            def fill_template(tpl_obj):
+                # replace placeholders inside template json
+                tpl_str = json.dumps(tpl_obj)
+                for placeholder, val in replacements.items():
+                    escaped_val = json.dumps(str(val))[1:-1]
+                    tpl_str = tpl_str.replace(placeholder, escaped_val)
+                return json.loads(tpl_str)
+
+            init_actions = []
             pages = []
 
             if has_route:
-                template_str = route_raw
-                for placeholder, val in replacements.items():
-                    escaped_val = json.dumps(str(val))[1:-1]
-                    template_str = template_str.replace(placeholder, escaped_val)
-
-                dialogue_json = json.loads(template_str)
-
-                out_path = (
-                    output_dialogues_dir
-                    / prefix_name
-                    / f"{prefix_name}_{custom_id}.json"
-                )
-                out_path.parent.mkdir(parents=True, exist_ok=True)
-                out_path.write_text(
-                    json.dumps(dialogue_json, indent=2), encoding="utf-8"
-                )
-                continue
+                route_obj = fill_template(route_template)
+                init_actions = list(route_obj.get("initializationAction", []))
+                pages = list(route_obj.get("pages", []))
 
             elif has_trade:
-                template_str = trade_raw
-                for placeholder, val in replacements.items():
-                    escaped_val = json.dumps(str(val))[1:-1]
-                    template_str = template_str.replace(placeholder, escaped_val)
-
-                trade_pages = json.loads(template_str)
+                trade_obj = fill_template(trade_template)
+                init_actions = list(trade_obj.get("initializationAction", []))
+                trade_pages = list(trade_obj.get("pages", []))
+                if lines and trade_pages:
+                    first_id = trade_pages[0].get("id", "trade")
+                    pages.extend(
+                        build_line_pages(
+                            lines, [f"q.dialogue.set_page('{first_id}');"]
+                        )
+                    )
                 pages.extend(trade_pages)
 
             elif has_battle:
-                template_str = battle_raw
-                for placeholder, val in replacements.items():
-                    escaped_val = json.dumps(str(val))[1:-1]
-                    template_str = template_str.replace(placeholder, escaped_val)
-
-                battle_pages = json.loads(template_str)
-                for page in battle_pages:
+                battle_obj = fill_template(battle_template)
+                init_actions = list(battle_obj.get("initializationAction", []))
+                battle_pages = []
+                for page in battle_obj.get("pages", []):
                     pid = page.get("id")
                     if not has_reward and pid in ["reward_give", "reward_gave"]:
                         continue
@@ -192,27 +186,16 @@ def build_dialogue_files():
                             "t.next_page = q.run_script('ccs:battle__landing_win');",
                             "q.dialogue.set_page(t.next_page);",
                         ]
-                    pages.append(page)
+                    battle_pages.append(page)
 
                 if lines:
-                    normal_pages = []
-                    total = len(lines)
-                    for i, text in enumerate(lines):
-                        p_num = i + 1
-                        action = (
-                            ["q.dialogue.set_page('battle');"]
-                            if p_num == total
-                            else [f"q.dialogue.set_page('line_{p_num + 1}');"]
+                    pages.extend(
+                        build_line_pages(
+                            lines, ["q.dialogue.set_page('battle');"]
                         )
-                        normal_pages.append({
-                            "id": f"line_{p_num}",
-                            "speaker": "npc",
-                            "lines": [text],
-                            "input": action,
-                        })
-                    pages[1:1] = normal_pages
+                    )
                 else:
-                    auto_page = {
+                    pages.append({
                         "id": "line_1",
                         "speaker": "npc",
                         "lines": [],
@@ -222,82 +205,41 @@ def build_dialogue_files():
                             "allowSkip": False,
                             "action": "q.dialogue.set_page('battle')",
                         },
-                    }
-                    pages[1:1] = [auto_page]
+                    })
+                pages.extend(battle_pages)
 
             elif has_reward:
-                template_str = reward_raw
-                for placeholder, val in replacements.items():
-                    escaped_val = json.dumps(str(val))[1:-1]
-                    template_str = template_str.replace(placeholder, escaped_val)
-
-                reward_pages = json.loads(template_str)
+                reward_obj = fill_template(reward_template)
+                init_actions = list(reward_obj.get("initializationAction", []))
+                reward_pages = list(reward_obj.get("pages", []))
+                if lines:
+                    pages.extend(
+                        build_line_pages(
+                            lines, ["q.dialogue.set_page('reward_give');"]
+                        )
+                    )
                 pages.extend(reward_pages)
 
-                total = len(lines)
-                for i, text in enumerate(lines):
-                    p_num = i + 1
-                    action = (
-                        ["q.dialogue.set_page('reward_give');"]
-                        if p_num == total
-                        else [f"q.dialogue.set_page('line_{p_num + 1}');"]
-                    )
-                    pages.append({
-                        "id": f"line_{p_num}",
-                        "speaker": "npc",
-                        "lines": [text],
-                        "input": action,
-                    })
-
             elif has_shop:
-                template_str = shop_raw
-                for placeholder, val in replacements.items():
-                    escaped_val = json.dumps(str(val))[1:-1]
-                    template_str = template_str.replace(placeholder, escaped_val)
-
-                shop_pages = json.loads(template_str)
-
+                shop_obj = fill_template(shop_template)
+                init_actions = list(shop_obj.get("initializationAction", []))
+                shop_pages = list(shop_obj.get("pages", []))
                 if lines:
-                    normal_pages = []
-                    total = len(lines)
-                    for i, text in enumerate(lines):
-                        p_num = i + 1
-                        action = (
-                            ["q.dialogue.set_page('shop');"]
-                            if p_num == total
-                            else [f"q.dialogue.set_page('line_{p_num + 1}');"]
-                        )
-                        normal_pages.append({
-                            "id": f"line_{p_num}",
-                            "speaker": "npc",
-                            "lines": [text],
-                            "input": action,
-                        })
-                    pages.extend(normal_pages)
-                    pages.extend(shop_pages)
-                else:
-                    pages.extend(shop_pages)
+                    pages.extend(
+                        build_line_pages(lines, ["q.dialogue.set_page('shop');"])
+                    )
+                pages.extend(shop_pages)
 
             else:
-                total = len(lines)
-                for i, text in enumerate(lines):
-                    p_num = i + 1
-                    action = (
-                        ["q.dialogue.close();"]
-                        if p_num == total
-                        else [f"q.dialogue.set_page('line_{p_num + 1}');"]
-                    )
-                    pages.append({
-                        "id": f"line_{p_num}",
-                        "speaker": "npc",
-                        "lines": [text],
-                        "input": action,
-                    })
+                init_actions = list(
+                    base_template.get("initializationAction", [])
+                )
+                pages.extend(build_line_pages(lines, ["q.dialogue.close();"]))
 
             dialogue_json = {}
-            if has_battle:
-                # put battle init action before speakers
-                dialogue_json["initializationAction"] = battle_init_action
+            if init_actions:
+                # put initialization action before speakers
+                dialogue_json["initializationAction"] = init_actions
 
             dialogue_json["speakers"] = base_template.get(
                 "speakers",

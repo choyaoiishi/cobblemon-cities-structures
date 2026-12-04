@@ -1,24 +1,14 @@
-[
-
-    {
-      "id": "line_0",
-      "speaker": "npc",
-      "lines": [],
-      "input": {
-        "type": "auto-continue",
-        "delay": 0.01,
-        "allowSkip": false,
-        "action": [
-          "v.target_id='#target_id';",
-          "v.target_name='#target_name';",
-          "v.pokemon_id='#pokemon_id';",
-          "v.pokemon_name='#pokemon_name';",
-          "v.nickname='#nickname';",
-          "t.next_page = q.run_script('ccs:trade__landing');",
-          "q.dialogue.set_page(t.next_page)"
-        ]
-      }
-    },
+{
+  "initializationAction": [
+    "v.target_id='#target_id';",
+    "v.target_name='#target_name';",
+    "v.pokemon_id='#pokemon_id';",
+    "v.pokemon_name='#pokemon_name';",
+    "v.nickname='#nickname';",
+    "t.next_page = q.run_script('ccs:trade__landing');",
+    "q.dialogue.set_page(t.next_page)"
+  ],
+  "pages": [
     {
       "id": "line_1",
       "speaker": "npc",
@@ -104,4 +94,5 @@
         "q.dialogue.close();"
       ]
     }
-]
+  ]
+}

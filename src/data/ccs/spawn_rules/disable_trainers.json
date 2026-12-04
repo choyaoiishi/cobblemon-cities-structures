@@ -2,7 +2,7 @@
 	"components": [
 		{
 			"spawnDetailSelector": "q.is_included(v.spawn_detail.id, 'ccs_npc_')",
-			"spawnablePositionSelector": "t.world = v.spawnable_position.world(); t.data = t.world.server.data(); return t.data.npcs_enabled != 'all';",
+			"spawnablePositionSelector": "t.world = v.spawnable_position.world(); t.data = t.world.server.data(); return t.data.npcs_enabled != 0 && t.data.npcs_enabled != 'all';",
 			"type": "weight",
 			"weight": "0"
 		}

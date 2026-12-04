@@ -15,7 +15,7 @@
             "condition": {
                 "canSeeSky": true,
                 "structures": [
-                    "#ccs:cities"
+                    "#cobblemon:spawns/is_civilization"
                 ]
             }
         }

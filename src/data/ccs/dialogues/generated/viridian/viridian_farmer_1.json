@@ -1,4 +1,8 @@
 {
+  "initializationAction": [
+    "v.bank = 'farmer';",
+    "q.dialogue.set_page('shop_1');"
+  ],
   "speakers": {
     "npc": {
       "name": {
@@ -9,20 +13,6 @@
     }
   },
   "pages": [
-    {
-      "id": "shop",
-      "speaker": "npc",
-      "lines": [],
-      "input": {
-        "type": "auto-continue",
-        "delay": 0.01,
-        "allowSkip": false,
-        "action": [
-          "v.bank = 'farmer';",
-          "q.dialogue.set_page('shop_1');"
-        ]
-      }
-    },
     {
       "id": "shop_1",
       "speaker": "npc",

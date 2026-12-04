@@ -1,4 +1,14 @@
-[
+{
+  "initializationAction": [
+    "v.min_level=#min_level;",
+    "v.advancement='#advancement';",
+    "q.npc.data.advancement=v.advancement;",
+    "q.npc.data.trainer_id='#trainer_id';",
+    "q.npc.data.battle_type = '#battle_type';",
+    "t.next_page = q.run_script('ccs:battle__landing');",
+    "q.dialogue.set_page(t.next_page);"
+  ],
+  "pages": [
   {
     "id": "battle",
     "speaker": "npc",
@@ -6,14 +16,10 @@
       "#battle_text"
     ],
     "input": [
-      "v.min_level=#min_level;",
-      "v.advancement='#advancement';",
-      "q.npc.data.advancement=v.advancement;",
-      "q.npc.data.trainer_id='#trainer_id';",
       "q.dialogue.close();",
       "!q.is_blank(v.min_level) ? {q.npc.data.min_level=v.min_level;};",
       "!q.is_blank(v.advancement) ?{ q.run_command('/execute at @e[type=marker,tag=#trainer_id,limit=1,sort=nearest] run tp ' + q.player.username() + ' ~ ~ ~ facing entity ' + q.npc.uuid() );};",
-      "q.npc.start_battle(q.player, '#battle_type');"
+      "q.run_script('ccs:battle__start');"
     ]
   },
   {
@@ -72,4 +78,4 @@
       "action": ["q.dialogue.close();"]
     }
   }
-]
+]}

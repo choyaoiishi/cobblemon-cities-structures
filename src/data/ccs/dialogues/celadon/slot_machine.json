@@ -1,4 +1,5 @@
 {
+  "escapeAction": "q.dialogue.input();",
   "speakers": {
     "npc": {
       "name": {

@@ -1,5 +1,10 @@
 {
   "initializationAction": [
+    "v.min_level=65;",
+    "v.advancement='ccs:kanto/fuchsia/koga';",
+    "q.npc.data.advancement=v.advancement;",
+    "q.npc.data.trainer_id='leader_koga';",
+    "q.npc.data.battle_type = 'single';",
     "t.next_page = q.run_script('ccs:battle__landing');",
     "q.dialogue.set_page(t.next_page);"
   ],
@@ -13,23 +18,6 @@
     }
   },
   "pages": [
-    {
-      "id": "battle",
-      "speaker": "npc",
-      "lines": [
-        "You shall feel the despair of poison and sleep techniques!"
-      ],
-      "input": [
-        "v.min_level=65;",
-        "v.advancement='ccs:kanto/fuchsia/koga';",
-        "q.npc.data.advancement=v.advancement;",
-        "q.npc.data.trainer_id='leader_koga';",
-        "q.dialogue.close();",
-        "!q.is_blank(v.min_level) ? {q.npc.data.min_level=v.min_level;};",
-        "!q.is_blank(v.advancement) ?{ q.run_command('/execute at @e[type=marker,tag=leader_koga,limit=1,sort=nearest] run tp ' + q.player.username() + ' ~ ~ ~ facing entity ' + q.npc.uuid() );};",
-        "q.npc.start_battle(q.player, 'single');"
-      ]
-    },
     {
       "id": "line_1",
       "speaker": "npc",
@@ -48,6 +36,19 @@
       ],
       "input": [
         "q.dialogue.set_page('battle');"
+      ]
+    },
+    {
+      "id": "battle",
+      "speaker": "npc",
+      "lines": [
+        "You shall feel the despair of poison and sleep techniques!"
+      ],
+      "input": [
+        "q.dialogue.close();",
+        "!q.is_blank(v.min_level) ? {q.npc.data.min_level=v.min_level;};",
+        "!q.is_blank(v.advancement) ?{ q.run_command('/execute at @e[type=marker,tag=leader_koga,limit=1,sort=nearest] run tp ' + q.player.username() + ' ~ ~ ~ facing entity ' + q.npc.uuid() );};",
+        "q.run_script('ccs:battle__start');"
       ]
     },
     {

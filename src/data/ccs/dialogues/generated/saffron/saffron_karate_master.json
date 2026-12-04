@@ -1,5 +1,10 @@
 {
   "initializationAction": [
+    "v.min_level=55;",
+    "v.advancement='ccs:kanto/saffron/karate_master';",
+    "q.npc.data.advancement=v.advancement;",
+    "q.npc.data.trainer_id='karate_master';",
+    "q.npc.data.battle_type = 'single';",
     "t.next_page = q.run_script('ccs:battle__landing');",
     "q.dialogue.set_page(t.next_page);"
   ],
@@ -13,23 +18,6 @@
     }
   },
   "pages": [
-    {
-      "id": "battle",
-      "speaker": "npc",
-      "lines": [
-        "You wish to challenge us? Expect no mercy! Fwaaa!"
-      ],
-      "input": [
-        "v.min_level=55;",
-        "v.advancement='ccs:kanto/saffron/karate_master';",
-        "q.npc.data.advancement=v.advancement;",
-        "q.npc.data.trainer_id='karate_master';",
-        "q.dialogue.close();",
-        "!q.is_blank(v.min_level) ? {q.npc.data.min_level=v.min_level;};",
-        "!q.is_blank(v.advancement) ?{ q.run_command('/execute at @e[type=marker,tag=karate_master,limit=1,sort=nearest] run tp ' + q.player.username() + ' ~ ~ ~ facing entity ' + q.npc.uuid() );};",
-        "q.npc.start_battle(q.player, 'single');"
-      ]
-    },
     {
       "id": "line_1",
       "speaker": "npc",
@@ -48,6 +36,19 @@
       ],
       "input": [
         "q.dialogue.set_page('battle');"
+      ]
+    },
+    {
+      "id": "battle",
+      "speaker": "npc",
+      "lines": [
+        "You wish to challenge us? Expect no mercy! Fwaaa!"
+      ],
+      "input": [
+        "q.dialogue.close();",
+        "!q.is_blank(v.min_level) ? {q.npc.data.min_level=v.min_level;};",
+        "!q.is_blank(v.advancement) ?{ q.run_command('/execute at @e[type=marker,tag=karate_master,limit=1,sort=nearest] run tp ' + q.player.username() + ' ~ ~ ~ facing entity ' + q.npc.uuid() );};",
+        "q.run_script('ccs:battle__start');"
       ]
     },
     {

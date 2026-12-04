@@ -13,7 +13,7 @@
             "weight": 0.005,
             "level": "1",
             "weightMultiplier": {
-                "multiplier": 2.0,
+                "multiplier": 5.0,
                 "condition": {
                     "structures": [
                         "ccs:saffron",
@@ -24,7 +24,7 @@
             "condition": {
                 "canSeeSky": true,
                 "structures": [
-                    "#ccs:cities"
+                    "#cobblemon:spawns/is_civilization"
                 ]
             }
         }

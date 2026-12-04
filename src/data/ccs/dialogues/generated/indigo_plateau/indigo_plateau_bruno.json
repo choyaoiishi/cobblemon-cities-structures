@@ -1,5 +1,10 @@
 {
   "initializationAction": [
+    "v.min_level=85;",
+    "v.advancement='ccs:kanto/indigo_plateau/room_2';",
+    "q.npc.data.advancement=v.advancement;",
+    "q.npc.data.trainer_id='elite_bruno';",
+    "q.npc.data.battle_type = 'single';",
     "t.next_page = q.run_script('ccs:battle__landing');",
     "q.dialogue.set_page(t.next_page);"
   ],
@@ -13,23 +18,6 @@
     }
   },
   "pages": [
-    {
-      "id": "battle",
-      "speaker": "npc",
-      "lines": [
-        "We will grind you down with our superior power!"
-      ],
-      "input": [
-        "v.min_level=85;",
-        "v.advancement='ccs:kanto/indigo_plateau/room_2';",
-        "q.npc.data.advancement=v.advancement;",
-        "q.npc.data.trainer_id='elite_bruno';",
-        "q.dialogue.close();",
-        "!q.is_blank(v.min_level) ? {q.npc.data.min_level=v.min_level;};",
-        "!q.is_blank(v.advancement) ?{ q.run_command('/execute at @e[type=marker,tag=elite_bruno,limit=1,sort=nearest] run tp ' + q.player.username() + ' ~ ~ ~ facing entity ' + q.npc.uuid() );};",
-        "q.npc.start_battle(q.player, 'single');"
-      ]
-    },
     {
       "id": "line_1",
       "speaker": "npc",
@@ -68,6 +56,19 @@
       ],
       "input": [
         "q.dialogue.set_page('battle');"
+      ]
+    },
+    {
+      "id": "battle",
+      "speaker": "npc",
+      "lines": [
+        "We will grind you down with our superior power!"
+      ],
+      "input": [
+        "q.dialogue.close();",
+        "!q.is_blank(v.min_level) ? {q.npc.data.min_level=v.min_level;};",
+        "!q.is_blank(v.advancement) ?{ q.run_command('/execute at @e[type=marker,tag=elite_bruno,limit=1,sort=nearest] run tp ' + q.player.username() + ' ~ ~ ~ facing entity ' + q.npc.uuid() );};",
+        "q.run_script('ccs:battle__start');"
       ]
     },
     {

@@ -36,7 +36,7 @@ q.run_script('ccs:print');
 t.loop_index = 0;
 
 q.config.is_debug ? {
-    'v.loop_count =1';
+    v.loop_count =1;
 };
 
 t.pokemons_count <= v.loop_count ? {
@@ -69,7 +69,7 @@ loop(1024, {
             };
 
             q.config.is_debug ? {
-                't.level =1';
+                t.level =1;
             };
 
             t.iv_ev = ' ';

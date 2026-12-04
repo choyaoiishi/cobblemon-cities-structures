@@ -1,4 +1,11 @@
 {
+  "initializationAction": [
+    "v.reward_type='tm';",
+    "v.reward='counter';",
+    "t.reward_landing = q.run_script('ccs:reward__landing');",
+    "t.next_page = t.reward_landing == 'reward_give' ? 'line_1' : t.reward_landing;",
+    "q.dialogue.set_page(t.next_page)"
+  ],
   "speakers": {
     "npc": {
       "name": {
@@ -10,21 +17,14 @@
   },
   "pages": [
     {
-      "id": "line_0",
+      "id": "line_1",
       "speaker": "npc",
-      "lines": [],
-      "input": {
-        "type": "auto-continue",
-        "delay": 0.01,
-        "allowSkip": false,
-        "action": [
-          "v.reward_type='tm';",
-          "v.reward='counter';",
-          "t.reward_landing = q.run_script('ccs:reward__landing');",
-          "t.next_page = t.reward_landing == 'reward_give' ? 'line_1' : t.reward_landing;",
-          "q.dialogue.set_page(t.next_page)"
-        ]
-      }
+      "lines": [
+        "Oh, hi! I finally finished Pokemon!"
+      ],
+      "input": [
+        "q.dialogue.set_page('reward_give');"
+      ]
     },
     {
       "id": "reward_give",
@@ -59,16 +59,6 @@
           "q.dialogue.close();"
         ]
       }
-    },
-    {
-      "id": "line_1",
-      "speaker": "npc",
-      "lines": [
-        "Oh, hi! I finally finished Pokemon!"
-      ],
-      "input": [
-        "q.dialogue.set_page('reward_give');"
-      ]
     }
   ]
 }
