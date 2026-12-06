@@ -1,3 +1,14 @@
+### 05-12-2026 - 1.0.24
+#### add
+- add more dialogue lines for random trainers
+- welcome dialogue: if player choose not to teleport, now will ask if they wants a starter kit
+- in welcome, add starter kit prompt if user choose to not teleport
+- add a `welcome__end` hook at the end of the welcome dialogue for the rctmod compatibility datapack
+
+#### change
+- move the starter kit and Daisy starter kit to function tags so the rctmod compatibility datapack can add to them
+- speed up city teleporting so repeat teleports skip searching for the structure again
+
 ### 04-12-2026 - 1.0.23
 #### add
 - add #cities_with_water tag so water trainers can spawn there

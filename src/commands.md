@@ -13,3 +13,6 @@
 /kill @e[type=cobblemon:npc, sort=nearest, limit=1]
 
 https://github.com/TempusMMORPG/TempusScripts/blob/main---1.7.x/TempusNpcs/data/cobblemon/molang/kill_pokemon_entity.molang
+
+https://www.psypokes.com/dp/battletower_trainers.php
+https://bulbapedia.bulbagarden.net/wiki/User:TehPerson/List_of_Battle_Maison_Trainers%27_quotes

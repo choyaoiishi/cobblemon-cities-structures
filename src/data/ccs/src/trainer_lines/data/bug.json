@@ -1,42 +1,62 @@
 [
-  [
-    "Hey! You have Pokémon! Come on! Let's battle 'em!",
-    "No! My Pokémon can't hack it!",
-    "Ssh! You'll scare the bugs away. Another time, okay?"
-  ],
-  [
-    "Did you know that Pokémon evolve?",
-    "Oh! I lost!",
-    "Bug Pokémon evolve quickly. They're a lot of fun!"
-  ],
-  [
-    "You know, it just doesn't feel right if I don't use Bug Pokémon.",
-    "It's okay, losing is a fun part of Pokémon's appeal, too.",
-    "By the way, “appeal” is a weird word, if you think about it. Like, is it like an orange peel? Or like a ringing bell?"
-  ],
-  [
-    "Yeah, yeah, yeah! Look at all the Bug Pokémon!",
-    "I got beat while I was still busy celebrating!",
-    "I'm going to bring my little brother here next time."
-  ],
-  [
-    "Hey! I saw you in Viridian FOREST!",
-    "You beat me again!",
-    "There are other kinds of Pokémon than the ones you find in forests."
-  ],
-  [
-    "There aren't many bugs out here.",
-    "No! You're kidding!",
-    "I like bugs, so I'm going back to Viridian FOREST."
-  ],
-  [
-    "I got up early every day to raise my Pokémon from cocoons!",
-    "WHAT? What a total waste of time!",
-    "I have to collect more than bugs to get stronger..."
-  ],
-  [
-    "Go, my super Bug Pokémon!",
-    "My bugs...",
-    "If you don't like Bug Pokémon, you bug me!"
-  ]
+	[
+		"Hey! You have Pokémon! Come on! Let's battle 'em!",
+		"No! My Pokémon can't hack it!",
+		"Ssh! You'll scare the bugs away. Another time, okay?"
+	],
+	[
+		"Did you know that Pokémon evolve?",
+		"Oh! I lost!",
+		"Bug Pokémon evolve quickly. They're a lot of fun!"
+	],
+	[
+		"You know, it just doesn't feel right if I don't use Bug Pokémon.",
+		"It's okay, losing is a fun part of Pokémon's appeal, too.",
+		"By the way, “appeal” is a weird word, if you think about it. Like, is it like an orange peel? Or like a ringing bell?"
+	],
+	[
+		"Yeah, yeah, yeah! Look at all the Bug Pokémon!",
+		"I got beat while I was still busy celebrating!",
+		"I'm going to bring my little brother here next time."
+	],
+	[
+		"Hey! I saw you in Viridian FOREST!",
+		"You beat me again!",
+		"There are other kinds of Pokémon than the ones you find in forests."
+	],
+	[
+		"There aren't many bugs out here.",
+		"No! You're kidding!",
+		"I like bugs, so I'm going back to Viridian FOREST."
+	],
+	[
+		"I got up early every day to raise my Pokémon from cocoons!",
+		"WHAT? What a total waste of time!",
+		"I have to collect more than bugs to get stronger..."
+	],
+	[
+		"Go, my super Bug Pokémon!",
+		"My bugs...",
+		"If you don't like Bug Pokémon, you bug me!"
+	],
+	[
+		"I love bug Pokémon! I love my bug net even more!",
+		"It'd be cool if there was a bug net Pokémon.",
+		"I caught my Pokémon using my trusty bug net."
+	],
+	[
+		"The bugs are my minions, and I'm the boss. Are you prepared to lose?",
+		"We were mowed down...",
+		"My minions have learned the hard way!"
+	],
+	[
+		"I'm breaking out of my shell! I'm taking it to the next level!",
+		"Is it not my time yet? Do I need to stay in my shell longer?",
+		"It's like I've sprouted wings! Viva to the new me!"
+	],
+	[
+		"My room is always full of bugs. That drives my mom just wild.",
+		"Bugs are loose under my shirt. I'm starting to itch...",
+		"I want to collect more bug Pokémon for my bug appreciation station."
+	]
 ]

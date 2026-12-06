@@ -71,7 +71,7 @@
             "text": "Close Menu",
             "value": "close",
             "action": [
-              "q.dialogue.close();"
+              "q.dialogue.set_page('starter_kit_prompt');"
             ]
           }
         ]
@@ -141,7 +141,7 @@
             "value": "yes",
             "isSelectable": "v.data.kit_received!=1",
             "action": [
-              "q.run_command('execute as ' + q.player.username() + ' run function ccs:starter_kit');",
+              "q.run_command('execute as ' + q.player.username() + ' run function #ccs:starter_kit');",
               "q.player.play_sound_on_server('ccs:item_get','blocks');",
               "v.data.kit_received = 1; q.player.save_data();",
               "q.dialogue.set_page('kit_received');"
@@ -185,7 +185,8 @@
             "text": "Done",
             "value": "done",
             "action": [
-              "q.dialogue.close();"
+              "q.dialogue.close();",
+              "q.run_script('ccs:welcome__end');"
             ]
           }
         ]
@@ -205,7 +206,8 @@
             "text": "Done",
             "value": "done",
             "action": [
-              "q.dialogue.close();"
+              "q.dialogue.close();",
+              "q.run_script('ccs:welcome__end');"
             ]
           }
         ]
