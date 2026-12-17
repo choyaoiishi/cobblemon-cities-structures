@@ -1,4 +1,4 @@
-### 17-12-2026 - 1.0.25
+### 17-12-2026 - 1.1.00
 #### add
 add johto towns
 	- new bark town
