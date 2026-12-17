@@ -25,15 +25,9 @@
                             }
                         },
                         {
-                            "weight": 3,
-                            "data": {
-                                "Name": "minecraft:cyan_concrete"
-                            }
-                        },
-                        {
                             "weight": 1,
                             "data": {
-                                "Name": "minecraft:stripped_warped_hyphae"
+                                "Name": "minecraft:cyan_concrete"
                             }
                         }
                     ]

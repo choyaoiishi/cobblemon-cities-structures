@@ -3,33 +3,10 @@
     "fallback": "minecraft:empty",
     "elements": [
         {
-            "weight": 20,
-            "element": {
-                "element_type": "lithostitched:guaranteed",
-                "delegate": {
-                    "location": "ccs:houses/2x1/battlepad",
-                    "element_type": "minecraft:single_pool_element",
-                    "projection": "rigid",
-                    "processors": "ccs:fuchsia/general"
-                },
-                "min_depth": 3,
-                "count": 1
-            }
-        },
-        {
             "weight": 1,
             "element": {
                 "element_type": "minecraft:single_pool_element",
                 "location": "ccs:houses/fuchsia/2x1/torii",
-                "processors": "ccs:fuchsia/general",
-                "projection": "rigid"
-            }
-        },
-        {
-            "weight": 2,
-            "element": {
-                "element_type": "minecraft:single_pool_element",
-                "location": "ccs:houses/fuchsia/2x1/bamboo",
                 "processors": "ccs:fuchsia/general",
                 "projection": "rigid"
             }
@@ -48,19 +25,50 @@
             }
         },
         {
-            "weight": 5,
+            "weight": 100,
             "element": {
-                "element_type": "minecraft:single_pool_element",
-                "location": "ccs:houses/2x1/small",
-                "processors": "ccs:fuchsia/general",
-                "projection": "rigid"
+                "element_type": "lithostitched:guaranteed",
+                "delegate": {
+                    "location": "ccs:houses/fuchsia/2x1/display_1",
+                    "processors": "ccs:fuchsia/general",
+                    "element_type": "minecraft:single_pool_element",
+                    "projection": "rigid"
+                },
+                "count": 1
+            }
+        },
+        {
+            "weight": 100,
+            "element": {
+                "element_type": "lithostitched:guaranteed",
+                "delegate": {
+                    "location": "ccs:houses/fuchsia/2x1/display_2",
+                    "processors": "ccs:fuchsia/general",
+                    "element_type": "minecraft:single_pool_element",
+                    "projection": "rigid"
+                },
+                "count": 1
+            }
+        },
+        {
+            "weight": 20,
+            "element": {
+                "element_type": "lithostitched:guaranteed",
+                "delegate": {
+                    "location": "ccs:houses/2x1/battlepad",
+                    "element_type": "minecraft:single_pool_element",
+                    "projection": "rigid",
+                    "processors": "ccs:fuchsia/general"
+                },
+                "min_depth": 3,
+                "count": 1
             }
         },
         {
             "weight": 5,
             "element": {
                 "element_type": "minecraft:single_pool_element",
-                "location": "ccs:houses/2x1/small_1",
+                "location": "ccs:houses/2x1/japan",
                 "processors": "ccs:fuchsia/general",
                 "projection": "rigid"
             }

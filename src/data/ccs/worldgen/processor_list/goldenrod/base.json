@@ -1,0 +1,16 @@
+{
+    "processors": [
+        {
+            "processor_type": "lithostitched:block_swap",
+            "blocks": {
+                // base
+                "minecraft:crying_obsidian": "cobblefurnies:goldenrod_mosaic",
+                "minecraft:obsidian": "cobblefurnies:goldenrod_mosaic",
+                // side
+                "minecraft:birch_log": "minecraft:smooth_stone",
+                // road
+                "minecraft:birch_wood": "minecraft:stripped_dark_oak_log"
+            }
+        }
+    ]
+}

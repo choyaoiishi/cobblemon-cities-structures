@@ -12,7 +12,7 @@
             }
         },
         {
-            "weight": 10,
+            "weight": 50,
             "element": {
                 "element_type": "minecraft:single_pool_element",
                 "location": "ccs:foundations/2x1",

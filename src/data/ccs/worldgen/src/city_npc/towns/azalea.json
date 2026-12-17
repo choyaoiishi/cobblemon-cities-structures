@@ -1,0 +1,33 @@
+[
+	
+	{
+		"weight": 20,
+		"element": {
+			"element_type": "lithostitched:limited",
+			"delegate": {
+				"location": "ccs:city_npc/azalea/001"
+			},
+			"limit": 1
+		}
+	},
+	{
+		"weight": 20,
+		"element": {
+			"element_type": "lithostitched:limited",
+			"delegate": {
+				"location": "ccs:city_npc/azalea/002"
+			},
+			"limit": 1
+		}
+	},
+	{
+		"weight": 20,
+		"element": {
+			"element_type": "lithostitched:limited",
+			"delegate": {
+				"location": "ccs:city_npc/azalea/003"
+			},
+			"limit": 1
+		}
+	}
+]

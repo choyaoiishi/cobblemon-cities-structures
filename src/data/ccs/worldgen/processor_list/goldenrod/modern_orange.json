@@ -1,0 +1,22 @@
+{
+    "processors": [
+        {
+            "processor_type": "lithostitched:block_swap",
+            "blocks": {
+                // base
+                "minecraft:lime_terracotta": "minecraft:smooth_sandstone",
+                // frame horizon
+                "minecraft:green_wool": "minecraft:orange_terracotta",
+                // detail
+                "minecraft:green_concrete": "minecraft:cut_sandstone",
+                // frame vertical
+                "minecraft:green_terracotta": "minecraft:cut_red_sandstone",
+                "minecraft:glass_pane": "minecraft:cyan_stained_glass_pane",
+                // roof
+                "minecraft:deepslate_tile_slab": "minecraft:birch_slab",
+                "minecraft:deepslate_tiles": "minecraft:smooth_stone",
+                "cobblefurnies:black_curtain": "cobblefurnies:orange_curtain"
+            }
+        }
+    ]
+}

@@ -1,0 +1,15 @@
+{
+    "processors": [
+        {
+            "processor_type": "lithostitched:block_swap",
+            "blocks": {
+                "minecraft:crying_obsidian": "minecraft:sand",
+                "minecraft:obsidian": "minecraft:sand",
+                // road side
+                "minecraft:birch_log": "minecraft:smooth_sandstone",
+                // road
+                "minecraft:birch_wood": "minecraft:mushroom_stem"
+            }
+        }
+    ]
+}

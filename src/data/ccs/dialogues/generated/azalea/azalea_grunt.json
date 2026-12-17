@@ -1,0 +1,72 @@
+{
+  "initializationAction": [
+    "v.bank = '';",
+    "q.dialogue.set_page('line_1');"
+  ],
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    }
+  },
+  "pages": [
+    {
+      "id": "line_1",
+      "speaker": "npc",
+      "lines": [
+        "How would you like to have this tasty, nutritious Slowpoke tail?"
+      ],
+      "input": [
+        "q.dialogue.set_page('shop_1');"
+      ]
+    },
+    {
+      "id": "shop_1",
+      "speaker": "npc",
+      "lines": [
+        "For you right now, just $10,000! You'll want this!"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Buy",
+            "value": "buy",
+            "action": [
+              "q.run_command('/execute as ' + q.player.username() + ' run cobblemerchant open shop ccs:azalea/slowpoke');"
+            ]
+          },
+          {
+            "text": "Sell",
+            "value": "sell",
+            "isVisible": "!q.is_blank(v.bank)",
+            "action": [
+              "q.run_command('/execute as ' + q.player.username() + ' run cobblemerchant open bank ccs:');"
+            ]
+          },
+          {
+            "text": "See ya!",
+            "value": "bye",
+            "action": [
+              "q.dialogue.set_page('bye');"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bye",
+      "speaker": "npc",
+      "lines": [
+        "You don't want it? Then scram. Shoo!"
+      ],
+      "input": [
+        "q.dialogue.close();"
+      ]
+    }
+  ]
+}

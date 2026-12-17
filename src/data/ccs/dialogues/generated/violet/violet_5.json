@@ -1,0 +1,81 @@
+{
+  "initializationAction": [
+    "v.min_level=10;",
+    "v.advancement='';",
+    "q.npc.data.advancement=v.advancement;",
+    "q.npc.data.trainer_id='sage';",
+    "q.npc.data.battle_type = 'single';",
+    "t.next_page = q.run_script('ccs:battle__landing');",
+    "q.dialogue.set_page(t.next_page);"
+  ],
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    }
+  },
+  "pages": [
+    {
+      "id": "line_1",
+      "speaker": "npc",
+      "lines": [],
+      "input": {
+        "type": "auto-continue",
+        "delay": 0.01,
+        "allowSkip": false,
+        "action": "q.dialogue.set_page('battle')"
+      }
+    },
+    {
+      "id": "battle",
+      "speaker": "npc",
+      "lines": [
+        "Let me see how much you trust your Pok\u00e9mon."
+      ],
+      "input": [
+        "q.dialogue.close();",
+        "!q.is_blank(v.min_level) ? {q.npc.data.min_level=v.min_level;};",
+        "!q.is_blank(v.advancement) ?{ q.run_command('/execute at @e[type=marker,tag=sage,limit=1,sort=nearest] run tp ' + q.player.username() + ' ~ ~ ~ facing entity ' + q.npc.uuid() );};",
+        "q.run_script('ccs:battle__start');"
+      ]
+    },
+    {
+      "id": "win",
+      "speaker": "npc",
+      "lines": [
+        "Yes, your trust is real!"
+      ],
+      "escapeAction": "q.dialogue.input();",
+      "input": [
+        "t.next_page = q.run_script('ccs:battle__landing_win');",
+        "q.dialogue.set_page(t.next_page);"
+      ]
+    },
+    {
+      "id": "won",
+      "speaker": "npc",
+      "lines": [
+        "It is not far to the Elder."
+      ],
+      "input": [
+        "q.dialogue.close();"
+      ]
+    },
+    {
+      "id": "bye",
+      "speaker": "npc",
+      "lines": [],
+      "input": {
+        "type": "auto-continue",
+        "delay": 0.01,
+        "allowSkip": false,
+        "action": [
+          "q.dialogue.close();"
+        ]
+      }
+    }
+  ]
+}

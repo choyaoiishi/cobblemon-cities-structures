@@ -5,13 +5,30 @@
 		{
 			"weight": 150,
 			"element": {
-				"element_type": "lithostitched:guaranteed",
+				"element_type": "lithostitched:delegating",
 				"delegate": {
 					"location": "ccs:roads/s",
 					"processors": "ccs:#town_id/base",
 					"projection": "terrain_matching"
 				},
-				"count": 4
+				"allowed_depth": [
+					1,
+					4
+				],
+				"max_count": 4
+			}
+		},
+		{
+			"weight": 100,
+			"element": {
+				"element_type": "lithostitched:guaranteed",
+				"delegate": {
+					"location": "ccs:roads/t",
+					"processors": "ccs:#town_id/base",
+					"projection": "terrain_matching"
+				},
+				"count": 4,
+				"min_depth": 4
 			}
 		},
 		{
@@ -21,19 +38,64 @@
 			"projection": "terrain_matching"
 		},
 		{
-			"location": "ccs:roads/t",
-			"processors": "ccs:#town_id/base",
-			"projection": "terrain_matching"
+			"weight": 150,
+			"element": {
+				"element_type": "lithostitched:delegating",
+				"delegate": {
+					"location": "ccs:roads/x",
+					"processors": "ccs:#town_id/base",
+					"projection": "terrain_matching"
+				},
+				"allowed_depth": [
+					3,
+					64
+				]
+			}
 		},
 		{
-			"location": "ccs:roads/c",
-			"processors": "ccs:#town_id/base",
-			"projection": "terrain_matching"
+			"weight": 100,
+			"element": {
+				"element_type": "lithostitched:delegating",
+				"delegate": {
+					"location": "ccs:roads/t",
+					"processors": "ccs:#town_id/base",
+					"projection": "terrain_matching"
+				},
+				"allowed_depth": [
+					3,
+					64
+				]
+			}
 		},
 		{
-			"location": "ccs:roads/x",
-			"processors": "ccs:#town_id/base",
-			"projection": "terrain_matching"
+			"weight": 75,
+			"element": {
+				"element_type": "lithostitched:delegating",
+				"delegate": {
+					"location": "ccs:roads/c",
+					"processors": "ccs:#town_id/base",
+					"projection": "terrain_matching"
+				},
+				"allowed_depth": [
+					3,
+					64
+				]
+			}
+		},
+		{
+			"weight": 75,
+			"element": {
+				"element_type": "lithostitched:delegating",
+				"delegate": {
+					"location": "ccs:roads/c_2",
+					"processors": "ccs:#town_id/base",
+					"projection": "terrain_matching"
+				},
+				"allowed_depth": [
+					3,
+					64
+				]
+			}
 		},
 		{
 			"weight": 1,
@@ -41,6 +103,18 @@
 				"element_type": "lithostitched:delegating",
 				"delegate": {
 					"location": "ccs:roads/entrance",
+					"processors": "ccs:#town_id/road_entrance",
+					"projection": "terrain_matching"
+				},
+				"allow_bounding_box_collisions": true
+			}
+		},
+		{
+			"weight": 1,
+			"element": {
+				"element_type": "lithostitched:delegating",
+				"delegate": {
+					"location": "ccs:roads/entrance_s",
 					"processors": "ccs:#town_id/road_entrance",
 					"projection": "terrain_matching"
 				},

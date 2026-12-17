@@ -9,9 +9,8 @@
                             "destination": "ccs:saffron",
                             "decoration": "minecraft:banner_magenta",
                             "function": "minecraft:exploration_map",
-                            
                             "zoom": 4,
-"skip_existing_chunks": false
+                            "skip_existing_chunks": false
                         },
                         {
                             "function": "minecraft:set_name",

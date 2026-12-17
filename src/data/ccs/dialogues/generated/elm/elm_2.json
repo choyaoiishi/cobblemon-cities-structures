@@ -1,0 +1,105 @@
+{
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    }
+  },
+  "pages": [
+    {
+      "id": "line_1",
+      "speaker": "npc",
+      "lines": [
+        "What?! Professor Oak gave you a Pok\u00e9dex?"
+      ],
+      "input": [
+        "q.dialogue.set_page('line_2');"
+      ]
+    },
+    {
+      "id": "line_2",
+      "speaker": "npc",
+      "lines": [
+        "Th-that's incredible!"
+      ],
+      "input": [
+        "q.dialogue.set_page('line_3');"
+      ]
+    },
+    {
+      "id": "line_3",
+      "speaker": "npc",
+      "lines": [
+        "He is superb at seeing the potential of people as Trainers."
+      ],
+      "input": [
+        "q.dialogue.set_page('line_4');"
+      ]
+    },
+    {
+      "id": "line_4",
+      "speaker": "npc",
+      "lines": [
+        "Wow, I knew you were a little different."
+      ],
+      "input": [
+        "q.dialogue.set_page('line_5');"
+      ]
+    },
+    {
+      "id": "line_5",
+      "speaker": "npc",
+      "lines": [
+        "Things are going to be fun!"
+      ],
+      "input": [
+        "q.dialogue.set_page('line_6');"
+      ]
+    },
+    {
+      "id": "line_6",
+      "speaker": "npc",
+      "lines": [
+        "Your Pok\u00e9mon seem to really like you, so why don't you...take the Pok\u00e9mon Gym challenge?"
+      ],
+      "input": [
+        "q.dialogue.set_page('line_7');"
+      ]
+    },
+    {
+      "id": "line_7",
+      "speaker": "npc",
+      "lines": [
+        "If you manage to defeat all the Gym Leaders, you'll eventually challenge the Pok\u00e9mon League Champion!"
+      ],
+      "input": [
+        "q.dialogue.set_page('line_8');"
+      ]
+    },
+    {
+      "id": "line_8",
+      "speaker": "npc",
+      "lines": [
+        "...Or not! Ha ha!"
+      ],
+      "input": [
+        "q.dialogue.set_page('line_9');"
+      ]
+    },
+    {
+      "id": "line_9",
+      "speaker": "npc",
+      "lines": [
+        "Becoming the Champion is not at all easy, but you can certainly challenge Violet City's Gym."
+      ],
+      "input": [
+        "v.var_name = '2';",
+        "q.run_script('ccs:set_npc_variable');",
+        "q.dialogue.close();"
+      ]
+    }
+  ]
+}

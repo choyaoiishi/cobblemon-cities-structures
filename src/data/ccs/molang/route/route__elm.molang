@@ -1,0 +1,7 @@
+v.var_name = '2';
+q.run_script('ccs:get_npc_variable') == 1 ? return 'elm_3';
+
+v.var_name = '1';
+q.run_script('ccs:get_npc_variable') == 1 ? return 'elm_2';
+
+return 'elm_1';

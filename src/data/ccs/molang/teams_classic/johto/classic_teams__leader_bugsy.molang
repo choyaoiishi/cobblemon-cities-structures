@@ -1,0 +1,15 @@
+v.pokeball = 'nest_ball';
+
+q.player.party.highest_level < 20 ? {
+	return q.array(
+		'scyther',
+		'metapod',
+        'kakuna'
+	);
+};
+
+return q.array(
+    'scyther',
+    'butterfree',
+    'beedrill'
+);

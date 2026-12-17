@@ -25,12 +25,14 @@
                 "minecraft:spruce_door": "minecraft:dark_oak_door",
                 "minecraft:spruce_slab": "minecraft:dark_oak_slab",
                 "minecraft:spruce_planks": "minecraft:polished_tuff",
-               
+                "cobblefurnies:spruce_nightstand": "cobblefurnies:dark_oak_nightstand",
                 "cobblemon:black_plaque": "cobblemon:magenta_plaque",
-               
                 // lamp
-                "minecraft:polished_blackstone_wall": "minecraft:deepslate_tile_wall",
-                "minecraft:brick_slab": "minecraft:smooth_stone_slab"
+                "minecraft:polished_blackstone_slab": "minecraft:polished_deepslate_slab",
+                "minecraft:polished_blackstone": "minecraft:polished_deepslate",
+                "minecraft:polished_blackstone_wall": "minecraft:polished_deepslate_wall",
+                // deco
+                "minecraft:brick_slab": "minecraft:cut_sandstone_slab"
             }
         },
         {

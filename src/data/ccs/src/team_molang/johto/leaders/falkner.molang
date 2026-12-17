@@ -1,0 +1,8 @@
+return q.array(
+    'doduo moves=aerialace,roost,quickattack,growl ability=earlybird',
+    'farfetchd moves=aerialace,roost,furyattack,poisonjab ability=innerfocus',
+    'chatot moves=roost,agility,chatter,uproar ability=tangledfeet',
+    'murkrow moves=roost,aerialace,haze,feintattack held_item=cobblemon:oran_berry ability=superluck',
+    'swablu moves=roost,mirrormove,aerialace,solarbeam held_item=cobblemon:power_herb ability=naturalcure',
+    'pidgeotto moves=roost,aerialace,tackle,mudslap held_item=cobblemon:oran_berry ability=tangledfeet'
+);

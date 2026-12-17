@@ -13,6 +13,40 @@
       "function": "ccs:open_welcome"
     }
   },
+  "johto": {
+    "root": {
+      "title": "Johto Explorer",
+      "desc": "Discover any city in Johto",
+      "icon": "minecraft:cherry_sapling",
+      "parent": "ccs:root",
+      "any_of": [
+        {
+          "id": "visited_new_bark",
+          "structure": "ccs:johto/new_bark"
+        },
+        {
+          "id": "visited_violet",
+          "structure": "ccs:johto/violet"
+        },
+        {
+          "id": "visited_azalea",
+          "structure": "ccs:johto/azalea"
+        }
+      ]
+    },
+    "misc": {
+      "hidden_record": true
+    },
+    "leaders": {
+      "falkner": {
+        "hidden_record": true,
+        "parent": "ccs:johto/misc"
+      },
+      "bugsy": {
+        "hidden_record": true
+      }
+    }
+  },
   "kanto": {
     "root": {
       "title": "Kanto Explorer",
@@ -336,7 +370,7 @@
         }
       }
     },
-    "lavender":{
+    "lavender": {
       "coffin": {
         "hidden_record": true,
         "criteria": {

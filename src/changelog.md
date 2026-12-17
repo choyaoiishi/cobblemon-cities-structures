@@ -1,3 +1,27 @@
+### 17-12-2026 - 1.0.25
+#### add
+add johto towns
+	- new bark town
+	- violet town
+	- azalea town
+- add city sign to all city
+- add more variation for street lights
+- add pokemon display in fuchsia
+- add recycle bins deco
+
+#### change
+- change fuchsia houses to more traditional japanese look and interior
+- saffron and celadon
+	- made house taller, and redesign the interior
+	- updated ground and house colors to better match the game
+- change pallet player and gary house to 2 storey house
+- change prof oak texture to match other npcs
+
+#### fix
+- fixed city roads ending too early and making cities too small
+- fixed road entrances not lining up right on some buildings
+
+
 ### 05-12-2026 - 1.0.24
 #### add
 - add more dialogue lines for random trainers

@@ -1,0 +1,17 @@
+{
+    "processors": [
+        {
+            "processor_type": "lithostitched:block_swap",
+            "blocks": {
+                "minecraft:green_wool": "minecraft:polished_deepslate",
+                "minecraft:green_concrete": "minecraft:gray_wool",
+                "minecraft:green_terracotta": "minecraft:polished_deepslate",
+                "minecraft:lime_terracotta": "minecraft:gray_concrete",
+                "minecraft:glass_pane": "minecraft:orange_stained_glass_pane",
+                "minecraft:deepslate_tile_slab": "minecraft:prismarine_brick_slab",
+                "minecraft:deepslate_tiles": "minecraft:polished_deepslate",
+                "cobblefurnies:black_curtain": "cobblefurnies:gray_curtain"
+            }
+        }
+    ]
+}

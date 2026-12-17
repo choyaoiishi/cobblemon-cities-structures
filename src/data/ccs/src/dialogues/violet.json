@@ -1,0 +1,172 @@
+{
+    "falkner": {
+        "lines": [
+            "I'm Falkner, the Violet City Pokémon Gym Leader!",
+            "People say you can clip Flying-type Pokémon's wings with a jolt of electricity...",
+            "I won't allow such insults to bird Pokémon!"
+        ],
+        "battle": [
+            "leader_falkner",
+            "I'll show you the real power of the magnificent bird Pokémon!",
+            "...For pity's sake! My dad's cherished bird Pokémon... But a defeat is a defeat. All right. Take this Badge.",
+            "There are Pokémon Gyms in cities and towns ahead. You should test your skills at these Gyms. As for your next move... I would suggest Azalea Town.",
+            "15",
+            "ccs:johto/leaders/falkner"
+        ],
+        "reward": [
+            "tm",
+            "roost",
+            "Here, I also want you to have this.",
+            "TM51 contains Roost. It restores half the max HP."
+        ]
+    },
+    "elder": {
+        "lines": [
+            "So good of you to come here! Sprout Tower is a place of training.",
+            "People and Pokémon test their bonds to build a bright future together.",
+            "I am the final test."
+        ],
+        "battle": [
+            "elder_li",
+            "Allow me to check the ties between you and your Pokémon!",
+            "Hmmm... The way you battle is quite elegant. You should be able to stand up to Falkner.",
+            "I hope you learn and grow from your journey.",
+            "10",
+            "ccs:johto/azalea/elder_li"
+        ],
+        "reward": [
+            "tm",
+            "flash",
+            "And you should be able to make good use of this...",
+            "When a Pokémon learns Flash, you can illuminate caves no matter how dark they may be."
+        ]
+    },
+    "1": {
+        "lines": [
+            "Only those who reach the top will receive a wonderful move."
+        ]
+    },
+    "2": {
+        "lines": [
+            "Sprout Tower was built long ago as a place for Pokémon training."
+        ]
+    },
+    "3": {
+        "lines": [
+            "We stand guard in this tower. "
+        ],
+        "battle": [
+            "sage",
+            "Here, we express our gratitude to show our respect for all Pokémon.",
+            "Th-thank you!",
+            "All living beings coexist through cooperation. We must always be thankful for this.",
+            "10"
+        ]
+    },
+    "4": {
+        "battle": [
+            "sage",
+            "I train to find enlightenment in Pokémon!",
+            "This little squirt sure made me hurt!",
+            "As Pokémon grow stronger, so does the Trainer. No, wait. As the Trainer grows stronger, so do the Pokémon.",
+            "10"
+        ]
+    },
+    "5": {
+        "battle": [
+            "sage",
+            "Let me see how much you trust your Pokémon.",
+            "Yes, your trust is real!",
+            "It is not far to the Elder.",
+            "10"
+        ]
+    },
+    "6": {
+        "battle": [
+            "sage",
+            "I sway like leaves in the wind...",
+            "Oh, I'm weak!",
+            "I tried to copy BELLSPROUT's gentle movements for battle... But I didn't train well enough.",
+            "10"
+        ]
+    },
+    "7": {
+        "lines": [
+            "Falkner, from the Violet City Pokémon Gym, is a fine Trainer!",
+            "He inherited his father's Gym and has done a great job with it."
+        ]
+    },
+    "8": {
+        "lines": [
+            "We care about the traditional buildings around here.",
+            "That's why even the Poké Mart and Pokémon Center are painted a bit somberly to blend in."
+        ]
+    },
+    "9": {
+        "trade": [
+            "bellsprout",
+            "Bellsprout",
+            "onix",
+            "Onix",
+            "Rocky"
+        ]
+    },
+    "pokemart": {
+        "lines": [],
+        "shop": [
+            "violet/pokemart",
+            "pokemart",
+            "Welcome! What do you need?",
+            "Please come again!"
+        ]
+    },
+    "guide": {
+        "lines": [
+            "Welcome to Violet City!",
+            "This old village is still surrounded by trees and other scenery.",
+            "What would you like to learn about?"
+        ],
+        "options": {
+            "Gym": {
+                "lines": [
+                    "Yo! Champ in the making!",
+                    "You must be here to challenge Falkner, the Gym Leader, right?",
+                    "You are quite welcome.",
+                    "...Almost!",
+                    "This city has a tower called the Sprout Tower where Trainers come to train themselves.",
+                    "Challenging Falkner may be too difficult if you haven't gone through their training.",
+                    "Ha ha ha!"
+                ]
+            },
+            "Top 3": {
+                "lines": [
+                    "Announcing the top 3 in Violet City!",
+                    "Number three is... Ta-da!",
+                    "The arched bridge!",
+                    "This bridge extends over the river running through the town, and is so round it reminds the residents of a drum.",
+                    "Moving on, number two is... Ta-da!",
+                    "The stylish Pokémon Center!",
+                    "This Pokémon Center is painted in natural colors so as to blend in with the beautiful scenery around it, rather than standing out.",
+                    "Very stylish!",
+                    "And the number one thing is... Ta-da!",
+                    "Sprout Tower!",
+                    "Sprout Tower is always slowly swaying back and forth, and it's the place where Trainers practice if they're aiming for the top!",
+                    "It's strict, which is why it's popular, and that's why it's our splendid number one!"
+                ]
+            },
+            "Map": "violet_give_map",
+            "Nothing": "close"
+        }
+    },
+    "give_map": {
+        "lines": [
+            "Heading to Azalea Town?"
+        ],
+        "reward": [
+            "loot",
+            "maps/johto/azalea",
+            "Here, take this map!",
+            "Use that map to find your way to Azalea Town! Travel safe!"
+        ]
+    }
+}

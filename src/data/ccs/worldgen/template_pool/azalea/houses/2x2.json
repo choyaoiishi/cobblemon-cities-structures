@@ -1,0 +1,60 @@
+{
+    "template_pools": "ccs:azalea/houses/2x2",
+    "fallback": "minecraft:empty",
+    "elements": [
+        {
+            "weight": 150,
+            "element": {
+                "element_type": "lithostitched:limited",
+                "delegate": {
+                    "location": "ccs:houses/2x2/pokecenter",
+                    "element_type": "minecraft:single_pool_element",
+                    "projection": "rigid",
+                    "processors": "ccs:azalea/general"
+                },
+                "limit": 1
+            }
+        },
+        {
+            "weight": 150,
+            "element": {
+                "element_type": "lithostitched:limited",
+                "delegate": {
+                    "location": "ccs:houses/2x2/pokemart",
+                    "element_type": "minecraft:single_pool_element",
+                    "projection": "rigid",
+                    "processors": "ccs:azalea/general"
+                },
+                "limit": 1
+            }
+        },
+        {
+            "weight": 150,
+            "element": {
+                "element_type": "lithostitched:limited",
+                "delegate": {
+                    "location": "ccs:houses/azalea/2x2/gym",
+                    "element_type": "minecraft:single_pool_element",
+                    "projection": "rigid",
+                    "processors": "ccs:azalea/general"
+                },
+                "limit": 1
+            }
+        },
+        {
+            "weight": 150,
+            "element": {
+                "element_type": "lithostitched:delegating",
+                "delegate": {
+                    "location": "ccs:houses/azalea/2x2/well",
+                    "processors": "ccs:azalea/well",
+                    "element_type": "minecraft:single_pool_element",
+                    "projection": "rigid"
+                },
+                "allow_bounding_box_collisions": true,
+                "min_depth": 3,
+                "forced_count": 1
+            }
+        }
+    ]
+}

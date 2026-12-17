@@ -1,0 +1,12 @@
+{
+    "processors": [
+        {
+            "processor_type": "lithostitched:reference",
+            "processor_lists": [
+                "ccs:azalea/base",
+                "ccs:others/cobblestone/mossy_stone",
+                "ccs:others/weathered_stone_bricks"
+            ]
+        }
+    ]
+}

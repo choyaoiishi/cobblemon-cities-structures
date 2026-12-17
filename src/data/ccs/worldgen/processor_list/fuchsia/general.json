@@ -3,20 +3,21 @@
         {
             "processor_type": "lithostitched:block_swap",
             "blocks": {
-                "minecraft:stripped_warped_hyphae": "minecraft:stripped_dark_oak_wood",
-                "minecraft:prismarine_bricks": "minecraft:light_blue_concrete",
+                "minecraft:stripped_warped_hyphae": "minecraft:dark_oak_planks",
+                "minecraft:prismarine_bricks": "minecraft:dark_prismarine",
                 "minecraft:stripped_spruce_wood": "minecraft:stripped_dark_oak_wood",
-                "minecraft:stripped_oak_wood": "minecraft:smooth_quartz",
-                "minecraft:stone_brick_stairs": "minecraft:andesite_stairs",
-                "minecraft:stone_brick_wall": "minecraft:andesite_wall",
-                "minecraft:stone_bricks": "minecraft:andesite_planks",
-                "minecraft:stone_brick_slab": "minecraft:andesite_slab",
+                "minecraft:stripped_oak_wood": "minecraft:white_wool",
+                // "minecraft:stone_brick_stairs": "minecraft:andesite_stairs",
+                // "minecraft:stone_brick_wall": "minecraft:andesite_wall",
+                // "minecraft:stone_bricks": "minecraft:andesite_planks",
+                // "minecraft:stone_brick_slab": "minecraft:andesite_slab",
                 "minecraft:oak_leaves": "minecraft:mangrove_leaves",
-                
                 // "minecraft:spruce_trapdoor": "minecraft:mangrove_trapdoor",
                 // "minecraft:spruce_fence": "minecraft:mangrove_fence",
                 // "minecraft:spruce_door": "minecraft:mangrove_door",
                 // "minecraft:spruce_slab": "minecraft:mangrove_slab",
+                // torii
+                "minecraft:prismarine_brick_slab": "minecraft:dark_prismarine_slab",
                 // furnies
                 "cobblefurnies:black_sofa": "cobblefurnies:brown_sofa",
                 "cobblefurnies:black_armchair": "cobblefurnies:brown_armchair",

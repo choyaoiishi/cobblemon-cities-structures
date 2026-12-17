@@ -1,0 +1,15 @@
+{
+    "template_pools": "ccs:new_bark/houses/start",
+    "fallback": "minecraft:empty",
+    "elements": [
+        {
+            "weight": 1,
+            "element": {
+                "element_type": "minecraft:single_pool_element",
+                "location": "ccs:houses/1x1/start",
+                "processors": "ccs:new_bark/general",
+                "projection": "rigid"
+            }
+        }
+    ]
+}

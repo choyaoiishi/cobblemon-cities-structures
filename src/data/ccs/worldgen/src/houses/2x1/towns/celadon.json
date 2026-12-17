@@ -1,6 +1,7 @@
 [
 	"tree",
-	"modern_2",
+	"modern",
+	"battlepad",
 	{
 		"weight": 100,
 		"element": {

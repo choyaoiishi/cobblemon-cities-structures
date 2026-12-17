@@ -1,0 +1,12 @@
+{
+    "processors": [
+        {
+            "processor_type": "lithostitched:reference",
+            "processor_lists": [
+                "ccs:violet/base",
+                "ccs:others/purple",
+                "ccs:others/weathered_stone_bricks"
+            ]
+        }
+    ]
+}

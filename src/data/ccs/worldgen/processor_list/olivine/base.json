@@ -1,0 +1,15 @@
+{
+    "processors": [
+        {
+            "processor_type": "lithostitched:block_swap",
+            "blocks": {
+                "minecraft:crying_obsidian": "minecraft:quartz_pillar",
+                "minecraft:obsidian": "minecraft:quartz_pillar",
+                // road side
+                "minecraft:birch_log": "minecraft:smooth_stone",
+                // road
+                "minecraft:birch_wood": "minecraft:cyan_terracotta"
+            }
+        }
+    ]
+}

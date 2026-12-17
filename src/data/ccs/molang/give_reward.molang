@@ -17,6 +17,14 @@ v.reward_type == 'item' ? {
 	return 1;
 };
 
+v.reward_type == 'loot' ? {
+	q.run_command('loot give ' + q.player.username() + ' loot ccs:' + v.reward);
+	q.player.play_sound_on_server('ccs:item_get','blocks');
+
+    q.set_variable(q.npc.data, t.player + '_reward_gave', 1);
+	return 1;
+};
+
 v.reward_type == 'function' ? {
 	q.run_command('execute as ' + q.player.username() + ' run function ccs:' + v.reward);
 	q.player.play_sound_on_server('ccs:item_get','blocks');

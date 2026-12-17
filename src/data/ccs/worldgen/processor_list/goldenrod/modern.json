@@ -1,0 +1,24 @@
+{
+    "processors": [
+        {
+            "processor_type": "lithostitched:apply_random",
+            "mode": "per_piece",
+            "processor_lists": [
+                {
+                    "weight": 1,
+                    "data": "ccs:goldenrod/modern_orange"
+                },
+                {
+                    "weight": 1,
+                    "data": "ccs:goldenrod/modern_gray"
+                }
+            ]
+        },
+        {
+            "processor_type": "lithostitched:reference",
+            "processor_lists": [
+                "ccs:goldenrod/general"
+            ]
+        }
+    ]
+}

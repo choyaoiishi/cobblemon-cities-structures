@@ -1,0 +1,74 @@
+{
+  "criteria": {
+    "visited_new_bark": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:johto/new_bark"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "visited_violet": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:johto/violet"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "visited_azalea": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:johto/azalea"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false,
+    "icon": {
+      "id": "minecraft:cherry_sapling"
+    },
+    "title": {
+      "text": "Johto Explorer"
+    },
+    "description": {
+      "text": "Discover any city in Johto"
+    }
+  },
+  "requirements": [
+    [
+      "visited_new_bark",
+      "visited_violet",
+      "visited_azalea"
+    ]
+  ],
+  "parent": "ccs:root"
+}

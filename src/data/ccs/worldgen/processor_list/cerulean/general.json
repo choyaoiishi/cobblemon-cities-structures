@@ -32,6 +32,8 @@
                 "minecraft:black_bed": "minecraft:cyan_bed",
                 // lamp
                 "minecraft:polished_blackstone_wall": "minecraft:andesite_wall",
+                                "minecraft:polished_blackstone_slab": "minecraft:quartz_slab",
+                                "minecraft:polished_blackstone": "minecraft:quartz_bricks",
                 // deco
                 "minecraft:brick_slab": "minecraft:quartz_slab"
             }

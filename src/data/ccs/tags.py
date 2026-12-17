@@ -42,8 +42,31 @@ TOWN_BIOMES = {
     ],
     "ss_anne": [
         "#cobblemon:is_lukewarm_and_temperate_ocean"
+    ],
+    "johto/violet": [
+        "#cobblemon:is_forest"
+    ],
+    "johto/azalea": [
+        "#cobblemon:is_forest"
+    ],
+     "johto/new_bark": [
+        "#cobblemon:is_plains"
+    ],
+     "johto/goldenrod": [
+        "#cobblemon:is_plains"
+    ],
+     "johto/ecruteak": [
+        "#cobblemon:is_spooky"
+    ],
+    "johto/olivine": [
+        "#cobblemon:is_coast",
+        "#cobblemon:is_tropical_island"
     ]
-
+    ,
+    "johto/cianwood": [
+        "#cobblemon:is_coast",
+        "#cobblemon:is_tropical_island"
+    ]
 }
 
 OUTPUT_DIR = "./tags/worldgen/biome"

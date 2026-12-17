@@ -1,0 +1,227 @@
+{
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    }
+  },
+  "pages": [
+    {
+      "id": "line_1",
+      "speaker": "npc",
+      "lines": [
+        "Welcome to Azalea Town!"
+      ],
+      "input": [
+        "q.dialogue.set_page('line_2');"
+      ]
+    },
+    {
+      "id": "line_2",
+      "speaker": "npc",
+      "lines": [
+        "A town where people and Pok\u00e9mon live together in simple harmony."
+      ],
+      "input": [
+        "q.dialogue.set_page('options_1');"
+      ]
+    },
+    {
+      "id": "options_1",
+      "speaker": "npc",
+      "lines": [
+        "What would you like to learn about?"
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Gym",
+            "value": "gym",
+            "action": [
+              "q.dialogue.set_page('gym_1');"
+            ]
+          },
+          {
+            "text": "Top 3",
+            "value": "top_3",
+            "action": [
+              "q.dialogue.set_page('top_3_1');"
+            ]
+          },
+          {
+            "text": "Nothing",
+            "value": "nothing",
+            "action": [
+              "q.dialogue.close();"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "gym_1",
+      "speaker": "npc",
+      "lines": [
+        "Yo, challenger!"
+      ],
+      "input": [
+        "q.dialogue.set_page('gym_2');"
+      ]
+    },
+    {
+      "id": "gym_2",
+      "speaker": "npc",
+      "lines": [
+        "Bugsy's young, but he's a master of Bug-type Pok\u00e9mon!"
+      ],
+      "input": [
+        "q.dialogue.set_page('gym_3');"
+      ]
+    },
+    {
+      "id": "gym_3",
+      "speaker": "npc",
+      "lines": [
+        "It's going to be tough without my advice."
+      ],
+      "input": [
+        "q.dialogue.set_page('gym_4');"
+      ]
+    },
+    {
+      "id": "gym_4",
+      "speaker": "npc",
+      "lines": [
+        "Let's see... Bug-type Pok\u00e9mon don't like fire."
+      ],
+      "input": [
+        "q.dialogue.set_page('gym_5');"
+      ]
+    },
+    {
+      "id": "gym_5",
+      "speaker": "npc",
+      "lines": [
+        "Flying-type moves are super effective, too."
+      ],
+      "input": [
+        "q.dialogue.close();"
+      ]
+    },
+    {
+      "id": "top_3_1",
+      "speaker": "npc",
+      "lines": [
+        "Announcing the top 3 in Azalea Town!"
+      ],
+      "input": [
+        "q.dialogue.set_page('top_3_2');"
+      ]
+    },
+    {
+      "id": "top_3_2",
+      "speaker": "npc",
+      "lines": [
+        "Number three is... Ta-da!"
+      ],
+      "input": [
+        "q.dialogue.set_page('top_3_3');"
+      ]
+    },
+    {
+      "id": "top_3_3",
+      "speaker": "npc",
+      "lines": [
+        "FARFETCH'D's charcoal!"
+      ],
+      "input": [
+        "q.dialogue.set_page('top_3_4');"
+      ]
+    },
+    {
+      "id": "top_3_4",
+      "speaker": "npc",
+      "lines": [
+        "This town is famous for the charcoal that the FARFETCH'D make with materials they gather themselves."
+      ],
+      "input": [
+        "q.dialogue.set_page('top_3_5');"
+      ]
+    },
+    {
+      "id": "top_3_5",
+      "speaker": "npc",
+      "lines": [
+        "Moving on, number two is... Ta-da!"
+      ],
+      "input": [
+        "q.dialogue.set_page('top_3_6');"
+      ]
+    },
+    {
+      "id": "top_3_6",
+      "speaker": "npc",
+      "lines": [
+        "SLOWPOKE Well!"
+      ],
+      "input": [
+        "q.dialogue.set_page('top_3_7');"
+      ]
+    },
+    {
+      "id": "top_3_7",
+      "speaker": "npc",
+      "lines": [
+        "Also known as Rainmaker Well, SLOWPOKE Well is a popular sightseeing spot."
+      ],
+      "input": [
+        "q.dialogue.set_page('top_3_8');"
+      ]
+    },
+    {
+      "id": "top_3_8",
+      "speaker": "npc",
+      "lines": [
+        "And the number one thing is... Ta-da!"
+      ],
+      "input": [
+        "q.dialogue.set_page('top_3_9');"
+      ]
+    },
+    {
+      "id": "top_3_9",
+      "speaker": "npc",
+      "lines": [
+        "Kurt!"
+      ],
+      "input": [
+        "q.dialogue.set_page('top_3_10');"
+      ]
+    },
+    {
+      "id": "top_3_10",
+      "speaker": "npc",
+      "lines": [
+        "Kurt is quite the talented Pok\u00e9 Ball Creator, using old-fashioned techniques."
+      ],
+      "input": [
+        "q.dialogue.set_page('top_3_11');"
+      ]
+    },
+    {
+      "id": "top_3_11",
+      "speaker": "npc",
+      "lines": [
+        "He's a great carver, and that's why he's our splendid number one!"
+      ],
+      "input": [
+        "q.dialogue.close();"
+      ]
+    }
+  ]
+}

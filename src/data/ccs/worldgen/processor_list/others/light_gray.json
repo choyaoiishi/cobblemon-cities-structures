@@ -29,12 +29,6 @@
                             "data": {
                                 "Name": "minecraft:light_gray_wool"
                             }
-                        },
-                        {
-                            "weight": 1,
-                            "data": {
-                                "Name": "minecraft:polished_andesite"
-                            }
                         }
                     ]
                 },

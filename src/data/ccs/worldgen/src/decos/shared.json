@@ -1,7 +1,7 @@
 {
 	"template_pools": "ccs:#town_id/decos",
 	"fallback": "minecraft:empty",
-	"elements": [
+	"defaults": [
 		{
 			"location": "ccs:decos/lamp"
 		},
@@ -13,12 +13,99 @@
 		},
 		{
 			"location": "ccs:decos/lamp_4"
-		},
+		}
+	],
+	"elements": [
 		{
 			"weight": 5,
 			"element": {
 				"element_type": "minecraft:empty_pool_element"
 			}
+		},
+		{
+			"weight": 150,
+			"element": {
+				"element_type": "lithostitched:guaranteed",
+				"delegate": {
+					"location": "ccs:decos/#town_id/sign",
+					"processors": "minecraft:empty"
+				},
+				"count": 1
+			}
 		}
-	]
+	],
+	"library": {
+		"bins": [
+			{
+				"weight": 150,
+				"element": {
+					"element_type": "lithostitched:guaranteed",
+					"delegate": {
+						"location": "ccs:decos/bins",
+						"processors": "minecraft:empty"
+					},
+					"count": 2,
+					"min_depth": 2
+				}
+			}
+		],
+		"japan": [
+			{
+				"location": "ccs:decos/stone_lantern"
+			},
+			{
+				"location": "ccs:decos/bench"
+			},
+			{
+				"weight": 3,
+				"element": {
+					"element_type": "minecraft:empty_pool_element"
+				}
+			}
+		],
+		"small": [
+			{
+				"location": "ccs:decos/small_lamp_1"
+			},
+			{
+				"location": "ccs:decos/small_lamp_2"
+			},
+			{
+				"location": "ccs:decos/small_lamp_3"
+			}
+		],
+		"xs": [
+			{
+				"location": "ccs:decos/xs_lamp_1"
+			},
+			{
+				"location": "ccs:decos/xs_lamp_2"
+			},
+			{
+				"location": "ccs:decos/xs_lamp_3"
+			}
+		],
+		"modern": [
+			{
+				"location": "ccs:decos/modern_lamp_1"
+			},
+			{
+				"location": "ccs:decos/modern_lamp_2"
+			},
+			{
+				"location": "ccs:decos/modern_lamp_3"
+			}
+		],
+		"alt": [
+			{
+				"location": "ccs:decos/alt_lamp_1"
+			},
+			{
+				"location": "ccs:decos/alt_lamp_2"
+			},
+			{
+				"location": "ccs:decos/alt_lamp_3"
+			}
+		]
+	}
 }

@@ -2,6 +2,10 @@
     "condition": {
         "neededBaseBlocks": [
             "minecraft:gray_wool",
+            "minecraft:black_wool",
+            "cobblefurnies:butter_mosaic",
+            "minecraft:stripped_spruce_log",
+            "minecraft:mud_bricks",
             "minecraft:polished_andesite",
             "minecraft:smooth_quartz",
             "minecraft:quartz_block",

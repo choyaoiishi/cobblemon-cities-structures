@@ -1,0 +1,11 @@
+[
+  {
+    "name": "Foods",
+    "offers": [
+      {
+        "item": "cobblemon:tasty_tail",
+        "price": "10000"
+      }
+    ]
+  }
+]

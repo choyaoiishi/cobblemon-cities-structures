@@ -1,0 +1,107 @@
+{
+    "processors": [
+        {
+            "processor_type": "lithostitched:reference",
+            "processor_lists": [
+                "ccs:new_bark/base",
+                "ccs:new_bark/berry"
+            ]
+        },
+        {
+            "processor_type": "lithostitched:block_swap",
+            "blocks": {
+                // "minecraft:stripped_warped_hyphae": "minecraft:stripped_mangrove_wood",
+                "minecraft:prismarine_bricks": "minecraft:light_blue_concrete",
+                "minecraft:stripped_spruce_wood": "minecraft:stripped_birch_wood",
+                "minecraft:stripped_oak_wood": "minecraft:smooth_sandstone",
+                "minecraft:spruce_planks": "minecraft:quartz_block",
+                "minecraft:spruce_slab": "minecraft:cut_sandstone_slab",
+                "minecraft:spruce_door": "minecraft:dark_oak_door",
+                "minecraft:spruce_trapdoor": "minecraft:birch_trapdoor",
+                "minecraft:spruce_fence": "minecraft:birch_fence",
+                "minecraft:glass_pane": "minecraft:cyan_stained_glass_pane",
+                // furnies
+                "cobblefurnies:black_sofa": "cobblefurnies:cyan_sofa",
+                "cobblefurnies:black_armchair": "cobblefurnies:cyan_armchair",
+                "cobblefurnies:black_dark_table": "cobblefurnies:cyan_dark_table",
+                "cobblefurnies:black_poke_wool": "cobblefurnies:cyan_poke_wool",
+                "cobblefurnies:black_poke_wool_carpet": "cobblefurnies:cyan_poke_wool_carpet",
+                "cobblemon:black_plaque": "cobblemon:cyan_plaque",
+                "cobblemon:campfire_pot_black": "cobblemon:campfire_pot_cyan",
+                "minecraft:black_bed": "minecraft:cyan_bed",
+                // lamp
+                "minecraft:polished_blackstone_wall": "minecraft:stone_brick_wall",
+                "minecraft:polished_blackstone": "minecraft:cut_sandstone",
+                "minecraft:polished_blackstone_slab": "minecraft:cut_sandstone_slab",
+                "minecraft:smooth_stone": "minecraft:jungle_planks",
+                "minecraft:smooth_stone_slab": "minecraft:jungle_slab",
+                // deco
+                "minecraft:brick_slab": "minecraft:air"
+            }
+        },
+        {
+            "processor_type": "lithostitched:reference",
+            "processor_lists": [
+                "ccs:others/red",
+                "ccs:others/blue",
+                "ccs:others/light_blue"
+            ]
+        },
+        {
+            "processor_type": "lithostitched:condition",
+            "random_mode": "per_piece",
+            "if_true": {
+                "type": "lithostitched:all_of",
+                "conditions": [
+                    {
+                        "type": "lithostitched:matching_blocks",
+                        "blocks": "minecraft:red_tulip",
+                        "match_type": "input"
+                    }
+                ]
+            },
+            "then": {
+                "processor_type": "lithostitched:set_block",
+                "state_provider": {
+                    "type": "minecraft:weighted_state_provider",
+                    "entries": [
+                        {
+                            "weight": 1,
+                            "data": {
+                                "Name": "minecraft:blue_orchid"
+                            }
+                        },
+                        {
+                            "weight": 1,
+                            "data": {
+                                "Name": "minecraft:cornflower"
+                            }
+                        },
+                        {
+                            "weight": 1,
+                            "data": {
+                                "Name": "minecraft:azure_bluet"
+                            }
+                        },
+                        {
+                            "weight": 1,
+                            "data": {
+                                "Name": "minecraft:white_tulip"
+                            }
+                        },
+                        {
+                            "weight": 1,
+                            "data": {
+                                "Name": "minecraft:oxeye_daisy"
+                            }
+                        }
+                    ]
+                },
+                "random_mode": "per_piece"
+            },
+            "else": {
+                "processor_type": "minecraft:nop"
+            }
+        }
+    ]
+}

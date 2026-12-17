@@ -3,20 +3,6 @@
     "fallback": "minecraft:empty",
     "elements": [
         {
-            "weight": 20,
-            "element": {
-                "element_type": "lithostitched:guaranteed",
-                "delegate": {
-                    "location": "ccs:houses/2x1/battlepad",
-                    "element_type": "minecraft:single_pool_element",
-                    "projection": "rigid",
-                    "processors": "ccs:pallet/general"
-                },
-                "min_depth": 3,
-                "count": 1
-            }
-        },
-        {
             "weight": 5,
             "element": {
                 "element_type": "minecraft:single_pool_element",
@@ -32,32 +18,6 @@
                 "location": "ccs:houses/2x1/small_1",
                 "processors": "ccs:pallet/general",
                 "projection": "rigid"
-            }
-        },
-        {
-            "weight": 100,
-            "element": {
-                "element_type": "lithostitched:limited",
-                "delegate": {
-                    "location": "ccs:houses/pallet/2x1/daisy",
-                    "element_type": "minecraft:single_pool_element",
-                    "projection": "rigid",
-                    "processors": "ccs:pallet/general"
-                },
-                "limit": 1
-            }
-        },
-        {
-            "weight": 100,
-            "element": {
-                "element_type": "lithostitched:limited",
-                "delegate": {
-                    "location": "ccs:houses/pallet/2x1/mom",
-                    "element_type": "minecraft:single_pool_element",
-                    "projection": "rigid",
-                    "processors": "ccs:pallet/general"
-                },
-                "limit": 1
             }
         }
     ]

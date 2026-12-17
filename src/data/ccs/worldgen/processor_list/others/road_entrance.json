@@ -25,6 +25,8 @@
                                 "minecraft:quartz_block",
                                 "minecraft:light_gray_concrete",
                                 "minecraft:red_sandstone",
+                                "minecraft:smooth_sandstone",
+                                "minecraft:sand",
                                 "minecraft:cobblestone",
                                 "minecraft:mossy_cobblestone",
                                 "minecraft:stone",
@@ -39,7 +41,15 @@
                                 "minecraft:dark_oak_planks",
                                 "minecraft:blackstone",
                                 "minecraft:polished_blackstone",
-                                "minecraft:polished_blackstone_bricks"
+                                "minecraft:polished_blackstone_bricks",
+                                "minecraft:stripped_spruce_log",
+                                "minecraft:mud_bricks",
+                                "cobblefurnies:butter_mosaic",
+                                "cobblefurnies:goldenrod_mosaic",
+                                "minecraft:gray_wool",
+                                "minecraft:cyan_terracotta",
+                                "minecraft:quartz_pillar",
+                                "minecraft:black_wool"
                             ],
                             "match_type": "location"
                         }

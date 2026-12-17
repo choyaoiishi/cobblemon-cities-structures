@@ -1,0 +1,5 @@
+{
+    "template_pools": "ccs:azalea/houses/3x2",
+    "fallback": "minecraft:empty",
+    "elements": []
+}

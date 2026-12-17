@@ -1,0 +1,23 @@
+[
+	"straw",
+	{
+		"weight": 50,
+		"element": {
+			"element_type": "lithostitched:guaranteed",
+			"delegate": {
+				"location": "ccs:houses/azalea/2x1/kurt"
+			},
+			"count": 1
+		}
+	},
+	{
+		"weight": 50,
+		"element": {
+			"element_type": "lithostitched:guaranteed",
+			"delegate": {
+				"location": "ccs:houses/azalea/2x1/charcoal"
+			},
+			"count": 1
+		}
+	}
+]

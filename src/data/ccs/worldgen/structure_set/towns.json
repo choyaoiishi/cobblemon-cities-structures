@@ -62,6 +62,18 @@
 		{
 			"structure": "ccs:cinnabar",
 			"weight": 1
+		},
+		{
+			"structure": "ccs:johto/new_bark",
+			"weight": 1
+		},
+		{
+			"structure": "ccs:johto/violet",
+			"weight": 1
+		},
+		{
+			"structure": "ccs:johto/azalea",
+			"weight": 1
 		}
 	]
 }

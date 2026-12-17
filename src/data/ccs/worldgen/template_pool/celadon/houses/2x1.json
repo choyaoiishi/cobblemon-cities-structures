@@ -3,20 +3,6 @@
     "fallback": "minecraft:empty",
     "elements": [
         {
-            "weight": 20,
-            "element": {
-                "element_type": "lithostitched:guaranteed",
-                "delegate": {
-                    "location": "ccs:houses/2x1/battlepad",
-                    "element_type": "minecraft:single_pool_element",
-                    "projection": "rigid",
-                    "processors": "ccs:celadon/general"
-                },
-                "min_depth": 3,
-                "count": 1
-            }
-        },
-        {
             "weight": 1,
             "element": {
                 "element_type": "minecraft:single_pool_element",
@@ -30,8 +16,8 @@
             "element": {
                 "element_type": "lithostitched:delegating",
                 "delegate": {
-                    "location": "ccs:houses/2x1/modern_5",
-                    "processors": "ccs:celadon/modern_2",
+                    "location": "ccs:houses/2x1/modern_1",
+                    "processors": "ccs:celadon/modern",
                     "element_type": "minecraft:single_pool_element",
                     "projection": "rigid"
                 },
@@ -43,8 +29,8 @@
             "element": {
                 "element_type": "lithostitched:delegating",
                 "delegate": {
-                    "location": "ccs:houses/2x1/modern_6",
-                    "processors": "ccs:celadon/modern_2",
+                    "location": "ccs:houses/2x1/modern_2",
+                    "processors": "ccs:celadon/modern",
                     "element_type": "minecraft:single_pool_element",
                     "projection": "rigid"
                 },
@@ -52,16 +38,17 @@
             }
         },
         {
-            "weight": 10,
+            "weight": 20,
             "element": {
-                "element_type": "lithostitched:delegating",
+                "element_type": "lithostitched:guaranteed",
                 "delegate": {
-                    "location": "ccs:houses/2x1/modern_7",
-                    "processors": "ccs:celadon/modern_2",
+                    "location": "ccs:houses/2x1/battlepad",
                     "element_type": "minecraft:single_pool_element",
-                    "projection": "rigid"
+                    "projection": "rigid",
+                    "processors": "ccs:celadon/general"
                 },
-                "allow_bounding_box_collisions": true
+                "min_depth": 3,
+                "count": 1
             }
         },
         {

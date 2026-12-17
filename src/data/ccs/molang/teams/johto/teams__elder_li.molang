@@ -1,0 +1,24 @@
+q.player.party.highest_level < 30 ? {
+	return q.array(
+		'bellsprout moves=cut,razorleaf,growth,wrap ability=gluttony',
+        'cherubi moves=flash,leechseed,magicalleaf,morningsun ability=chlorophyll',
+        'chingling moves=flash,confusion,uproar,astonish ability=levitate',
+        'hoothoot moves=confusion,aerialace,hypnosis,agility'
+	);
+};
+
+q.player.party.highest_level < 50 ? {
+	return q.array(
+		'Weepinbell',
+        'Cherrim',
+        'Chimecho',
+        'Noctowl'
+	);
+};
+
+return q.array(
+	'Victreebel',
+    'Cherrim',
+    'Chimecho',
+    'Noctowl'
+);

@@ -10,24 +10,28 @@
         {
             "processor_type": "lithostitched:block_swap",
             "blocks": {
-                "minecraft:spruce_planks": "minecraft:cherry_planks",
-                "minecraft:spruce_slab": "minecraft:cherry_slab",
-                "minecraft:spruce_trapdoor": "minecraft:dark_oak_trapdoor",
-                "minecraft:spruce_fence": "minecraft:dark_oak_fence",
-                "minecraft:spruce_door": "minecraft:dark_oak_door",
+                "minecraft:dark_oak_planks": "minecraft:oak_planks",
+                "minecraft:dark_oak_stairs": "minecraft:oak_stairs",
+            //     "minecraft:spruce_slab": "minecraft:cherry_slab",
+            //     "minecraft:spruce_trapdoor": "minecraft:dark_oak_trapdoor",
+            //     "minecraft:spruce_fence": "minecraft:dark_oak_fence",
+            //     "minecraft:spruce_door": "minecraft:dark_oak_door",
                 // furnies
+                                "cobblefurnies:spruce_nightstand": "cobblefurnies:oak_nightstand",
                 "cobblefurnies:black_sofa": "cobblefurnies:green_sofa",
                 "cobblefurnies:black_armchair": "cobblefurnies:green_armchair",
-                "cobblefurnies:black_dark_table": "cobblefurnies:green_dark_table",
+                "cobblefurnies:black_drawer": "cobblefurnies:green_drawer",
                 "cobblefurnies:black_poke_wool": "cobblefurnies:green_poke_wool",
                 "cobblefurnies:black_poke_wool_carpet": "cobblefurnies:green_poke_wool_carpet",
                 "cobblemon:black_plaque": "cobblemon:green_plaque",
                 "cobblemon:campfire_pot_black": "cobblemon:campfire_pot_green",
                 "minecraft:black_bed": "minecraft:green_bed",
                 // lamp
-                "minecraft:polished_blackstone_wall": "minecraft:deepslate_tile_wall",
+                "minecraft:polished_blackstone_slab": "minecraft:polished_andesite_slab",
+                "minecraft:polished_blackstone": "minecraft:polished_andesite",
+                "minecraft:polished_blackstone_wall": "minecraft:andesite_wall",
                 // deco
-                "minecraft:brick_slab": "minecraft:smooth_stone_slab"
+                "minecraft:brick_slab": "minecraft:spruce_slab"
                 
             }
         },

@@ -1,0 +1,18 @@
+q.player.party.highest_level < 30 ? {
+	return q.array(
+		'pidgey',
+    'pidgeotto'
+	);
+};
+
+q.player.party.highest_level < 50 ? {
+	return q.array(
+		'pidgeot',
+        'pidgeotto'
+	);
+};
+
+return q.array(
+	'pidgeot',
+    'pidgeot'
+);

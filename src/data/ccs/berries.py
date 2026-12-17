@@ -95,7 +95,31 @@ TOWN_BERRIES = {
         "Payapa",
         "Kasib",
         "Colbur"
-    ]
+    ],
+    "new_bark": [
+        "Oran",
+        "Persim",
+        "Cheri",
+        "Wepear",
+        "Wacan",
+        "Chilan" 
+    ],
+    "violet": [
+            "Oran",
+            "Persim",
+            "Chesto",
+            "Razz",
+            "Kebia",
+            "Tanga"
+        ],
+    "azalea": [
+            "Oran",
+            "Persim",
+            "Chesto",
+            "Razz",
+            "Kebia",
+            "Tanga"
+        ]
 }
 
 OUTPUT_DIR = "./worldgen/processor_list"

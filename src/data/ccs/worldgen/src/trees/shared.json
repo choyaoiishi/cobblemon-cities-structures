@@ -219,6 +219,30 @@
 				}
 			}
 		],
+		"maple": [
+			{
+				"weight": 5,
+				"element": {
+					"element_type": "lithostitched:delegating",
+					"delegate": {
+						"location": "ccs:trees/cherry_1",
+						"processors": "ccs:others/tree_maple"
+					},
+					"allow_bounding_box_collisions": true
+				}
+			},
+			{
+				"weight": 5,
+				"element": {
+					"element_type": "lithostitched:delegating",
+					"delegate": {
+						"location": "ccs:trees/cherry_2",
+						"processors": "ccs:others/tree_maple"
+					},
+					"allow_bounding_box_collisions": true
+				}
+			}
+		],
 		"cherry": [
 			{
 				"weight": 5,

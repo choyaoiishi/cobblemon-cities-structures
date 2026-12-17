@@ -1,0 +1,34 @@
+{
+    "template_pools": "ccs:new_bark/houses/2x2",
+    "fallback": "minecraft:empty",
+    "elements": [
+        {
+            "weight": 100,
+            "element": {
+                "element_type": "lithostitched:delegating",
+                "delegate": {
+                    "location": "ccs:houses/new_bark/2x2/lab",
+                    "processors": "ccs:new_bark/general",
+                    "element_type": "minecraft:single_pool_element",
+                    "projection": "rigid"
+                },
+                "allow_bounding_box_collisions": true,
+                "forced_count": 1
+            }
+        },
+        {
+            "weight": 100,
+            "element": {
+                "element_type": "lithostitched:delegating",
+                "delegate": {
+                    "location": "ccs:houses/new_bark/2x2/player",
+                    "processors": "ccs:new_bark/general",
+                    "element_type": "minecraft:single_pool_element",
+                    "projection": "rigid"
+                },
+                "allow_bounding_box_collisions": true,
+                "forced_count": 1
+            }
+        }
+    ]
+}

@@ -28,6 +28,15 @@
                 "processors": "ccs:fuchsia/general",
                 "projection": "rigid"
             }
+        },
+        {
+            "weight": 2,
+            "element": {
+                "element_type": "minecraft:single_pool_element",
+                "location": "ccs:houses/1x1/bamboo",
+                "processors": "ccs:fuchsia/general",
+                "projection": "rigid"
+            }
         }
     ]
 }

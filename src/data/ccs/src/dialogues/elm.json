@@ -1,0 +1,45 @@
+{
+    "init": {
+        "route": "route__elm"
+    },
+    "1": {
+        "lines": [
+            "I've been waiting for you!",
+            "Do you know anything about my research?",
+            "As you know, Pokémon are carried in Poké Balls these days.",
+            "But before the Poké Ball was invented, people used to walk with Pokémon.",
+            "Poké Balls are great because you can carry many Pokémon.",
+            "But walking with Pokémon must have some advantages.",
+            "It could have something to do with how Pokémon grow or evolve...",
+            "Can you walk beside your Pokémon, outside of its Poké Ball, to see if this brings any special feelings or bonds between Pokémon and people?"
+        ],
+        "on_end": [
+            "v.var_name = '1';",
+            "q.run_script('ccs:set_npc_variable');"
+        ]
+    },
+    "2": {
+        "lines": [
+            "What?! Professor Oak gave you a Pokédex?",
+            "Th-that's incredible!",
+            "He is superb at seeing the potential of people as Trainers.",
+            "Wow, I knew you were a little different.",
+            "Things are going to be fun!",
+            "Your Pokémon seem to really like you, so why don't you...take the Pokémon Gym challenge?",
+            "If you manage to defeat all the Gym Leaders, you'll eventually challenge the Pokémon League Champion!",
+            "...Or not! Ha ha!",
+            "Becoming the Champion is not at all easy, but you can certainly challenge Violet City's Gym."
+        ],
+        "on_end": [
+            "v.var_name = '2';",
+            "q.run_script('ccs:set_npc_variable');"
+        ]
+    },
+    "3": {
+        "lines": [
+            "Good luck with your journey!",
+            "Oh, one more thing...",
+            "Don't forget about my research!"
+        ]
+    }
+}

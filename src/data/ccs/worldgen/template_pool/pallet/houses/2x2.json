@@ -15,6 +15,34 @@
                 "allow_bounding_box_collisions": true,
                 "forced_count": 1
             }
+        },
+        {
+            "weight": 50,
+            "element": {
+                "element_type": "lithostitched:delegating",
+                "delegate": {
+                    "location": "ccs:houses/pallet/2x2/player",
+                    "processors": "ccs:pallet/general",
+                    "element_type": "minecraft:single_pool_element",
+                    "projection": "rigid"
+                },
+                "allow_bounding_box_collisions": true,
+                "forced_count": 1
+            }
+        },
+        {
+            "weight": 50,
+            "element": {
+                "element_type": "lithostitched:delegating",
+                "delegate": {
+                    "location": "ccs:houses/pallet/2x2/daisy",
+                    "processors": "ccs:pallet/general",
+                    "element_type": "minecraft:single_pool_element",
+                    "projection": "rigid"
+                },
+                "allow_bounding_box_collisions": true,
+                "forced_count": 1
+            }
         }
     ]
 }

@@ -12,7 +12,7 @@
             }
         },
         {
-            "weight": 10,
+            "weight": 50,
             "element": {
                 "element_type": "minecraft:single_pool_element",
                 "location": "ccs:foundations/2x1",
@@ -58,6 +58,20 @@
                     "projection": "rigid"
                 },
                 "count": 1,
+                "min_depth": 2
+            }
+        },
+        {
+            "weight": 150,
+            "element": {
+                "element_type": "lithostitched:guaranteed",
+                "delegate": {
+                    "location": "ccs:foundations/2x1",
+                    "processors": "ccs:fuchsia/base",
+                    "element_type": "minecraft:single_pool_element",
+                    "projection": "rigid"
+                },
+                "count": 3,
                 "min_depth": 2
             }
         }

@@ -1,0 +1,19 @@
+q.player.party.highest_level < 50 ? {
+	return q.array(
+        'doduo moves=aerialace,roost,quickattack,growl ability=earlybird',
+        'farfetchd moves=aerialace,roost,furyattack,poisonjab ability=innerfocus',
+        'chatot moves=roost,agility,chatter,uproar ability=tangledfeet',
+        'murkrow moves=roost,aerialace,haze,feintattack held_item=cobblemon:oran_berry ability=superluck',
+        'swablu moves=roost,mirrormove,aerialace,solarbeam held_item=cobblemon:power_herb ability=naturalcure',
+        'pidgeotto moves=roost,aerialace,tackle,mudslap held_item=cobblemon:oran_berry ability=tangledfeet'
+    );
+};
+
+return q.array(
+    'dodrio moves=aerialace,roost,quickattack ability=earlybird',
+    'farfetchd moves=aerialace,roost,furyattack,poisonjab ability=innerfocus',
+    'chatot moves=roost,agility,chatter,uproar ability=tangledfeet',
+    'honchkrow moves=roost,aerialace,haze,feintattack held_item=cobblemon:oran_berry ability=superluck',
+    'altaria moves=roost,mirrormove,aerialace,solarbeam held_item=cobblemon:power_herb ability=naturalcure',
+    'pidgeot moves=roost,aerialace,mudslap held_item=cobblemon:oran_berry ability=tangledfeet'
+);

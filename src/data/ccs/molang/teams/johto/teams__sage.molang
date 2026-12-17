@@ -1,0 +1,6 @@
+return q.array(
+    'bellsprout',
+    'bellsprout',
+    'bellsprout',
+    'hoothoot'
+);

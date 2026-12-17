@@ -1,7 +1,7 @@
 {
   "initializationAction": [
     "v.bank = '';",
-    "q.dialogue.set_page('shop_1');"
+    "q.dialogue.set_page('line_1');"
   ],
   "speakers": {
     "npc": {
@@ -20,7 +20,7 @@
         "Welcome to the Rocket Game Corner!"
       ],
       "input": [
-        "q.dialogue.set_page('shop');"
+        "q.dialogue.set_page('shop_1');"
       ]
     },
     {

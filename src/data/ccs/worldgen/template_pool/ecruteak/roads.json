@@ -1,0 +1,136 @@
+{
+    "template_pools": "ccs:ecruteak/roads",
+    "fallback": "ccs:terminator",
+    "elements": [
+        {
+            "weight": 150,
+            "element": {
+                "element_type": "lithostitched:delegating",
+                "delegate": {
+                    "location": "ccs:roads/s",
+                    "processors": "ccs:ecruteak/base",
+                    "projection": "terrain_matching",
+                    "element_type": "minecraft:single_pool_element"
+                },
+                "allowed_depth": [
+                    1,
+                    4
+                ],
+                "max_count": 4
+            }
+        },
+        {
+            "weight": 100,
+            "element": {
+                "element_type": "lithostitched:guaranteed",
+                "delegate": {
+                    "location": "ccs:roads/t",
+                    "processors": "ccs:ecruteak/base",
+                    "projection": "terrain_matching",
+                    "element_type": "minecraft:single_pool_element"
+                },
+                "count": 4,
+                "min_depth": 4
+            }
+        },
+        {
+            "weight": 3,
+            "element": {
+                "element_type": "minecraft:single_pool_element",
+                "location": "ccs:roads/s",
+                "processors": "ccs:ecruteak/base",
+                "projection": "terrain_matching"
+            }
+        },
+        {
+            "weight": 150,
+            "element": {
+                "element_type": "lithostitched:delegating",
+                "delegate": {
+                    "location": "ccs:roads/x",
+                    "processors": "ccs:ecruteak/base",
+                    "projection": "terrain_matching",
+                    "element_type": "minecraft:single_pool_element"
+                },
+                "allowed_depth": [
+                    3,
+                    64
+                ]
+            }
+        },
+        {
+            "weight": 100,
+            "element": {
+                "element_type": "lithostitched:delegating",
+                "delegate": {
+                    "location": "ccs:roads/t",
+                    "processors": "ccs:ecruteak/base",
+                    "projection": "terrain_matching",
+                    "element_type": "minecraft:single_pool_element"
+                },
+                "allowed_depth": [
+                    3,
+                    64
+                ]
+            }
+        },
+        {
+            "weight": 75,
+            "element": {
+                "element_type": "lithostitched:delegating",
+                "delegate": {
+                    "location": "ccs:roads/c",
+                    "processors": "ccs:ecruteak/base",
+                    "projection": "terrain_matching",
+                    "element_type": "minecraft:single_pool_element"
+                },
+                "allowed_depth": [
+                    3,
+                    64
+                ]
+            }
+        },
+        {
+            "weight": 75,
+            "element": {
+                "element_type": "lithostitched:delegating",
+                "delegate": {
+                    "location": "ccs:roads/c_2",
+                    "processors": "ccs:ecruteak/base",
+                    "projection": "terrain_matching",
+                    "element_type": "minecraft:single_pool_element"
+                },
+                "allowed_depth": [
+                    3,
+                    64
+                ]
+            }
+        },
+        {
+            "weight": 1,
+            "element": {
+                "element_type": "lithostitched:delegating",
+                "delegate": {
+                    "location": "ccs:roads/entrance",
+                    "processors": "ccs:ecruteak/road_entrance",
+                    "projection": "terrain_matching",
+                    "element_type": "minecraft:single_pool_element"
+                },
+                "allow_bounding_box_collisions": true
+            }
+        },
+        {
+            "weight": 1,
+            "element": {
+                "element_type": "lithostitched:delegating",
+                "delegate": {
+                    "location": "ccs:roads/entrance_s",
+                    "processors": "ccs:ecruteak/road_entrance",
+                    "projection": "terrain_matching",
+                    "element_type": "minecraft:single_pool_element"
+                },
+                "allow_bounding_box_collisions": true
+            }
+        }
+    ]
+}

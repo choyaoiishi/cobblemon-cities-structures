@@ -2,19 +2,21 @@
 	"template_pools": "ccs:#town_id/houses/2x1",
 	"fallback": "minecraft:empty",
 	"elements": [
-		{
-			"weight": 20,
-			"element": {
-				"element_type": "lithostitched:guaranteed",
-				"delegate": {
-					"location": "ccs:houses/2x1/battlepad"
-				},
-				"min_depth": 3,
-				"count": 1
-			}
-		}
 	],
 	"library": {
+		"battlepad":[
+			{
+				"weight": 20,
+				"element": {
+					"element_type": "lithostitched:guaranteed",
+					"delegate": {
+						"location": "ccs:houses/2x1/battlepad"
+					},
+					"min_depth": 3,
+					"count": 1
+				}
+			}
+		],
 		"tree": [
 			{
 				"location": "ccs:houses/2x1/tree"
@@ -30,7 +32,42 @@
 				"location": "ccs:houses/2x1/small_1"
 			}
 		],
-		
+		"straw": [
+			{
+				"weight": 5,
+				"location": "ccs:houses/2x1/straw"
+			}
+		],
+		"japan": [
+			{
+				"weight": 5,
+				"location": "ccs:houses/2x1/japan"
+			}
+		],
+		"modern": [
+			{
+				"weight": 10,
+				"element": {
+					"element_type": "lithostitched:delegating",
+					"delegate": {
+						"location": "ccs:houses/2x1/modern_1",
+						"processors": "ccs:#town_id/modern"
+					},
+					"allow_bounding_box_collisions": true
+				}
+			},
+			{
+				"weight": 10,
+				"element": {
+					"element_type": "lithostitched:delegating",
+					"delegate": {
+						"location": "ccs:houses/2x1/modern_2",
+						"processors": "ccs:#town_id/modern"
+					},
+					"allow_bounding_box_collisions": true
+				}
+			}
+		],
 		"modern_2": [
 			{
 				"weight": 10,

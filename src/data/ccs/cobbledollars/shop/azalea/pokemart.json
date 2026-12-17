@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Specials",
+    "offers": [
+      {
+        "item": "cobblemon:heal_ball",
+        "price": "300"
+      },
+      {
+        "item": "cobblemon:net_ball",
+        "price": "1000"
+      }
+    ]
+  },
+  {
+    "name": "Battle Items",
+    "offers": [
+      {
+        "item": "cobblemon:x_attack",
+        "price": "550"
+      },
+      {
+        "item": "cobblemon:x_defence",
+        "price": "500"
+      }
+    ]
+  }
+]

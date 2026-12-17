@@ -16,3 +16,7 @@ https://github.com/TempusMMORPG/TempusScripts/blob/main---1.7.x/TempusNpcs/data/
 
 https://www.psypokes.com/dp/battletower_trainers.php
 https://bulbapedia.bulbagarden.net/wiki/User:TehPerson/List_of_Battle_Maison_Trainers%27_quotes
+
+give @p item_frame[entity_data={id:"minecraft:item_frame",Invisible:true}] 1
+
+data modify entity @e[type=cobblemon:pokemon,limit=1,sort=nearest] PersistenceRequired set value 1b

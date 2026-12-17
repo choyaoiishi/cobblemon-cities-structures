@@ -4,10 +4,12 @@
             "processor_type": "lithostitched:block_swap",
             "blocks": {
                 // base
-                "minecraft:crying_obsidian": "minecraft:polished_andesite",
-                "minecraft:obsidian": "minecraft:polished_andesite",
-                "minecraft:birch_log": "minecraft:smooth_stone",
-                "minecraft:birch_wood": "minecraft:gray_wool"
+                "minecraft:crying_obsidian": "cobblefurnies:butter_mosaic",
+                "minecraft:obsidian": "cobblefurnies:butter_mosaic",
+                // side
+                "minecraft:birch_log": "minecraft:gray_wool",
+                // road
+                "minecraft:birch_wood": "minecraft:black_wool"
             }
         }
     ]

@@ -1,0 +1,23 @@
+{
+    "enabled": true,
+    "spawns": [
+        {
+            "id": "ccs_slowpoke",
+            "pokemon": "slowpoke",
+            "presets": [
+                "ccs:cities"
+            ],
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "weight": 100,
+            "level": "15-30",
+            "condition": {
+                "canSeeSky": true,
+                "structures": [
+                    "ccs:johto/azalea"
+                ]
+            }
+        }
+    ]
+}

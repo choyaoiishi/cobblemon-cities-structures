@@ -1,0 +1,41 @@
+{
+    "template_pools": "ccs:azalea/houses/2x1",
+    "fallback": "minecraft:empty",
+    "elements": [
+        {
+            "weight": 5,
+            "element": {
+                "element_type": "minecraft:single_pool_element",
+                "location": "ccs:houses/2x1/straw",
+                "processors": "ccs:azalea/general",
+                "projection": "rigid"
+            }
+        },
+        {
+            "weight": 50,
+            "element": {
+                "element_type": "lithostitched:guaranteed",
+                "delegate": {
+                    "location": "ccs:houses/azalea/2x1/kurt",
+                    "element_type": "minecraft:single_pool_element",
+                    "projection": "rigid",
+                    "processors": "ccs:azalea/general"
+                },
+                "count": 1
+            }
+        },
+        {
+            "weight": 50,
+            "element": {
+                "element_type": "lithostitched:guaranteed",
+                "delegate": {
+                    "location": "ccs:houses/azalea/2x1/charcoal",
+                    "element_type": "minecraft:single_pool_element",
+                    "projection": "rigid",
+                    "processors": "ccs:azalea/general"
+                },
+                "count": 1
+            }
+        }
+    ]
+}

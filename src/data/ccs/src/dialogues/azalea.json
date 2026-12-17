@@ -1,0 +1,114 @@
+{
+    "bugsy": {
+        "lines": [
+            "I'm Bugsy! I never lose when it comes to Bug-type Pokémon.",
+            "My research is going to make me the authority on Bug-type Pokémon!"
+        ],
+        "battle": [
+            "leader_bugsy",
+            "Let me demonstrate what I've learned from my studies.",
+            "Whoa, amazing! You're an expert on Pokémon! My research isn't complete yet. OK, you win. Take this Badge.",
+            "Bug-type Pokémon are deep. There are many mysteries to explore. Study your top choices thoroughly.",
+            "20",
+            "ccs:johto/leaders/bugsy"
+        ],
+        "reward": [
+            "tm",
+            "uturn",
+            "Here, I also want you to have this.",
+            "TM89 contains U-turn. It lets your Pokémon attack, then switch with the next Pokémon in your party. Isn't that great?"
+        ]
+    },
+    "kurt": {
+        "lines": [
+            "I make Poké Balls from Apricorns. Collect them from trees and bring 'em to me.",
+            "I'll make Poké Balls out of them."
+        ]
+    },
+    "1": {
+        "lines": [
+            "Dad works at Silph where he studies Poké Balls. I have to stay home with Grandpa and slowpoke.",
+            "My grandpa can tell you more about Apricorns."
+        ]
+    },
+    "2": {
+        "lines": [
+            "We let our farfetch'd fetch branches for charcoal!"
+        ]
+    },
+    "3": {
+        "lines": [
+            "Do you know about SlowpokeTail?",
+            "I heard it's tasty!",
+            "Aren't you glad I told you that?"
+        ]
+    },
+    "4": {
+        "lines": [
+            "The SLOWPOKE have disappeared from town...",
+            "I heard their tails are being sold somewhere."
+        ]
+    },
+    "5": {
+        "lines": [
+            "Did you come to get Kurt to make some Poké Balls?",
+            "A lot of people do just that."
+        ]
+    },
+    "grunt": {
+        "lines": [
+            "How would you like to have this tasty, nutritious Slowpoke tail?"
+        ],
+        "shop": [
+            "azalea/slowpoke",
+            "",
+            "For you right now, just $10,000! You'll want this!",
+            "You don't want it? Then scram. Shoo!"
+        ]
+    },
+    "guide": {
+        "lines": [
+            "Welcome to Azalea Town!",
+            "A town where people and Pokémon live together in simple harmony.",
+            "What would you like to learn about?"
+        ],
+        "options": {
+            "Gym": {
+                "lines": [
+                    "Yo, challenger!",
+                    "Bugsy's young, but he's a master of Bug-type Pokémon!",
+                    "It's going to be tough without my advice.",
+                    "Let's see... Bug-type Pokémon don't like fire.",
+                    "Flying-type moves are super effective, too."
+                ]
+            },
+            "Top 3": {
+                "lines": [
+                    "Announcing the top 3 in Azalea Town!",
+                    "Number three is... Ta-da!",
+                    "FARFETCH'D's charcoal!",
+                    "This town is famous for the charcoal that the FARFETCH'D make with materials they gather themselves.",
+                    "Moving on, number two is... Ta-da!",
+                    "SLOWPOKE Well!",
+                    "Also known as Rainmaker Well, SLOWPOKE Well is a popular sightseeing spot.",
+                    "And the number one thing is... Ta-da!",
+                    "Kurt!",
+                    "Kurt is quite the talented Poké Ball Creator, using old-fashioned techniques.",
+                    "He's a great carver, and that's why he's our splendid number one!"
+                ]
+            },
+            "Nothing": "close"
+        }
+    },
+    "give_map": {
+        "lines": [
+            "Heading to Goldenrod City?"
+        ],
+        "reward": [
+            "loot",
+            "maps/johto/violet",
+            "Here, take this map!",
+            "Use that map to find your way to Goldenrod City! Travel safe!"
+        ]
+    }
+}

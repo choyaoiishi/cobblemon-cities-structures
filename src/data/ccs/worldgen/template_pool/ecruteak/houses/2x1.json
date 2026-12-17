@@ -1,0 +1,15 @@
+{
+    "template_pools": "ccs:ecruteak/houses/2x1",
+    "fallback": "minecraft:empty",
+    "elements": [
+        {
+            "weight": 5,
+            "element": {
+                "element_type": "minecraft:single_pool_element",
+                "location": "ccs:houses/2x1/japan",
+                "processors": "ccs:ecruteak/general",
+                "projection": "rigid"
+            }
+        }
+    ]
+}

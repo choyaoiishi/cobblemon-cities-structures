@@ -1,0 +1,95 @@
+{
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    }
+  },
+  "pages": [
+    {
+      "id": "line_1",
+      "speaker": "npc",
+      "lines": [
+        "I've been waiting for you!"
+      ],
+      "input": [
+        "q.dialogue.set_page('line_2');"
+      ]
+    },
+    {
+      "id": "line_2",
+      "speaker": "npc",
+      "lines": [
+        "Do you know anything about my research?"
+      ],
+      "input": [
+        "q.dialogue.set_page('line_3');"
+      ]
+    },
+    {
+      "id": "line_3",
+      "speaker": "npc",
+      "lines": [
+        "As you know, Pok\u00e9mon are carried in Pok\u00e9 Balls these days."
+      ],
+      "input": [
+        "q.dialogue.set_page('line_4');"
+      ]
+    },
+    {
+      "id": "line_4",
+      "speaker": "npc",
+      "lines": [
+        "But before the Pok\u00e9 Ball was invented, people used to walk with Pok\u00e9mon."
+      ],
+      "input": [
+        "q.dialogue.set_page('line_5');"
+      ]
+    },
+    {
+      "id": "line_5",
+      "speaker": "npc",
+      "lines": [
+        "Pok\u00e9 Balls are great because you can carry many Pok\u00e9mon."
+      ],
+      "input": [
+        "q.dialogue.set_page('line_6');"
+      ]
+    },
+    {
+      "id": "line_6",
+      "speaker": "npc",
+      "lines": [
+        "But walking with Pok\u00e9mon must have some advantages."
+      ],
+      "input": [
+        "q.dialogue.set_page('line_7');"
+      ]
+    },
+    {
+      "id": "line_7",
+      "speaker": "npc",
+      "lines": [
+        "It could have something to do with how Pok\u00e9mon grow or evolve..."
+      ],
+      "input": [
+        "q.dialogue.set_page('line_8');"
+      ]
+    },
+    {
+      "id": "line_8",
+      "speaker": "npc",
+      "lines": [
+        "Can you walk beside your Pok\u00e9mon, outside of its Pok\u00e9 Ball, to see if this brings any special feelings or bonds between Pok\u00e9mon and people?"
+      ],
+      "input": [
+        "v.var_name = '1';",
+        "q.run_script('ccs:set_npc_variable');",
+        "q.dialogue.close();"
+      ]
+    }
+  ]
+}

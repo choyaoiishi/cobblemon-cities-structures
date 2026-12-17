@@ -1,0 +1,101 @@
+{
+    "processors": [
+        {
+            "processor_type": "lithostitched:reference",
+            "processor_lists": [
+                "ccs:violet/base",
+                "ccs:violet/berry"
+            ]
+        },
+        {
+            "processor_type": "lithostitched:block_swap",
+            "blocks": {
+                // house
+                "minecraft:stripped_warped_hyphae": "minecraft:dark_oak_planks",
+                "minecraft:prismarine_bricks": "minecraft:purple_concrete",
+                "minecraft:stripped_spruce_wood": "minecraft:stripped_spruce_wood",
+                "minecraft:stripped_oak_wood": "minecraft:stripped_oak_wood",
+                // gym.
+                "minecraft:light_blue_concrete":"minecraft:light_blue_wool",
+                // lamp
+                "minecraft:polished_blackstone_slab": "minecraft:stone_brick_slab",
+                "minecraft:polished_blackstone": "minecraft:stone_bricks",
+                // deco
+                "minecraft:brick_slab": "minecraft:air",
+                // pokecenter
+                "minecraft:polished_deepslate_slab": "minecraft:spruce_slab",
+                "minecraft:polished_deepslate": "minecraft:dark_oak_planks",
+                "cobblefurnies:yellow_sofa": "minecraft:red_carpet",
+                "cobblefurnies:cyan_sofa": "minecraft:red_carpet",
+                "minecraft:yellow_concrete": "cobblemon:tatami_block",
+                "cobblefurnies:red_poke_wool_carpet": "cobblefurnies:brown_poke_wool_carpet"
+            }
+        },
+        {
+            "processor_type": "lithostitched:reference",
+            "processor_lists": [
+                "ccs:others/red",
+                "ccs:others/blue",
+                "ccs:others/orange",
+                "ccs:others/brown",
+                "ccs:others/purple"
+            ]
+        },
+        {
+            "processor_type": "lithostitched:condition",
+            "random_mode": "per_piece",
+            "if_true": {
+                "type": "lithostitched:all_of",
+                "conditions": [
+                    {
+                        "type": "lithostitched:matching_blocks",
+                        "blocks": "minecraft:red_tulip",
+                        "match_type": "input"
+                    }
+                ]
+            },
+            "then": {
+                "processor_type": "lithostitched:set_block",
+                "state_provider": {
+                    "type": "minecraft:weighted_state_provider",
+                    "entries": [
+                       {
+                        "weight": 1,
+                        "data": {
+                            "Name": "minecraft:blue_orchid"
+                        }
+                    },
+                    {
+                        "weight": 1,
+                        "data": {
+                            "Name": "minecraft:cornflower"
+                        }
+                    },
+                    {
+                        "weight": 1,
+                        "data": {
+                            "Name": "minecraft:azure_bluet"
+                        }
+                    },
+                    {
+                        "weight": 1,
+                        "data": {
+                            "Name": "minecraft:white_tulip"
+                        }
+                    },
+                    {
+                        "weight": 1,
+                        "data": {
+                            "Name": "minecraft:oxeye_daisy"
+                        }
+                    }
+                    ]
+                },
+                "random_mode": "per_piece"
+            },
+            "else": {
+                "processor_type": "minecraft:nop"
+            }
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+{
+	"use_defaults": false,
+	"elements": [
+		"small",
+		{
+			"weight": 5,
+			"element": {
+				
+					"element_type": "lithostitched:delegating",
+					"delegate": {
+						"location": "ccs:decos/banner",
+						"processors": "minecraft:empty"
+					},
+					"allowed_depth": 2,
+					"max_count": 4
+				
+			}
+		}
+	]
+}
