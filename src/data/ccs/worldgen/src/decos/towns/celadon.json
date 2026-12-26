@@ -2,6 +2,7 @@
 	"use_defaults": false,
 	"elements": [
 		"alt",
-		"bins"
+		"bins",
+		"flower"
 	]
 }

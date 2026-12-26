@@ -1,0 +1,8 @@
+return q.array(
+    'lickitung moves=powerwhip,disable,bodyslam,attract ability=owntempo',
+    'lopunny moves=attract,jumpkick,agility,dizzypunch ability=limber',
+    'stantler moves=hypnosis,stomp,zenheadbutt,attract ability=intimidate',
+    'wigglytuff moves=icebeam,wish,psychic,attract ability=cutecharm',
+    'clefable moves=waterpulse,reflect,chargebeam,attract held_item=cobblemon:sitrus_berry ability=magicguard',
+    'miltank moves=milkdrink,bodyslam,rollout,attract held_item=cobblemon:lum_berry ability=scrappy'
+);

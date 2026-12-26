@@ -16,6 +16,10 @@
                 "minecraft:stripped_spruce_wood": "minecraft:stripped_oak_wood",
                 "minecraft:polished_blackstone_brick_stairs": "minecraft:waxed_cut_copper_stairs",
                 "minecraft:polished_blackstone_brick_slab": "minecraft:waxed_cut_copper_slab",
+
+                                "cobblemon:saccharine_log": "minecraft:stripped_spruce_wood",
+                                "cobblemon:saccharine_slab": "minecraft:spruce_slab",
+
             //    furnies
                 "cobblefurnies:black_sofa": "cobblefurnies:yellow_sofa",
                 "cobblefurnies:black_armchair": "cobblefurnies:yellow_armchair",
@@ -27,10 +31,12 @@
                 "minecraft:black_bed": "minecraft:yellow_bed",
                 "minecraft:orange_terracotta": "minecraft:orange_concrete",
                 // lamp
+                "minecraft:polished_blackstone_slab": "minecraft:polished_andesite_slab",
+                "minecraft:polished_blackstone": "minecraft:polished_andesite",
                 "minecraft:polished_blackstone_wall": "minecraft:andesite_wall",
                 // deco
                 "minecraft:oak_leaves": "minecraft:air",
-                "minecraft:brick_slab": "minecraft:andesite_slab"
+                "minecraft:brick_slab": "minecraft:polished_andesite_slab"
             }
         },
         {
@@ -40,56 +46,6 @@
                 "ccs:others/red",
                 "ccs:others/orange"
             ]
-        },
-        {
-            "processor_type": "lithostitched:condition",
-            "random_mode": "per_piece",
-            "if_true": {
-                "type": "lithostitched:all_of",
-                "conditions": [
-                    {
-                        "type": "lithostitched:matching_blocks",
-                        "blocks": "minecraft:red_tulip",
-                        "match_type": "input"
-                    }
-                ]
-            },
-            "then": {
-                "processor_type": "lithostitched:set_block",
-                "state_provider": {
-                    "type": "minecraft:weighted_state_provider",
-                    "entries": [
-                        {
-                            "weight": 1,
-                            "data": {
-                                "Name": "minecraft:dandelion"
-                            }
-                        },
-                        {
-                            "weight": 1,
-                            "data": {
-                                "Name": "minecraft:oxeye_daisy"
-                            }
-                        },
-                        {
-                            "weight": 1,
-                            "data": {
-                                "Name": "minecraft:azure_bluet"
-                            }
-                        },
-                        {
-                            "weight": 1,
-                            "data": {
-                                "Name": "minecraft:orange_tulip"
-                            }
-                        }
-                    ]
-                },
-                "random_mode": "per_piece"
-            },
-            "else": {
-                "processor_type": "minecraft:nop"
-            }
         }
     ]
 }

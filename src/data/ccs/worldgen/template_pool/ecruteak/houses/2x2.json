@@ -40,6 +40,55 @@
                 },
                 "limit": 1
             }
+        },
+        {
+            "weight": 100,
+            "element": {
+                "element_type": "lithostitched:delegating",
+                "delegate": {
+                    "location": "ccs:houses/ecruteak/2x2/burned_tower",
+                    "processors": "ccs:ecruteak/tower",
+                    "element_type": "minecraft:single_pool_element",
+                    "projection": "rigid"
+                },
+                "forced_count": 1,
+                "allow_bounding_box_collisions": true,
+                "allowed_depth": [
+                    5,
+                    20
+                ]
+            }
+        },
+        {
+            "weight": 75,
+            "element": {
+                "element_type": "lithostitched:delegating",
+                "delegate": {
+                    "location": "ccs:houses/ecruteak/2x2/dance",
+                    "processors": "ccs:ecruteak/tower",
+                    "element_type": "minecraft:single_pool_element",
+                    "projection": "rigid"
+                },
+                "forced_count": 1,
+                "allow_bounding_box_collisions": true
+            }
+        },
+        {
+            "weight": 50,
+            "element": {
+                "element_type": "lithostitched:delegating",
+                "delegate": {
+                    "location": "ccs:houses/ecruteak/2x2/pond",
+                    "processors": "ccs:ecruteak/general",
+                    "element_type": "minecraft:single_pool_element",
+                    "projection": "rigid"
+                },
+                "allowed_depth": [
+                    5,
+                    20
+                ],
+                "forced_count": 1
+            }
         }
     ]
 }

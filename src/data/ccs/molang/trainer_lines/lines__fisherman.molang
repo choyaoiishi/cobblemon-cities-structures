@@ -48,12 +48,14 @@ v.lines__battle = q.array(
     'Any bad kids littering the fields? Any bad kids fouling the sea?',
     'Did you want to see my Pokémon? OK, sure. Just a peek, though.',
     'Whether it be work or play, I\'m with my Pokémon all day.',
+    'My Pokémon and I are bound together by friendship. Our bond will never be broken!',
     'Check out what I fished up!',
     'Hello, stranger! I can\'t tell if you\'re from the seas or mountains, but stop and chat. All my Pokémon are from the sea.',
     'I like feisty kids like you!',
     'The Fishing Fool versus Pokémon Kid!',
     'My needs are simple. Fishing and Moomoo Milk are all I need.',
-    'You there! Take a look at the Pokémon I fished up the other day.'
+    'You there! Take a look at the Pokémon I fished up the other day.',
+    'Men of the sea are always spoiling for a good fight!'
 );
 v.lines__win = q.array(
     'Huh? I ran out of Pokémon!',
@@ -105,12 +107,14 @@ v.lines__win = q.array(
     'Trash is like a battle. Don\'t be too quick to throw it!',
     'Hold it right there! You can look, but don\'t touch!',
     'It\'s like I\'m married to my Pokémon. I\'m not married, though.',
+    'This isn\'t real!',
     'I\'m all out!',
     'Darn! I let that one get away!',
     'Argh! Lost it!',
     'Touch too much!',
     'I could use some Moomoo Milk right about now.',
-    'A word of advice: when an older person is bragging, pretend to be interested.'
+    'A word of advice: when an older person is bragging, pretend to be interested.',
+    'Urf! I lose!'
 );
 v.lines__won = q.array(
     'That totally stinks! I\'m going to catch some stronger ones!',
@@ -162,10 +166,12 @@ v.lines__won = q.array(
     'Be sure to sort your recyclables from the trash when you\'re throwing it out!',
     'How\'s that for classy? My Pokémon are tops in both moves and character.',
     'Life without Pokémon? I can\'t picture that.',
+    'You seem to have a strong bond with your Pokémon too!',
     'Party? The party should be over by now.',
     'I was going to make you my assistant, too!',
     'Sea Pokémon live in deep water. You\'ll need a ROD to fish them up!',
     'I guess you get to be good at what you like. Well, you beat me at Pokémon, but you can\'t top me at fishing.',
     'Winning or losing isn\'t something I pay heed to.',
-    'I can tell you\'re impressed. This guy, I don\'t know how long it took to land.'
+    'I can tell you\'re impressed. This guy, I don\'t know how long it took to land.',
+    'What power! How would you like to sail the seas with me?'
 );

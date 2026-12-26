@@ -23,6 +23,7 @@
                                 "cobblefurnies:minted_porcelain",
                                 "minecraft:smooth_quartz",
                                 "minecraft:quartz_block",
+                                "minecraft:quartz_bricks",
                                 "minecraft:light_gray_concrete",
                                 "minecraft:red_sandstone",
                                 "minecraft:smooth_sandstone",
@@ -49,7 +50,8 @@
                                 "minecraft:gray_wool",
                                 "minecraft:cyan_terracotta",
                                 "minecraft:quartz_pillar",
-                                "minecraft:black_wool"
+                                "minecraft:black_wool",
+                                "minecraft:birch_planks"
                             ],
                             "match_type": "location"
                         }

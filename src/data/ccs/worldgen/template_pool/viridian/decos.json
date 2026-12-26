@@ -22,37 +22,37 @@
             }
         },
         {
-            "weight": 1,
+            "weight": 5,
             "element": {
                 "element_type": "minecraft:single_pool_element",
-                "location": "ccs:decos/lamp",
+                "location": "ccs:decos/stack",
+                "processors": "ccs:viridian/stack",
+                "projection": "rigid"
+            }
+        },
+        {
+            "weight": 5,
+            "element": {
+                "element_type": "minecraft:single_pool_element",
+                "location": "ccs:decos/stack_2",
+                "processors": "ccs:viridian/stack",
+                "projection": "rigid"
+            }
+        },
+        {
+            "weight": 5,
+            "element": {
+                "element_type": "minecraft:single_pool_element",
+                "location": "ccs:decos/fence",
                 "processors": "ccs:viridian/general",
                 "projection": "rigid"
             }
         },
         {
-            "weight": 1,
+            "weight": 5,
             "element": {
                 "element_type": "minecraft:single_pool_element",
-                "location": "ccs:decos/lamp_2",
-                "processors": "ccs:viridian/general",
-                "projection": "rigid"
-            }
-        },
-        {
-            "weight": 1,
-            "element": {
-                "element_type": "minecraft:single_pool_element",
-                "location": "ccs:decos/lamp_3",
-                "processors": "ccs:viridian/general",
-                "projection": "rigid"
-            }
-        },
-        {
-            "weight": 1,
-            "element": {
-                "element_type": "minecraft:single_pool_element",
-                "location": "ccs:decos/lamp_4",
+                "location": "ccs:decos/viridian/lamp",
                 "processors": "ccs:viridian/general",
                 "projection": "rigid"
             }

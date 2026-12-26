@@ -1,0 +1,46 @@
+[
+    {
+        "processor_type": "lithostitched:condition",
+        "random_mode": "per_piece",
+        "if_true": {
+            "type": "lithostitched:all_of",
+            "conditions": [
+                {
+                    "type": "lithostitched:matching_blocks",
+                    "blocks": "minecraft:dried_kelp_block",
+                    "match_type": "input"
+                }
+            ]
+        },
+        "then": {
+            "processor_type": "lithostitched:set_block",
+            "state_provider": {
+                "type": "minecraft:weighted_state_provider",
+                "entries": [
+                    {
+                        "weight": 1,
+                        "data": {
+                            "Name": "minecraft:dried_kelp_block"
+                        }
+                    },
+                    {
+                        "weight": 1,
+                        "data": {
+                            "Name": "minecraft:bricks"
+                        }
+                    },
+                    {
+                        "weight": 1,
+                        "data": {
+                            "Name": "minecraft:beehive"
+                        }
+                    }
+                ]
+            },
+            "random_mode": "per_piece"
+        },
+        "else": {
+            "processor_type": "minecraft:nop"
+        }
+    }
+]

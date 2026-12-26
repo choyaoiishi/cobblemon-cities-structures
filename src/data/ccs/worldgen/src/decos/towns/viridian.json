@@ -1,0 +1,11 @@
+{
+	"use_defaults": false,
+	"elements": [
+		"stack",
+		"fence",
+		{
+			"weight": 5,
+			"location": "ccs:decos/viridian/lamp"
+		}
+	]
+}

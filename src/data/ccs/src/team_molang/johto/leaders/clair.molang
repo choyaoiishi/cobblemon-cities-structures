@@ -1,0 +1,8 @@
+return q.array(
+    'dragonair moves=thunderwave,surf,fireblast,dragonpulse ability=shedskin',
+    'dragonair moves=extremespeed,aquatail,outrage,dragonpulse ability=shedskin',
+    'gyarados moves=dragondance,outrage,waterfall,earthquake ability=intimidate',
+    'altaria moves=roost,icebeam,flamethrower,dragonpulse ability=naturalcure',
+    'salamence moves=hydropump,dracometeor,fireblast,dragonpulse held_item=cobblemon:white_herb ability=intimidate',
+    'kingdra moves=hydropump,blizzard,swagger,dragonpulse held_item=cobblemon:sitrus_berry ability=sniper'
+);

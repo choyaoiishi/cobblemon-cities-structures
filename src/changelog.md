@@ -1,3 +1,28 @@
+### 26-12-2026 - 1.1.01
+#### added
+- add skin variations for youngsters and lass
+- add timburr and machop spawns in vermilion city, as they match the industrial theme
+- small house foundation now can have different color
+- add more street decorations to fit each town's look, eg:
+	- vermilion: block piles
+	- viridian: hay bales and pumpkin piles
+	- cianwood: fishing nets and barrels
+- add johto towns
+	- ecruteak
+	- olivine
+	- cianwood
+
+#### fix
+- fix street decorations spawning in front of doors
+- fix some gyms has random stray blocks
+
+#### changed
+- moved ss anne to its own structure set with wider spacing so it spawns less often
+- shifted the apartment left so its door sits closer to the middle
+- viridian now has its own street lamp design
+- changed asphalt roads from gray wool to cyan terracotta
+- temporarily removed the celadon flower shop (will return with goldenrod)
+
 ### 17-12-2026 - 1.1.00
 #### add
 add johto towns

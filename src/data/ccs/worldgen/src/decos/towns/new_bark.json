@@ -1,6 +1,8 @@
 {
 	"use_defaults": false,
 	"elements": [
-		"small"
+		"small",
+		"flower",
+		"fence"
 	]
 }

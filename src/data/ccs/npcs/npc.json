@@ -15,7 +15,7 @@
         "cobblemon:core",
         "cobblemon:resource_identifier",
         "cobblemon:stationary",
-        "cobblemon:looks_at_players",
+        "cobblemon:looks_around",
         "cobblemon:dialogue_selection",
         "ccs:chat_on_seen"
       ]
@@ -24,7 +24,8 @@
       "type": "set_variables",
       "variableValues": {
         "on_player_wins": "'q.run_script(\\'ccs:battle__win\\');'",
-        "on_player_loses": "'q.run_script(\\'ccs:battle__lose\\');'"
+        "on_player_loses": "'q.run_script(\\'ccs:battle__lose\\');'",
+        "look_at_entity_types": "''"
       }
     }
   ],

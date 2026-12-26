@@ -1,0 +1,19 @@
+{
+	"placement": {
+		"type": "minecraft:random_spread",
+		"salt": 13377,
+		"separation": 15,
+		"spacing": 40,
+		"spread_type": "triangular",
+		"exclusion_zone": {
+			"other_set": "minecraft:villages",
+			"chunk_count": 8
+		}
+	},
+	"structures": [
+		{
+			"structure": "ccs:ss_anne",
+			"weight": 1
+		}
+	]
+}

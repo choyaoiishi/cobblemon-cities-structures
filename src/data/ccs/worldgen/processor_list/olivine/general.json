@@ -16,8 +16,13 @@
                 "minecraft:stripped_spruce_wood": "minecraft:stripped_birch_wood",
                 "minecraft:stripped_oak_wood": "minecraft:smooth_sandstone",
 
+                "cobblemon:saccharine_log": "minecraft:stripped_oak_wood",
+                "cobblemon:saccharine_slab": "minecraft:oak_slab",
+
                 "minecraft:spruce_door": "minecraft:dark_oak_door",
                 "minecraft:spruce_trapdoor": "minecraft:dark_oak_trapdoor",
+
+                                                "minecraft:glass_pane": "minecraft:white_stained_glass_pane",
                 // furnies
                 "cobblefurnies:black_sofa": "cobblefurnies:light_blue_sofa",
                 "cobblefurnies:black_armchair": "cobblefurnies:light_blue_armchair",
@@ -41,8 +46,8 @@
                 "ccs:others/blue",
                 "ccs:others/light_blue_2",
                 "ccs:others/orange",
-                "ccs:others/light_gray",
-                "ccs:others/brown"
+                "ccs:others/brown",
+                "ccs:others/pink"
             ]
         },
         {

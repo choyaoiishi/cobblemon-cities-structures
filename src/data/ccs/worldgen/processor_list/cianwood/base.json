@@ -6,9 +6,9 @@
                 "minecraft:crying_obsidian": "minecraft:sand",
                 "minecraft:obsidian": "minecraft:sand",
                 // road side
-                "minecraft:birch_log": "minecraft:smooth_sandstone",
+                "minecraft:birch_log": "minecraft:birch_planks",
                 // road
-                "minecraft:birch_wood": "minecraft:mushroom_stem"
+                "minecraft:birch_wood": "minecraft:dirt_path"
             }
         }
     ]

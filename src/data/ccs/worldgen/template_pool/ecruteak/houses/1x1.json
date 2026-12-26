@@ -49,7 +49,7 @@
                     "projection": "rigid"
                 },
                 "count": 50,
-                "min_depth": 5
+                "min_depth": 6
             }
         }
     ]

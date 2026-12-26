@@ -1,4 +1,20 @@
 [
 	"basic",
-	"gym"
+	"gym",
+	{
+		"weight": 100,
+		"element": {
+			"element_type": "lithostitched:delegating",
+			"delegate": {
+				"location": "ccs:houses/#town_id/2x2/lighthouse",
+				"processors": "ccs:#town_id/general"
+			},
+						"allowed_depth": [
+							4,
+							20
+						],
+			"forced_count": 1,
+			"allow_bounding_box_collisions": true
+		}
+	}
 ]

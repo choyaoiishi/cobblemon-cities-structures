@@ -13,7 +13,7 @@
                 // "minecraft:stone_brick_slab": "minecraft:andesite_slab",
                 "minecraft:oak_leaves": "minecraft:mangrove_leaves",
                 // "minecraft:spruce_trapdoor": "minecraft:mangrove_trapdoor",
-                // "minecraft:spruce_fence": "minecraft:mangrove_fence",
+                "minecraft:spruce_fence": "minecraft:dark_oak_fence",
                 // "minecraft:spruce_door": "minecraft:mangrove_door",
                 // "minecraft:spruce_slab": "minecraft:mangrove_slab",
                 // torii
@@ -44,44 +44,6 @@
                 "ccs:others/purple",
                 "ccs:others/light_blue"
             ]
-        },
-        {
-            "processor_type": "lithostitched:condition",
-            "random_mode": "per_piece",
-            "if_true": {
-                "type": "lithostitched:all_of",
-                "conditions": [
-                    {
-                        "type": "lithostitched:matching_blocks",
-                        "blocks": "minecraft:red_tulip",
-                        "match_type": "input"
-                    }
-                ]
-            },
-            "then": {
-                "processor_type": "lithostitched:set_block",
-                "state_provider": {
-                    "type": "minecraft:weighted_state_provider",
-                    "entries": [
-                        {
-                            "weight": 1,
-                            "data": {
-                                "Name": "minecraft:blue_orchid"
-                            }
-                        },
-                        {
-                            "weight": 1,
-                            "data": {
-                                "Name": "minecraft:cornflower"
-                            }
-                        }
-                    ]
-                },
-                "random_mode": "per_piece"
-            },
-            "else": {
-                "processor_type": "minecraft:nop"
-            }
         }
     ]
 }

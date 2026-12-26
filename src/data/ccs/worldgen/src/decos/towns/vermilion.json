@@ -1,0 +1,23 @@
+{
+	"use_defaults": false,
+	"elements": [
+		"alt",
+		"bins",
+		"stack",
+		{
+			"weight": 5,
+			"location": "ccs:decos/azalea",
+			"processors": "minecraft:empty"
+		},
+		{
+			"weight": 5,
+			"location": "ccs:decos/flower",
+			"processors": "ccs:#town_id/flower"
+		},
+		{
+			"weight": 5,
+			"location": "ccs:decos/#town_id/fence",
+			"processors": "minecraft:empty"
+		}
+	]
+}

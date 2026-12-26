@@ -4,12 +4,18 @@ q.run_script('ccs:lines__' + t.trainer_id);
 
 t.lines_count = q.length(v.lines__battle);
 
+v.msg = 'lines:' + t.lines_count;
+q.run_script('ccs:print');
+
 q.npc.data.line_id != 0 ? {
     t.index = q.npc.data.line_id - 1;
 }:{
     t.index = math.random_integer(0, t.lines_count - 1);
     q.npc.data.line_id = t.index + 1;
 };
+
+v.msg = 'index:' + t.index;
+q.run_script('ccs:print');
 
 v.line__battle = v.lines__battle[t.index];
 v.line__win = v.lines__win[t.index];

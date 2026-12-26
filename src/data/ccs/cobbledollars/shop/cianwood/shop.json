@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Medicine",
+    "offers": [
+      {
+        "item": "cobblemon:remedy",
+        "price": "75"
+      },
+      {
+        "item": "cobblemon:fine_remedy",
+        "price": "175"
+      },
+      {
+        "item": "cobblemon:superb_remedy",
+        "price": "375"
+      },
+      {
+        "item": "cobblemon:heal_powder",
+        "price": "300"
+      }
+    ]
+  }
+]

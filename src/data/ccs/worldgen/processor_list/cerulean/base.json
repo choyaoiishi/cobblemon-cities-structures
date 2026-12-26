@@ -3,12 +3,12 @@
         {
             "processor_type": "lithostitched:block_swap",
             "blocks": {
-                "minecraft:crying_obsidian": "minecraft:smooth_quartz",
+                "minecraft:crying_obsidian": "minecraft:quartz_block",
                 "minecraft:obsidian": "minecraft:quartz_block",
                 // road side
-                "minecraft:birch_log": "minecraft:light_gray_wool",
+                "minecraft:birch_log": "minecraft:quartz_bricks",
                 // road
-                "minecraft:birch_wood": "minecraft:light_gray_concrete"
+                "minecraft:birch_wood": "minecraft:cyan_terracotta"
             }
         }
     ]

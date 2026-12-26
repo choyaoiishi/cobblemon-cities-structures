@@ -6,9 +6,9 @@
                 "minecraft:crying_obsidian": "minecraft:cobblestone",
                 "minecraft:obsidian": "minecraft:cobblestone",
                 // road side
-                "minecraft:birch_log": "minecraft:polished_blackstone",
+                "minecraft:birch_log": "minecraft:polished_andesite",
                 // road
-                "minecraft:birch_wood": "minecraft:gray_wool"
+                "minecraft:birch_wood": "minecraft:cyan_terracotta"
             }
         },
         {

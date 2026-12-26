@@ -40,6 +40,24 @@
                 },
                 "limit": 1
             }
+        },
+        {
+            "weight": 100,
+            "element": {
+                "element_type": "lithostitched:delegating",
+                "delegate": {
+                    "location": "ccs:houses/olivine/2x2/lighthouse",
+                    "processors": "ccs:olivine/general",
+                    "element_type": "minecraft:single_pool_element",
+                    "projection": "rigid"
+                },
+                "allowed_depth": [
+                    4,
+                    20
+                ],
+                "forced_count": 1,
+                "allow_bounding_box_collisions": true
+            }
         }
     ]
 }

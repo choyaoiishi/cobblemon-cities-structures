@@ -48,11 +48,15 @@ v.lines__battle = q.array(
     'Any bad kids littering the fields? Any bad kids fouling the sea?',
     'Did you want to see my Pokémon? OK, sure. Just a peek, though.',
     'Whether it be work or play, I\'m with my Pokémon all day.',
+    'My Pokémon and I are bound together by friendship. Our bond will never be broken!',
     'Hahaha! Can you beat my power?',
     'Could you help me out with my training?',
     'There isn\'t a day in which we don\'t train!',
     'Karate is the ultimate form of martial arts!',
-    'A professional martial artist is in perpetual control of his body.'
+    'A professional martial artist is in perpetual control of his body.',
+    'We martial artists fear nothing!',
+    'Words are useless. Let your fists do the talking!',
+    'My raging fists will shatter your Pokémon!'
 );
 v.lines__win = q.array(
     'Huh? I ran out of Pokémon!',
@@ -104,11 +108,15 @@ v.lines__win = q.array(
     'Trash is like a battle. Don\'t be too quick to throw it!',
     'Hold it right there! You can look, but don\'t touch!',
     'It\'s like I\'m married to my Pokémon. I\'m not married, though.',
+    'This isn\'t real!',
     'Oops! Outmuscled!',
     'You were a cut above me.',
     'I\'m such a fool!',
     'Aiyah!',
-    'Gah! I overdid my training and ran out of stamina early...'
+    'Gah! I overdid my training and ran out of stamina early...',
+    'That\'s shocking!',
+    '...',
+    'I got shattered!'
 );
 v.lines__won = q.array(
     'That totally stinks! I\'m going to catch some stronger ones!',
@@ -160,9 +168,13 @@ v.lines__won = q.array(
     'Be sure to sort your recyclables from the trash when you\'re throwing it out!',
     'How\'s that for classy? My Pokémon are tops in both moves and character.',
     'Life without Pokémon? I can\'t picture that.',
+    'You seem to have a strong bond with your Pokémon too!',
     'I go for power because I hate thinking.',
     'It\'s clear that you\'re skilled. I like you!',
     'I\'ll train even harder from now on!',
     'If my Pokémon were as good at karate as I...',
-    'A martial artist must be more than strong. He must also be wise.'
+    'A martial artist must be more than strong. He must also be wise.',
+    'Fighting Pokémon are afraid of psychics...',
+    'I lost! I\'m speechless!',
+    'My Pokémon lost... My pride is shattered...'
 );

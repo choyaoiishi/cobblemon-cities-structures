@@ -1,0 +1,94 @@
+{
+  "initializationAction": [
+    "v.reward_type='item';",
+    "v.reward='cobblemon:poke_rod[custom_name=\\'\"Good Rod\"\\',lore=[\\'{\"text\":\"A new, good-quality fishing rod.\",\"color\":\"gray\"}\\'],enchantments={levels:{\"lure\":2}},rarity=\"rare\"]';",
+    "t.reward_landing = q.run_script('ccs:reward__landing');",
+    "t.next_page = t.reward_landing == 'reward_give' ? 'line_1' : t.reward_landing;",
+    "q.dialogue.set_page(t.next_page)"
+  ],
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    }
+  },
+  "pages": [
+    {
+      "id": "line_1",
+      "speaker": "npc",
+      "lines": [
+        "Olivine is on the sea!"
+      ],
+      "input": [
+        "q.dialogue.set_page('line_2');"
+      ]
+    },
+    {
+      "id": "line_2",
+      "speaker": "npc",
+      "lines": [
+        "And if it's on the sea, there are bound to be fish!"
+      ],
+      "input": [
+        "q.dialogue.set_page('line_3');"
+      ]
+    },
+    {
+      "id": "line_3",
+      "speaker": "npc",
+      "lines": [
+        "I've fished here for 30 years."
+      ],
+      "input": [
+        "q.dialogue.set_page('line_4');"
+      ]
+    },
+    {
+      "id": "line_4",
+      "speaker": "npc",
+      "lines": [
+        "Would you like to face the sea and fish?"
+      ],
+      "input": [
+        "q.dialogue.set_page('reward_give');"
+      ]
+    },
+    {
+      "id": "reward_give",
+      "speaker": "npc",
+      "lines": [
+        "Ah, hahah! We have ourselves a new angler!"
+      ],
+      "input": [
+        "q.run_script('ccs:give_reward');",
+        "q.dialogue.set_page('reward_gave');"
+      ]
+    },
+    {
+      "id": "reward_gave",
+      "speaker": "npc",
+      "lines": [
+        "Fish aren't found in the sea alone. They go wherever there is water."
+      ],
+      "input": [
+        "q.dialogue.close();"
+      ]
+    },
+    {
+      "id": "bye",
+      "speaker": "npc",
+      "lines": [],
+      "input": {
+        "type": "auto-continue",
+        "delay": 0.01,
+        "allowSkip": false,
+        "action": [
+          "q.dialogue.close();"
+        ]
+      }
+    }
+  ]
+}

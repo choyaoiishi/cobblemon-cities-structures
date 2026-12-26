@@ -1,0 +1,178 @@
+{
+    "morty": {
+        "lines": [
+            "It's good of you to have come.",
+            "Here in Ecruteak, Pokémon have long been revered.",
+            "It's said that a rainbow-hued Pokémon will come down to appear before a truly powerful Trainer.",
+            "I believed that tale, so I have secretly trained here all my life.",
+            "As a result, I can now see what others cannot.",
+            "I see a shadow of the person who will make the Pokémon appear.",
+            "I believe that person is me!"
+        ],
+        "battle": [
+            "leader_morty",
+            "You're going to help me reach that level!",
+            "I don't think our potentials are so different. But you seem to have something more than that... So be it. This Badge is yours.",
+            "You should be strong enough to go across the sea. When you go west and then south, you'll reach Olivine City. Why don't you head for it?",
+            "30",
+            "ccs:johto/leaders/morty"
+        ],
+        "reward": [
+            "tm",
+            "shadowball",
+            "Here is another thing... I want you to have this, too.",
+            "It's Shadow Ball. It causes damage and may reduce Special Defense. Use it if it appeals to you."
+        ]
+    },
+    "grunt": {
+        "lines": [
+            "Hey! Hey!",
+            "Stop dancing such a serious dance!",
+            "Show me something like a hula dance!",
+            "Huh? Who are you?",
+            "You dare to get in my way?",
+            "Are you telling me they don't respect what the customer wants?",
+            "Well, then I'll show you how to dance."
+        ],
+        "battle": [
+            "grunt",
+            "I'll show you a great one. Wahahaha!",
+            "Oh, no! You make me look like a villain!",
+            "Oops! I have an important mission. If they find out I was wasting time here, they'll make me start over as the lowest Team Rocket Grunt! I better leave now!",
+            "30"
+        ]
+    },
+    "1": {
+        "lines": [
+            "Have you heard that they are talking about rebuilding the Burned Tower?",
+            "There will be two towers again! I'm looking forward to it!"
+        ]
+    },
+    "2": {
+        "lines": [
+            "Kimono Girls are always rehearsing their dances at the Dance Theater there."
+        ]
+    },
+    "3": {
+        "lines": [
+            "The tower that used to be here...",
+            "I heard that it used to be much taller before it was burned by a fire."
+        ]
+    },
+    "4": {
+        "battle": [
+            "kimono_girl",
+            "You have lovely Pokémon. May I see them in battle?",
+            "Oh, you are very strong.",
+            "I enjoyed that bout. I would like to see you again.",
+            "30"
+        ]
+    },
+    "5": {
+        "battle": [
+            "kimono_girl",
+            "I always dance with my Pokémon. Of course, I also train them.",
+            "Oh, so close! I almost had you.",
+            "Rhythm is important for both dancing and Pokémon.",
+            "30"
+        ]
+    },
+    "6": {
+        "battle": [
+            "kimono_girl",
+            "Isn't my barrette pretty? Oh. A Pokémon battle?",
+            "I don't have any Pokémon left...",
+            "I put a different flower in my barrette every month.",
+            "30"
+        ]
+    },
+    "7": {
+        "battle": [
+            "kimono_girl",
+            "Oh, you're a cute trainer. Would you like to battle?",
+            "You're stronger than you look.",
+            "I trained a lot, so I thought I was a capable trainer. I guess I'm not.",
+            "30"
+        ]
+    },
+    "8": {
+        "battle": [
+            "kimono_girl",
+            "Do you like my dancing? I'm good at Pokémon too.",
+            "Ooh, you're good at Pokémon too.",
+            "I can keep dancing because there are people who enjoy what I do. My Pokémon keep my spirits up too.",
+            "30"
+        ]
+    },
+    "9": {
+        "lines": [
+            "The kimono girls are so beautiful...",
+            "But they have to go through rigorous training.",
+            "And they have to learn to follow customs before appearing in public.",
+            "But if you love something, anything is possible."
+        ]
+    },
+    "10": {
+        "lines": [
+            "Oh... Ouch...!",
+            "This stomachache!",
+            "I wouldn't let this guy act like that were it not for this pain...!"
+        ]
+    },
+    "pokemart": {
+        "lines": [],
+        "shop": [
+            "ecruteak/pokemart",
+            "pokemart",
+            "Welcome! What do you need?",
+            "Please come again!"
+        ]
+    },
+    "guide": {
+        "lines": [
+            "Welcome to Ecruteak City!",
+            "A city that even now bears the marks of its history.",
+            "What would you like to learn about?"
+        ],
+        "options": {
+            "Gym": {
+                "lines": [
+                    "Yo! Champ in the making!",
+                    "The Trainers here use Ghost-type Pokémon at will.",
+                    "A ghost is like a shade or a phantom...",
+                    "It won't do any good to use physical strength alone."
+                ]
+            },
+            "Top 3": {
+                "lines": [
+                    "Announcing the top 3 in Ecruteak City!",
+                    "Number three is... Ta-da!",
+                    "The Burned Tower!",
+                    "The large hole burned into this tower stands as a reminder of its long, yet sad legacy. ",
+                    "But it's still garnering people's interest.",
+                    "Moving on, number two is... Ta-da!",
+                    "The Ecruteak Dance Theater!",
+                    "You can always hear strains of elegant music coming from this dance theater, which is very popular with tourists. ",
+                    "It's overflowing with charm that will make you want to get up and dance!",
+                    "And the number one thing is... Ta-da!",
+                    "The Bellchime Trail!",
+                    "The trail to the Bell Tower is always decorated in shades of autumn for some reason, and is quite the magnificent sight!",
+                    "Regular people are not allowed to enter, but it is still very popular, and that's why it's our splendid number one!"
+                ]
+            },
+            "Map": "ecruteak_give_map",
+            "Nothing": "close"
+        }
+    },
+    "give_map": {
+        "lines": [
+            "Heading to Cianwood City?"
+        ],
+        "reward": [
+            "loot",
+            "maps/johto/cianwood",
+            "Here, take this map!",
+            "Use that map to find your way to Cianwood City! Travel safe!"
+        ]
+    }
+}

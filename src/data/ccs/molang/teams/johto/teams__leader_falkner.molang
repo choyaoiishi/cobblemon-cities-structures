@@ -1,3 +1,5 @@
+v.pokeball = 'fast_ball';
+
 q.player.party.highest_level < 50 ? {
 	return q.array(
         'doduo moves=aerialace,roost,quickattack,growl ability=earlybird',
@@ -15,5 +17,5 @@ return q.array(
     'chatot moves=roost,agility,chatter,uproar ability=tangledfeet',
     'honchkrow moves=roost,aerialace,haze,feintattack held_item=cobblemon:oran_berry ability=superluck',
     'altaria moves=roost,mirrormove,aerialace,solarbeam held_item=cobblemon:power_herb ability=naturalcure',
-    'pidgeot moves=roost,aerialace,mudslap held_item=cobblemon:oran_berry ability=tangledfeet'
+    'pidgeot moves=roost,aerialace,mudslap held_item=cobblemon:oran_berry ability=tangledfeet aspect=mega'
 );

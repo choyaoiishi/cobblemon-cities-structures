@@ -1,0 +1,36 @@
+[
+  {
+    "name": "Specials",
+    "offers": [
+      {
+        "item": "cobblemon:slate_ball",
+        "price": "200"
+      },
+      {
+        "item": "cobblemon:heavy_ball",
+        "price": "650"
+      },
+      {
+        "item": "cobblemon:moon_ball",
+        "price": "650"
+      },
+      {
+        "item": "cobblemon:timer_ball",
+        "price": "1250"
+      }
+    ]
+  },
+  {
+    "name": "Battle Items",
+    "offers": [
+      {
+        "item": "cobblemon:x_attack",
+        "price": "550"
+      },
+      {
+        "item": "cobblemon:x_defence",
+        "price": "500"
+      }
+    ]
+  }
+]

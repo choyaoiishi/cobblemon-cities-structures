@@ -1,0 +1,8 @@
+return q.array(
+    'abomasnow moves=blizzard,seedbomb,focusblast,iceshard ability=snowwarning',
+    'froslass moves=blizzard,shadowball,thunderbolt,iceshard ability=levitate',
+    'glalie moves=spikes,iceshard,explosion,blizzard ability=levitate',
+    'dewgong moves=sleeptalk,blizzard,surf,rest held_item=cobblemon:chesto_berry ability=thickfat',
+    'lapras moves=perishsong,blizzard,thunderbolt,whirlpool held_item=cobblemon:sitrus_berry ability=waterabsorb',
+    'mamoswine moves=earthquake,stoneedge,superpower,iceshard held_item=cobblemon:white_herb ability=snowcloak'
+);

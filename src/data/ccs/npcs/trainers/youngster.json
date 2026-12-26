@@ -3,6 +3,13 @@
   "presets": [
     "ccs:trainer"
   ],
+  "variations": {
+    "type": [
+      "yellow",
+      "yellow_2",
+      "orange"
+    ]
+  },
   "names": [
     "Youngster"
   ],

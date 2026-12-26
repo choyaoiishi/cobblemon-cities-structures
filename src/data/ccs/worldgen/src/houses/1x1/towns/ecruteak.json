@@ -9,7 +9,7 @@
 				"processors": "ccs:#town_id/general"
 			},
 			"count": 50,
-			"min_depth": 5
+			"min_depth": 6
 		}
 	}
 ]

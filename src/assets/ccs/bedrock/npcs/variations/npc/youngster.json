@@ -12,7 +12,15 @@
       "aspects": ["orange"],
       "poser": "cobblemon:standard",
       "model": "cobblemon:steve.geo",
-      "texture": "ccs:textures/npcs/baked/npc/youngster_2.png"
+      "texture": "ccs:textures/npcs/youngster_2.png"
+    },
+    {
+      "aspects": [
+        "yellow_2"
+      ],
+      "poser": "cobblemon:standard",
+      "model": "cobblemon:steve.geo",
+      "texture": "ccs:textures/npcs/youngster_3.png"
     }
   ]
 }

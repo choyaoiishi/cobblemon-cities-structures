@@ -1,10 +1,21 @@
 v.pokeball = 'nest_ball';
 
+q.player.party.highest_level < 50 ? {
+	return q.array(
+        'butterfree moves=uturn,raindance,confusion,aircutter held_item=cobblemon:damp_rock ability=compoundeyes',
+        'yanma moves=uturn,detect,aircutter,ancientpower ability=compoundeyes',
+        'beedrill moves=uturn,twineedle,sludgebomb,cut ability=swarm',
+        'heracross moves=aerialace,counter,bugbite,raindance held_item=cobblemon:damp_rock ability=guts',
+        'pinsir moves=vitalthrow,furycutter,knockoff,bind ability=moldbreaker',
+        'scyther moves=uturn,quickattack,wingattack,swordsdance held_item=cobblemon:sitrus_berry ability=technician'
+    );
+};
+
 return q.array(
     'butterfree moves=uturn,raindance,confusion,aircutter held_item=cobblemon:damp_rock ability=compoundeyes',
     'yanma moves=uturn,detect,aircutter,ancientpower ability=compoundeyes',
     'beedrill moves=uturn,twineedle,sludgebomb,cut ability=swarm',
-    'heracross moves=aerialace,counter,bugbite,raindance held_item=cobblemon:damp_rock ability=guts',
+    'heracross moves=aerialace,counter,bugbite,raindance held_item=cobblemon:damp_rock ability=guts aspect=mega',
     'pinsir moves=vitalthrow,furycutter,knockoff,bind ability=moldbreaker',
     'scyther moves=uturn,quickattack,wingattack,swordsdance held_item=cobblemon:sitrus_berry ability=technician'
 );

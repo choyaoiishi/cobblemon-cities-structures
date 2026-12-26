@@ -1,6 +1,32 @@
 {
 	"use_defaults": false,
 	"elements": [
-		"xs"
+		{
+			"weight": 10,
+			"location": "ccs:decos/xs_lamp_3"
+		},
+		{
+			"weight": 5,
+			"location": "ccs:decos/stack",
+			"processors": "minecraft:empty"
+		},
+		{
+			"weight": 5,
+			"location": "ccs:decos/stack_2",
+			"processors": "minecraft:empty"
+		},
+		{
+			"weight": 5,
+			"location": "ccs:decos/boats"
+		},
+		{
+			"weight": 10,
+			"location": "ccs:decos/fish_nets"
+		},
+		{
+			"weight": 5,
+			"location": "ccs:decos/barrels",
+			"processors": "minecraft:empty"
+		}
 	]
 }

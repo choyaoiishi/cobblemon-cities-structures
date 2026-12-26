@@ -24,6 +24,9 @@
                 "minecraft:spruce_fence": "minecraft:dark_oak_fence",
                 "minecraft:spruce_door": "minecraft:dark_oak_door",
                 "minecraft:spruce_slab": "minecraft:dark_oak_slab",
+
+                                                "cobblemon:saccharine_log": "minecraft:stripped_dark_oak_log",
+                                                "cobblemon:saccharine_slab": "minecraft:dark_oak_slab",
                 // furnies
                 "cobblemon:black_plaque": "cobblemon:red_plaque",
                 

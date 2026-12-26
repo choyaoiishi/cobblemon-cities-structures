@@ -5,8 +5,14 @@
     {
       "aspects": [],
       "poser": "cobblemon:standard",
-      "model": "cobblemon:steve.geo",
-      "texture": "ccs:textures/npcs/baked/npc/lass_var_0.png"
+      "model": "cobblemon:alex.geo",
+      "texture": "ccs:textures/npcs/lass.png"
+    },
+    {
+      "aspects": ["2"],
+      "poser": "cobblemon:standard",
+      "model": "cobblemon:alex.geo",
+      "texture": "ccs:textures/npcs/lass_2.png"
     }
   ]
 }

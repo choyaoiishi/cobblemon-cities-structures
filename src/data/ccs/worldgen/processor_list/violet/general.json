@@ -15,6 +15,7 @@
                 "minecraft:prismarine_bricks": "minecraft:purple_concrete",
                 "minecraft:stripped_spruce_wood": "minecraft:stripped_spruce_wood",
                 "minecraft:stripped_oak_wood": "minecraft:stripped_oak_wood",
+                                "minecraft:spruce_fence": "minecraft:dark_oak_fence",
                 // gym.
                 "minecraft:light_blue_concrete":"minecraft:light_blue_wool",
                 // lamp
@@ -40,62 +41,6 @@
                 "ccs:others/brown",
                 "ccs:others/purple"
             ]
-        },
-        {
-            "processor_type": "lithostitched:condition",
-            "random_mode": "per_piece",
-            "if_true": {
-                "type": "lithostitched:all_of",
-                "conditions": [
-                    {
-                        "type": "lithostitched:matching_blocks",
-                        "blocks": "minecraft:red_tulip",
-                        "match_type": "input"
-                    }
-                ]
-            },
-            "then": {
-                "processor_type": "lithostitched:set_block",
-                "state_provider": {
-                    "type": "minecraft:weighted_state_provider",
-                    "entries": [
-                       {
-                        "weight": 1,
-                        "data": {
-                            "Name": "minecraft:blue_orchid"
-                        }
-                    },
-                    {
-                        "weight": 1,
-                        "data": {
-                            "Name": "minecraft:cornflower"
-                        }
-                    },
-                    {
-                        "weight": 1,
-                        "data": {
-                            "Name": "minecraft:azure_bluet"
-                        }
-                    },
-                    {
-                        "weight": 1,
-                        "data": {
-                            "Name": "minecraft:white_tulip"
-                        }
-                    },
-                    {
-                        "weight": 1,
-                        "data": {
-                            "Name": "minecraft:oxeye_daisy"
-                        }
-                    }
-                    ]
-                },
-                "random_mode": "per_piece"
-            },
-            "else": {
-                "processor_type": "minecraft:nop"
-            }
         }
     ]
 }

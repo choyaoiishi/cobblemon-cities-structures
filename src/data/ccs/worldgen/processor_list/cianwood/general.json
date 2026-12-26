@@ -10,17 +10,20 @@
         {
             "processor_type": "lithostitched:block_swap",
             "blocks": {
-                "minecraft:stripped_warped_hyphae": "minecraft:blue_wool",
+                "minecraft:stripped_warped_hyphae": "cobblemon:stripped_saccharine_wood",
                 "minecraft:prismarine_bricks": "minecraft:blue_concrete",
+                "minecraft:stripped_spruce_wood": "minecraft:stripped_birch_wood",
+                "minecraft:stripped_oak_wood": "minecraft:smooth_sandstone",
+                "minecraft:grass_block": "minecraft:sand",
+                // "minecraft:oak_leaves": "minecraft:air",
+                
+                "cobblemon:saccharine_log": "minecraft:sandstone",
+                "cobblemon:saccharine_slab": "minecraft:sandstone_slab",
+                
+                "minecraft:spruce_door": "minecraft:oak_door",
+                "minecraft:spruce_trapdoor": "minecraft:oak_trapdoor",
 
-                "minecraft:stripped_spruce_wood": "minecraft:polished_andesite",
-                "minecraft:stripped_oak_wood": "minecraft:smooth_quartz",
-
-                                "minecraft:grass_block": "minecraft:sand",
-                                                                "minecraft:oak_leaves": "minecraft:air",
-
-                // "minecraft:spruce_door": "minecraft:dark_oak_door",
-                // "minecraft:spruce_trapdoor": "minecraft:birch_trapdoor",
+                                "minecraft:glass_pane": "minecraft:light_blue_stained_glass_pane",
                 // "minecraft:spruce_fence": "minecraft:birch_fence",
                 // furnies
                 "cobblefurnies:black_sofa": "cobblefurnies:blue_sofa",
@@ -69,36 +72,36 @@
                 "state_provider": {
                     "type": "minecraft:weighted_state_provider",
                     "entries": [
-                       {
-                        "weight": 1,
-                        "data": {
-                            "Name": "minecraft:blue_orchid"
+                        {
+                            "weight": 1,
+                            "data": {
+                                "Name": "minecraft:blue_orchid"
+                            }
+                        },
+                        {
+                            "weight": 1,
+                            "data": {
+                                "Name": "minecraft:cornflower"
+                            }
+                        },
+                        {
+                            "weight": 1,
+                            "data": {
+                                "Name": "minecraft:azure_bluet"
+                            }
+                        },
+                        {
+                            "weight": 1,
+                            "data": {
+                                "Name": "minecraft:white_tulip"
+                            }
+                        },
+                        {
+                            "weight": 1,
+                            "data": {
+                                "Name": "minecraft:oxeye_daisy"
+                            }
                         }
-                    },
-                    {
-                        "weight": 1,
-                        "data": {
-                            "Name": "minecraft:cornflower"
-                        }
-                    },
-                    {
-                        "weight": 1,
-                        "data": {
-                            "Name": "minecraft:azure_bluet"
-                        }
-                    },
-                    {
-                        "weight": 1,
-                        "data": {
-                            "Name": "minecraft:white_tulip"
-                        }
-                    },
-                    {
-                        "weight": 1,
-                        "data": {
-                            "Name": "minecraft:oxeye_daisy"
-                        }
-                    }
                     ]
                 },
                 "random_mode": "per_piece"

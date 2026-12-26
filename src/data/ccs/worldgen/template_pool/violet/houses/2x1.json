@@ -10,6 +10,15 @@
                 "processors": "ccs:violet/general",
                 "projection": "rigid"
             }
+        },
+        {
+            "weight": 5,
+            "element": {
+                "element_type": "minecraft:single_pool_element",
+                "location": "ccs:houses/2x1/japan_2",
+                "processors": "ccs:violet/general",
+                "projection": "rigid"
+            }
         }
     ]
 }

@@ -3,6 +3,12 @@
   "presets": [
     "ccs:trainer"
   ],
+  "variations": {
+    "type": [
+      "1",
+      "2"
+    ]
+  },
   "names": [
     "Lass"
   ],

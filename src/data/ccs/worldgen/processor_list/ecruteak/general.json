@@ -11,10 +11,11 @@
             "processor_type": "lithostitched:block_swap",
             "blocks": {
                 // house
-                "minecraft:stripped_warped_hyphae": "minecraft:stripped_mangrove_wood",
-                "minecraft:prismarine_bricks": "minecraft:red_concrete",
-                "minecraft:stripped_spruce_wood": "minecraft:stripped_spruce_wood",
-                "minecraft:stripped_oak_wood": "minecraft:stripped_oak_wood",
+                "minecraft:stripped_warped_hyphae": "minecraft:polished_deepslate",
+                "minecraft:prismarine_bricks": "minecraft:deepslate_bricks",
+                "minecraft:stripped_spruce_wood": "minecraft:stripped_dark_oak_wood",
+                "minecraft:stripped_oak_wood": "minecraft:white_concrete_powder",
+                "minecraft:packed_mud": "minecraft:mud_bricks",
                 
                 // deco
                 "minecraft:brick_slab": "minecraft:stone_slab"
@@ -29,62 +30,6 @@
                 "ccs:others/brown",
                 "ccs:others/purple"
             ]
-        },
-        {
-            "processor_type": "lithostitched:condition",
-            "random_mode": "per_piece",
-            "if_true": {
-                "type": "lithostitched:all_of",
-                "conditions": [
-                    {
-                        "type": "lithostitched:matching_blocks",
-                        "blocks": "minecraft:red_tulip",
-                        "match_type": "input"
-                    }
-                ]
-            },
-            "then": {
-                "processor_type": "lithostitched:set_block",
-                "state_provider": {
-                    "type": "minecraft:weighted_state_provider",
-                    "entries": [
-                       {
-                        "weight": 1,
-                        "data": {
-                            "Name": "minecraft:blue_orchid"
-                        }
-                    },
-                    {
-                        "weight": 1,
-                        "data": {
-                            "Name": "minecraft:cornflower"
-                        }
-                    },
-                    {
-                        "weight": 1,
-                        "data": {
-                            "Name": "minecraft:azure_bluet"
-                        }
-                    },
-                    {
-                        "weight": 1,
-                        "data": {
-                            "Name": "minecraft:white_tulip"
-                        }
-                    },
-                    {
-                        "weight": 1,
-                        "data": {
-                            "Name": "minecraft:oxeye_daisy"
-                        }
-                    }
-                    ]
-                },
-                "random_mode": "per_piece"
-            },
-            "else": {
-                "processor_type": "minecraft:nop"
-            }
         }
     ]
 }

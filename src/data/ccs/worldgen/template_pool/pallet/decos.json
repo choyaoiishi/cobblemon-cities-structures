@@ -56,6 +56,42 @@
                 "processors": "ccs:pallet/general",
                 "projection": "rigid"
             }
+        },
+        {
+            "weight": 5,
+            "element": {
+                "element_type": "minecraft:single_pool_element",
+                "location": "ccs:decos/azalea",
+                "processors": "minecraft:empty",
+                "projection": "rigid"
+            }
+        },
+        {
+            "weight": 5,
+            "element": {
+                "element_type": "minecraft:single_pool_element",
+                "location": "ccs:decos/flower",
+                "processors": "ccs:pallet/flower",
+                "projection": "rigid"
+            }
+        },
+        {
+            "weight": 5,
+            "element": {
+                "element_type": "minecraft:single_pool_element",
+                "location": "ccs:decos/tree",
+                "processors": "ccs:pallet/general",
+                "projection": "rigid"
+            }
+        },
+        {
+            "weight": 5,
+            "element": {
+                "element_type": "minecraft:single_pool_element",
+                "location": "ccs:decos/fence",
+                "processors": "ccs:pallet/general",
+                "projection": "rigid"
+            }
         }
     ]
 }

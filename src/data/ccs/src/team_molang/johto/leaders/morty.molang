@@ -1,0 +1,8 @@
+return q.array(
+    'duskull moves=shadowball,confuseray,willowisp,shadowsneak ability=levitate',
+    'shuppet moves=shadowball,icywind,swagger,embargo ability=insomnia',
+    'haunter moves=shadowball,hypnosis,dreameater,meanlook ability=levitate',
+    'misdreavus moves=shadowball,powergem,willowisp,meanlook ability=levitate',
+    'sableye moves=recover,shadowclaw,torment,aerialace ability=steadfast',
+    'gengar moves=hypnosis,shadowball,thunderbolt,gigadrain held_item=cobblemon:sitrus_berry ability=levitate'
+);

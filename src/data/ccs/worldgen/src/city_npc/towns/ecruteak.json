@@ -1,0 +1,32 @@
+[
+	{
+		"weight": 20,
+		"element": {
+			"element_type": "lithostitched:limited",
+			"delegate": {
+				"location": "ccs:city_npc/ecruteak/001"
+			},
+			"limit": 1
+		}
+	},
+	{
+		"weight": 20,
+		"element": {
+			"element_type": "lithostitched:limited",
+			"delegate": {
+				"location": "ccs:city_npc/ecruteak/002"
+			},
+			"limit": 1
+		}
+	},
+	{
+		"weight": 20,
+		"element": {
+			"element_type": "lithostitched:limited",
+			"delegate": {
+				"location": "ccs:city_npc/ecruteak/003"
+			},
+			"limit": 1
+		}
+	}
+]

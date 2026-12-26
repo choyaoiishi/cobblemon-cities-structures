@@ -16,10 +16,14 @@
                 "minecraft:stripped_spruce_wood": "minecraft:stripped_oak_wood",
                 "minecraft:stripped_oak_wood": "minecraft:stripped_birch_wood",
                 "minecraft:stone_brick_stairs": "minecraft:dark_oak_stairs",
+
+                                "cobblemon:saccharine_log": "minecraft:smooth_stone",
+                                "cobblemon:saccharine_slab": "minecraft:smooth_stone_slab",
                 // wood
                 "minecraft:spruce_slab": "minecraft:dark_oak_slab",
                 "minecraft:spruce_trapdoor": "minecraft:dark_oak_trapdoor",
                 "minecraft:spruce_fence": "minecraft:dark_oak_fence",
+                "minecraft:spruce_fence_gate": "minecraft:dark_oak_fence_gate",
                 "minecraft:spruce_door": "minecraft:dark_oak_door",
                 "minecraft:spruce_planks": "minecraft:dark_oak_planks",
                 // furnies

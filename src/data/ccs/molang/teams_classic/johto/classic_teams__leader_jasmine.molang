@@ -1,0 +1,18 @@
+v.pokeball = 'fast_ball';
+
+q.player.party.highest_level < 50 ? {
+	return q.array(
+		'magnemite',
+		'magnemite',
+		'steelix'
+	);
+};
+
+return q.array(
+    'bronzong',
+    'skarmory',
+    'empoleon',
+	'metagross',
+	'magnezone',
+	'steelix'
+);

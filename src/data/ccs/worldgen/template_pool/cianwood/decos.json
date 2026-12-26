@@ -22,29 +22,56 @@
             }
         },
         {
-            "weight": 1,
-            "element": {
-                "element_type": "minecraft:single_pool_element",
-                "location": "ccs:decos/xs_lamp_1",
-                "processors": "ccs:cianwood/general",
-                "projection": "rigid"
-            }
-        },
-        {
-            "weight": 1,
-            "element": {
-                "element_type": "minecraft:single_pool_element",
-                "location": "ccs:decos/xs_lamp_2",
-                "processors": "ccs:cianwood/general",
-                "projection": "rigid"
-            }
-        },
-        {
-            "weight": 1,
+            "weight": 10,
             "element": {
                 "element_type": "minecraft:single_pool_element",
                 "location": "ccs:decos/xs_lamp_3",
                 "processors": "ccs:cianwood/general",
+                "projection": "rigid"
+            }
+        },
+        {
+            "weight": 5,
+            "element": {
+                "element_type": "minecraft:single_pool_element",
+                "location": "ccs:decos/stack",
+                "processors": "minecraft:empty",
+                "projection": "rigid"
+            }
+        },
+        {
+            "weight": 5,
+            "element": {
+                "element_type": "minecraft:single_pool_element",
+                "location": "ccs:decos/stack_2",
+                "processors": "minecraft:empty",
+                "projection": "rigid"
+            }
+        },
+        {
+            "weight": 5,
+            "element": {
+                "element_type": "minecraft:single_pool_element",
+                "location": "ccs:decos/boats",
+                "processors": "ccs:cianwood/general",
+                "projection": "rigid"
+            }
+        },
+        {
+            "weight": 10,
+            "element": {
+                "element_type": "minecraft:single_pool_element",
+                "location": "ccs:decos/fish_nets",
+                "processors": "ccs:cianwood/general",
+                "projection": "rigid"
+            }
+        },
+        {
+            "weight": 5,
+            "element": {
+                "element_type": "minecraft:single_pool_element",
+                "location": "ccs:decos/barrels",
+                "processors": "minecraft:empty",
                 "projection": "rigid"
             }
         }

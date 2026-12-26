@@ -1,0 +1,12 @@
+{
+  "name": "ccs:npcs/kimono_girl",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:standard",
+      "model": "cobblemon:alex.geo",
+      "texture": "ccs:textures/npcs/kimono_girl.png"
+    }
+  ]
+}

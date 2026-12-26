@@ -33,6 +33,19 @@
                 "processors": "ccs:cianwood/general",
                 "projection": "rigid"
             }
+        },
+        {
+            "weight": 100,
+            "element": {
+                "element_type": "lithostitched:guaranteed",
+                "delegate": {
+                    "location": "ccs:houses/cianwood/2x1/shop",
+                    "element_type": "minecraft:single_pool_element",
+                    "projection": "rigid",
+                    "processors": "ccs:cianwood/general"
+                },
+                "count": 1
+            }
         }
     ]
 }

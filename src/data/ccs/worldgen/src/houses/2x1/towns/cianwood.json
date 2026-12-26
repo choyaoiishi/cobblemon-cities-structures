@@ -1,4 +1,14 @@
 [
 	"battlepad",
-	"basic"
+	"basic",
+	{
+		"weight": 100,
+		"element": {
+			"element_type": "lithostitched:guaranteed",
+			"delegate": {
+				"location": "ccs:houses/#town_id/2x1/shop"
+			},
+			"count": 1
+		}
+	}
 ]

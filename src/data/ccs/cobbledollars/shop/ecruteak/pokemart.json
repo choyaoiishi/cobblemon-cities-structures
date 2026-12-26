@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Specials",
+    "offers": [
+      {
+        "item": "cobblemon:park_ball",
+        "price": "650"
+      },
+      {
+        "item": "cobblemon:dusk_ball",
+        "price": "1250"
+      }
+    ]
+  },
+  {
+    "name": "Battle Items",
+    "offers": [
+      {
+        "item": "cobblemon:x_speed",
+        "price": "350"
+      },
+      {
+        "item": "cobblemon:x_accuracy",
+        "price": "950"
+      }
+    ]
+  }
+]

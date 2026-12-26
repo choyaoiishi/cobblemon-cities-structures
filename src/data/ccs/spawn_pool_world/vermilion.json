@@ -1,0 +1,41 @@
+{
+    "enabled": true,
+    "spawns": [
+        {
+            "id": "ccs_vermilion_timburr",
+            "pokemon": "timburr",
+            "presets": [
+                "ccs:cities"
+            ],
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "weight": 100,
+            "level": "15-30",
+            "condition": {
+                "canSeeSky": true,
+                "structures": [
+                    "ccs:vermilion"
+                ]
+            }
+        },
+        {
+            "id": "ccs_vermilion_machop",
+            "pokemon": "machop",
+            "presets": [
+                "ccs:cities"
+            ],
+            "type": "pokemon",
+            "context": "grounded",
+            "bucket": "common",
+            "weight": 100,
+            "level": "15-30",
+            "condition": {
+                "canSeeSky": true,
+                "structures": [
+                    "ccs:vermilion"
+                ]
+            }
+        }
+    ]
+}

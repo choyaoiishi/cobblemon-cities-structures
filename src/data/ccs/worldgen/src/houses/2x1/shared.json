@@ -42,6 +42,10 @@
 			{
 				"weight": 5,
 				"location": "ccs:houses/2x1/japan"
+			},
+			{
+				"weight": 5,
+				"location": "ccs:houses/2x1/japan_2"
 			}
 		],
 		"modern": [

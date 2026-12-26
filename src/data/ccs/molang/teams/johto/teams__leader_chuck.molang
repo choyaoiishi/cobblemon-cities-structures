@@ -1,0 +1,10 @@
+v.pokeball = 'fast_ball';
+
+return q.array(
+    'primeape moves=substitute,focuspunch,thunderpunch,rockslide ability=angerpoint',
+    'breloom moves=spore,machpunch,bulletseed,focuspunch ability=poisonheal',
+    'hariyama moves=fakeout,whirlwind,crosschop,earthquake ability=thickfat',
+    'hitmonlee moves=fakeout,rockslide,bounce,highjumpkick ability=reckless',
+    'hitmonchan moves=substitute,focuspunch,firepunch,icepunch ability=ironfist',
+    'poliwrath moves=hypnosis,focuspunch,surf,icepunch held_item=cobblemon:sitrus_berry ability=waterabsorb'
+);

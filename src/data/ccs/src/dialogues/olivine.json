@@ -1,0 +1,149 @@
+{
+    "1": {
+        "lines": [
+            "In the past, Pokémon used to light the sea around Olivine at night.",
+            "The Lighthouse was made to pay tribute to those Pokémon."
+        ]
+    },
+    "2": {
+        "lines": [
+            "Hah! Your Pokémon sure look like lightweights!",
+            "They don't have the power to move boulders aside."
+        ],
+        "reward": [
+            "tm",
+            "strength",
+            "Here, use this and teach them strength!",
+            "On the sea, the only thing you can count on is your own good self! I'm so proud of my buff bod!"
+        ]
+    },
+    "3": {
+        "lines": [
+            "Dark roads are dangerous at night.",
+            "But in the pitch-black of night, the sea is even more treacherous!",
+            "Without the beacon of the lighthouse to guide it, no ship can sail."
+        ]
+    },
+    "4": {
+        "lines": [
+            "Olivine is on the sea!",
+            "And if it's on the sea, there are bound to be fish!",
+            "I've fished here for 30 years.",
+            "Would you like to face the sea and fish?"
+        ],
+        "reward": [
+            "item",
+            "cobblemon:poke_rod[custom_name=\\'\"Good Rod\"\\',lore=[\\'{\"text\":\"A new, good-quality fishing rod.\",\"color\":\"gray\"}\\'],enchantments={levels:{\"lure\":2}},rarity=\"rare\"]",
+            "Ah, hahah! We have ourselves a new angler!",
+            "Fish aren't found in the sea alone. They go wherever there is water."
+        ]
+    },
+    "5": {
+        "lines": [
+            "You, young Trainer!",
+            "The sea is sweet!",
+            "Sing with me!",
+            "The sea is blue!",
+            "The sea is salty!"
+        ]
+    },
+    "6": {
+        "lines": [
+            "Olivine Café's menu is chock-full of hearty fare for beefy Sailors!"
+        ]
+    },
+    "7": {
+        "lines": [
+            "Whenever I roll into Olivine, I always visit the Olivine Café.",
+            "Everything on the menu makes me feel stronger. I can't stop eating!"
+        ]
+    },
+    "8": {
+        "lines": [
+            "Gobble...gobble...",
+            "...Choke!",
+            "Ack... I'm choking!",
+            "Whew! That was close.",
+            "I should chew before I swallow my food."
+        ]
+    },
+    "pokemart": {
+        "lines": [],
+        "shop": [
+            "olivine/pokemart",
+            "pokemart",
+            "Welcome! What do you need?",
+            "Please come again!"
+        ]
+    },
+    "jasmine": {
+        "lines": [
+            "Please allow me to introduce myself.",
+            "I am Jasmine, a Gym Leader.",
+            "I use the...clang!",
+            "Steel type!",
+            "...Do you know about the Steel type?",
+            "They are very hard, cold, sharp, and really strong!"
+        ],
+        "battle": [
+            "leader_jasmine",
+            "Um... I'm not lying.",
+            "...You are a better Trainer than me. In accordance with League rules, I confer upon you this Badge.",
+            "Um... I don't know how to say this, but good luck...",
+            "40",
+            "ccs:johto/olivine/jasmine"
+        ],
+        "reward": [
+            "tm",
+            "irontail",
+            "Um... Please take this, too...",
+            "It is called Iron Tail... Your Pokémon will hit the target with its hard tail, occasionally lowering the target's Defense..."
+        ]
+    },
+    "guide": {
+        "lines": [
+            "Welcome to Olivine City!",
+            "A city where you can hear the melody of the sea.",
+            "What would you like to learn about?"
+        ],
+        "options": {
+            "Gym": {
+                "lines": [
+                    "The Pokémon at this Gym are all rough and tough.",
+                    "They could blow me away in a second.",
+                    "Let me give you a piece of advice.",
+                    "The Gym Leader uses Fighting-type Pokémon.",
+                    "You can try to fool them with Psychic-type Pokémon.",
+                    "Or simply defeat them before they can demonstrate their power."
+                ]
+            },
+            "Top 3": {
+                "lines": [
+                    "Announcing the top 3 in Olivine City!",
+                    "Number three is... Ta-da!",
+                    "The Olivine Café!",
+                    "This café on the beach is very famous around the city for having great food.",
+                    "Everything on the menu is delicious!",
+                    "Moving on, number two is... Ta-da!",
+                    "The Fast Ship S.S. Aqua!",
+                    "The S.S. Aqua moves using a jet of water and is a great resource to travelers going between Johto and Kanto!",
+                    "And the number one thing is... Ta-da!",
+                    "The Lighthouse!",
+                    "This Lighthouse is a shining symbol of Olivine and lights the way for ships on the sea, and that's why it's our splendid number one!"
+                ]
+            },
+            "Nothing": "close"
+        }
+    },
+    "give_map": {
+        "lines": [
+            "Heading to Azalea Town?"
+        ],
+        "reward": [
+            "loot",
+            "maps/johto/azalea",
+            "Here, take this map!",
+            "Use that map to find your way to Azalea Town! Travel safe!"
+        ]
+    }
+}

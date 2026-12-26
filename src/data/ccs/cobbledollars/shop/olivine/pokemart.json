@@ -1,0 +1,40 @@
+[
+  {
+    "name": "Specials",
+    "offers": [
+      {
+        "item": "cobblemon:azure_ball",
+        "price": "200"
+      },
+      {
+        "item": "cobblemon:lure_ball",
+        "price": "650"
+      },
+      {
+        "item": "cobblemon:net_ball",
+        "price": "650"
+      },
+      {
+        "item": "cobblemon:dive_ball",
+        "price": "650"
+      },
+      {
+        "item": "cobblemon:quick_ball",
+        "price": "1250"
+      }
+    ]
+  },
+  {
+    "name": "Battle Items",
+    "offers": [
+      {
+        "item": "cobblemon:x_special_attack",
+        "price": "350"
+      },
+      {
+        "item": "cobblemon:x_special_defence",
+        "price": "350"
+      }
+    ]
+  }
+]

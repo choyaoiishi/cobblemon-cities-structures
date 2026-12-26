@@ -1,0 +1,20 @@
+v.pokeball = 'heavy_ball';
+q.player.party.highest_level < 50 ? {
+    return q.array(
+        'metang moves=earthquake,metalclaw,psychic,bulletpunch ability=clearbody',
+        'forretress moves=gyroball,payback,explosion,bugbite ability=sturdy',
+        'bronzong moves=hypnosis,raindance,psychic,gyroball held_item=cobblemon:damp_rock ability=heatproof',
+        'magneton moves=thunderbolt,flashcannon,magnetrise,thunderwave ability=magnetpull',
+        'skarmory moves=steelwing,fly,toxic,protect ability=rockhead',
+        'steelix moves=earthquake,irontail,stoneedge,screech held_item=cobblemon:sitrus_berry ability=sturdy'
+    );
+};
+
+return q.array(
+    'metagross moves=earthquake,metalclaw,psychic,bulletpunch ability=clearbody',
+    'forretress moves=gyroball,payback,explosion,bugbite ability=sturdy',
+    'bronzong moves=hypnosis,raindance,psychic,gyroball held_item=cobblemon:damp_rock ability=heatproof',
+    'magnezone moves=thunderbolt,flashcannon,magnetrise,thunderwave ability=magnetpull',
+    'skarmory moves=steelwing,fly,toxic,protect ability=rockhead',
+    'steelix moves=earthquake,irontail,stoneedge,screech held_item=cobblemon:sitrus_berry ability=sturdy aspect=mega'
+);

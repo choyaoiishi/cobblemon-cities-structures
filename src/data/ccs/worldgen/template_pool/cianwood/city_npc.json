@@ -293,6 +293,19 @@
             "element": {
                 "element_type": "minecraft:empty_pool_element"
             }
+        },
+        {
+            "weight": 20,
+            "element": {
+                "element_type": "lithostitched:limited",
+                "delegate": {
+                    "location": "ccs:city_npc/cianwood/001",
+                    "element_type": "minecraft:single_pool_element",
+                    "projection": "rigid",
+                    "processors": "ccs:cianwood/general"
+                },
+                "limit": 1
+            }
         }
     ]
 }

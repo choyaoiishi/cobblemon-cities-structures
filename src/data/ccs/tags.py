@@ -56,7 +56,7 @@ TOWN_BIOMES = {
         "#cobblemon:is_plains"
     ],
      "johto/ecruteak": [
-        "#cobblemon:is_spooky"
+        "#cobblemon:is_forest"
     ],
     "johto/olivine": [
         "#cobblemon:is_coast",
@@ -64,8 +64,7 @@ TOWN_BIOMES = {
     ]
     ,
     "johto/cianwood": [
-        "#cobblemon:is_coast",
-        "#cobblemon:is_tropical_island"
+        "#cobblemon:is_beach"
     ]
 }
 

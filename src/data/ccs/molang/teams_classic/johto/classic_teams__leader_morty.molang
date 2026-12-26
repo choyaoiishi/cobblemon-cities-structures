@@ -1,0 +1,19 @@
+v.pokeball = 'dusk_ball';
+
+q.player.party.highest_level < 50 ? {
+	return q.array(
+		'gastly',
+		'haunter',
+        'haunter',
+		'gengar'
+	);
+};
+
+return q.array(
+    'drifblim',
+    'dusknoir',
+    'sableye',
+	'mismagius',
+	'gengar',
+	'gengar'
+);

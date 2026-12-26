@@ -1,3 +1,4 @@
-[2026-12-12 15:23:46] layer "shopkeeper.png copy": Expected end of input but "c" found.
-[2026-12-12 15:23:46] layer "youngster.png copy": Expected end of input but "c" found.
-[2026-12-12 15:23:46] layer "camper.png copy": Expected end of input but "c" found.
+[2026-12-23 16:13:41] layer "shopkeeper.png copy": Expected end of input but "c" found.
+[2026-12-23 16:13:41] layer "youngster.png copy": Expected end of input but "c" found.
+[2026-12-23 16:13:41] layer "youngster.png copy 2": Expected end of input but "c" found.
+[2026-12-23 16:13:41] layer "camper.png copy": Expected end of input but "c" found.

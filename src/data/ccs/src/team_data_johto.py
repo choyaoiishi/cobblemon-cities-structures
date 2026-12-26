@@ -82,9 +82,16 @@ def process_src_file(input_file, output_dir, trainers_to_extract):
 
 if __name__ == "__main__":
     trainers_to_extract = {
-         "Falkner": "leaders/falkner",
+        "Falkner": "leaders/falkner",
         "Bugsy": "leaders/bugsy",
         "Elder Li": "leaders/elder_li",
+        "Morty":"leaders/morty",
+        "Chuck":"leaders/chuck",
+        "Jasmine":"leaders/jasmine",
+        "Whitney":"leaders/whitney",
+        "Pryce":"leaders/pryce",
+        "Clair":"leaders/clair",
+
     }
     input_json = "./stormsilv.fire.json"
     output_folder = "./team_molang/johto"
