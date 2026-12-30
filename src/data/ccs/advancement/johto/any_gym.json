@@ -1,0 +1,55 @@
+{
+  "criteria": {
+    "Violet": {
+      "trigger": "minecraft:impossible"
+    },
+    "Azalea": {
+      "trigger": "minecraft:impossible"
+    },
+    "Goldenrod": {
+      "trigger": "minecraft:impossible"
+    },
+    "Ecruteak": {
+      "trigger": "minecraft:impossible"
+    },
+    "Cianwood": {
+      "trigger": "minecraft:impossible"
+    },
+    "Olivine": {
+      "trigger": "minecraft:impossible"
+    },
+    "Mahogany": {
+      "trigger": "minecraft:impossible"
+    },
+    "Blackthorn": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false,
+    "icon": {
+      "id": "cobblemon:yellow_apricorn_seed"
+    },
+    "title": {
+      "text": "Shiny New Pin"
+    },
+    "description": {
+      "text": "Defeat any Johto gym leader"
+    }
+  },
+  "requirements": [
+    [
+      "Violet",
+      "Azalea",
+      "Goldenrod",
+      "Ecruteak",
+      "Cianwood",
+      "Olivine",
+      "Mahogany",
+      "Blackthorn"
+    ]
+  ],
+  "parent": "ccs:johto/any_city"
+}

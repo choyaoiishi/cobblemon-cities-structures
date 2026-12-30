@@ -1,0 +1,22 @@
+{
+	"slot1": [
+		"last_suitable_offensive",
+		"last_offensive",
+		"last_levelup"
+	],
+	"slot2": [
+		"last_suitable_offensive",
+		"last_offensive",
+		"last_levelup"
+	],
+	"slot3": [
+		"stab_tm",
+		"last_levelup"
+	],
+	"slot4": [
+		"last_status",
+		"tm",
+		"last_levelup"
+	],
+	"type": "cobblemon:default"
+}

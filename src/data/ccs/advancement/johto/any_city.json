@@ -1,0 +1,176 @@
+{
+  "criteria": {
+    "new_bark": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:johto/new_bark"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "violet": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:johto/violet"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "azalea": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:johto/azalea"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "goldenrod": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:johto/goldenrod"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "ecruteak": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:johto/ecruteak"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "olivine": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:johto/olivine"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "cianwood": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:johto/cianwood"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "mahogany": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:johto/mahogany"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "blackthorn": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:johto/blackthorn"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false,
+    "icon": {
+      "id": "minecraft:compass"
+    },
+    "title": {
+      "text": "Leaving the Tall Grass"
+    },
+    "description": {
+      "text": "Visit any city in Johto"
+    }
+  },
+  "requirements": [
+    [
+      "new_bark",
+      "violet",
+      "azalea",
+      "goldenrod",
+      "ecruteak",
+      "olivine",
+      "cianwood",
+      "mahogany",
+      "blackthorn"
+    ]
+  ],
+  "parent": "ccs:root"
+}

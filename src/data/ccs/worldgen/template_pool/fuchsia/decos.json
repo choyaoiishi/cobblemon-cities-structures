@@ -49,31 +49,31 @@
             }
         },
         {
-            "weight": 150,
+            "weight": 10,
             "element": {
-                "element_type": "lithostitched:guaranteed",
+                "element_type": "lithostitched:delegating",
                 "delegate": {
-                    "location": "ccs:decos/bins",
+                    "location": "ccs:decos/bin_2",
                     "processors": "minecraft:empty",
                     "element_type": "minecraft:single_pool_element",
                     "projection": "rigid"
                 },
-                "count": 1,
-                "min_depth": 2
+                "max_count": 2,
+                "allowed_depth": 3
             }
         },
         {
-            "weight": 150,
+            "weight": 10,
             "element": {
-                "element_type": "lithostitched:guaranteed",
+                "element_type": "lithostitched:delegating",
                 "delegate": {
                     "location": "ccs:decos/bins",
                     "processors": "minecraft:empty",
                     "element_type": "minecraft:single_pool_element",
                     "projection": "rigid"
                 },
-                "count": 1,
-                "min_depth": 5
+                "max_count": 2,
+                "allowed_depth": 2
             }
         },
         {

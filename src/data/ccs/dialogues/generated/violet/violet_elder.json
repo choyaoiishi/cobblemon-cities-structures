@@ -1,7 +1,7 @@
 {
   "initializationAction": [
     "v.min_level=10;",
-    "v.advancement='ccs:johto/azalea/elder_li';",
+    "v.advancement='ccs:johto/violet/elder_li';",
     "q.npc.data.advancement=v.advancement;",
     "q.npc.data.trainer_id='elder_li';",
     "q.npc.data.battle_type = 'single';",

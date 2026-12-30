@@ -4,13 +4,13 @@
   "variations": [
     {
       "aspects": [],
-      "poser": "cobblemon:standard",
+      "poser": "ccs:girl",
       "model": "cobblemon:alex.geo",
       "texture": "ccs:textures/npcs/lass.png"
     },
     {
       "aspects": ["2"],
-      "poser": "cobblemon:standard",
+      "poser": "ccs:girl",
       "model": "cobblemon:alex.geo",
       "texture": "ccs:textures/npcs/lass_2.png"
     }

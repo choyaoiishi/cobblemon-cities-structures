@@ -12,12 +12,11 @@
       "id": "minecraft:nether_star"
     },
     "title": {
-      "text": "Kanto Champion"
+      "text": "The Very Best"
     },
     "description": {
-      "text": "Defeat Kanto Elite Four and Champion"
-    },
-    "frame": "goal"
+      "text": "Defeat the Elite Four and Champion"
+    }
   },
   "requirements": [
     [
@@ -27,5 +26,5 @@
   "rewards": {
     "function": "ccs:badges/kanto_champion"
   },
-  "parent": "ccs:kanto/indigo_plateau/root"
+  "parent": "ccs:kanto/all_gyms"
 }

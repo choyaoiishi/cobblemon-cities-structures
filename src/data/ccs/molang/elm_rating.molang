@@ -1,0 +1,53 @@
+'text';
+v.texts = 0;
+v.texts.t_0 = 'Well, everyone has to start somewhere! Just step into the tall grass and see what you find.';
+v.texts.t_10 = 'Look at that, you\'re getting the hang of it! Just remember to heal your Pokémon if they get hurt while you\'re searching.';
+v.texts.t_20 = 'Hmm... Some of these entries are quite interesting! Looks like you\'re really putting in the effort!';
+v.texts.t_30 = 'You\'ve got quite a few Pokémon now! Remember, raising them helps them evolve, which adds even more data to your Pokédex.';
+v.texts.t_40 = 'Almost halfway there! You\'re doing great. This kind of data is really helpful for my research too.';
+v.texts.t_50 = 'Ha ha! Look at that number. You\'re officially halfway to completing the whole thing. Keep up the great work!';
+v.texts.t_60 = 'You\'re past the halfway mark now! Thanks to you, my understanding of how people and Pokémon live together is really growing.';
+v.texts.t_70 = 'Hmm... This is some seriously thorough research. Even Mr. Pokémon would be surprised to see a Pokédex like this!';
+v.texts.t_80 = 'You\'re so close I\'m getting excited just looking at it! You\'ve really outdone yourself!';
+v.texts.t_90 = 'Oh, wow! You\'re literally almost done! Check your Pokédex carefully to see what you still need.';
+v.texts.t_100 = 'Wait... Is this real? You actually caught them all! Every single Pokémon in the region is right here! Thank you so much!';
+
+'rewards';
+v.rewards = 0;
+
+v.rewards.t_10.reward_type = 'tm';
+v.rewards.t_10.reward = 'falseswipe';
+v.rewards.t_10.reward_text = 'Here, take this TM, it\'s False Swipe! It leaves wild Pokémon with just a tiny bit of HP, so it\'s super helpful for catching them.';
+
+v.rewards.t_20.reward_type = 'item';
+v.rewards.t_20.reward = 'cobblemon:soothe_bell';
+v.rewards.t_20.reward_text = 'Here, I want you to have this Soothe Bell. It makes a nice sound, and Pokémon really seem to like holding it.';
+
+v.rewards.t_30.reward_type = 'pokemon';
+v.rewards.t_30.reward = 'togepi';
+v.rewards.t_30.reward_text = 'I have a Togepi here that\'s been getting really curious about the outside world. I think it\'d love to walk with you!';
+
+v.rewards.t_40.reward_type = 'item';
+v.rewards.t_40.reward = 'cobblemon:sun_stone';
+v.rewards.t_40.reward_text = 'Here, take this Sun Stone! Certain Pokémon react to its warmth and evolve right away.';
+
+v.rewards.t_50.reward_type = 'item';
+v.rewards.t_50.reward = 'cobblemon:everstone';
+v.rewards.t_50.reward_text = 'Here, take this Everstone! If you like the way a Pokémon looks right now, have it hold this and it won\'t evolve.';
+
+v.rewards.t_60.reward_type = 'item';
+v.rewards.t_60.reward = 'cobblemon:calcium';
+v.rewards.t_60.reward_text = 'Here, take this Calcium! It\'ll boost a Pokémon\'s Special Attack, which comes in handy for tougher battles ahead.';
+
+v.rewards.t_70.reward_type = 'item';
+v.rewards.t_70.reward = 'cobblemon:zinc';
+v.rewards.t_70.reward_text = 'Here, take this Zinc! It helps boost a Pokémon\'s Special Defense. Pretty useful when you\'re running into stronger wild Pokémon.';
+
+v.rewards.t_100.reward_type = 'item';
+v.rewards.t_100.reward = 'cobblemon:master_ball';
+v.rewards.t_100.reward_text = 'Take this as a token of my appreciation. The Master Ball is the best! It\'ll catch any Pokémon without fail. You\'ve more than earned it!';
+
+
+v.dex_region = 'johto';
+
+return q.run_script('ccs:prof_rating');

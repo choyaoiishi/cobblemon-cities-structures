@@ -33,7 +33,7 @@
         ],
         "reward": [
             "item",
-            "cobblemon:poke_rod[custom_name=\\'\"Good Rod\"\\',lore=[\\'{\"text\":\"A new, good-quality fishing rod.\",\"color\":\"gray\"}\\'],enchantments={levels:{\"lure\":2}},rarity=\"rare\"]",
+            "cobblemon:great_rod[custom_name=\\'\"Good Rod\"\\',lore=[\\'{\"text\":\"A new, good-quality fishing rod.\",\"color\":\"gray\"}\\'],enchantments={levels:{\"lure\":2}},rarity=\"rare\"]",
             "Ah, hahah! We have ourselves a new angler!",
             "Fish aren't found in the sea alone. They go wherever there is water."
         ]

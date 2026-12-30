@@ -1,0 +1,112 @@
+{
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    }
+  },
+  "pages": [
+    {
+      "id": "1",
+      "speaker": "npc",
+      "lines": [
+        "Oh, hi! I've been waiting for you!"
+      ],
+      "input": [
+        "q.dialogue.set_page('2');"
+      ]
+    },
+    {
+      "id": "2",
+      "speaker": "npc",
+      "lines": [
+        "How is your Johto Pokédex coming along?"
+      ],
+      "input": [
+        "q.dialogue.set_page('3');"
+      ]
+    },
+    {
+      "id": "3",
+      "speaker": "npc",
+      "lines": [
+        "Here, let me take a quick look!"
+      ],
+      "input": [
+        "v.pokedex = q.player.pokedex();",
+        "q.dialogue.set_page('4');"
+      ]
+    },
+    {
+      "id": "4",
+      "speaker": "npc",
+      "lines": [
+        "Hmm... Let's see what you've got recorded so far:",
+        {
+          "type": "expression",
+          "expression": "v.pokedex.dex_seen_count('johto') + ' Pokémon seen and '+ v.pokedex.dex_caught_count('johto') +' Pokémon owned.'"
+        }
+      ],
+      "input": [
+        "q.dialogue.set_page('5');"
+      ]
+    },
+    {
+      "id": "5",
+      "speaker": "npc",
+      "lines": [
+        {
+          "type": "expression",
+          "expression": "q.run_script('ccs:elm_rating');"
+        }
+      ],
+      "input": [
+        "t.page = v.reward != 0 ? 'reward' : 'bye';",
+        "q.dialogue.set_page(t.page);"
+      ]
+    },
+    {
+      "id": "reward",
+      "speaker": "npc",
+      "lines": [
+        "Oh, wait one second! I have a little something for you!"
+      ],
+      "input": [
+        "v.var_name = 'last_reward';",
+        "v.var_value = v.last_reward;",
+        "q.run_script('ccs:set_npc_variable');",
+        "q.run_script('ccs:give_reward');",
+        "q.dialogue.set_page('reward_gave');"
+      ]
+    },
+    {
+      "id": "reward_gave",
+      "speaker": "npc",
+      "lines": [
+        {
+          "type": "expression",
+          "expression": "v.reward_text;"
+        }
+      ],
+      "input": [
+        "q.dialogue.close();"
+      ]
+    },
+    {
+      "id": "bye",
+      "speaker": "npc",
+      "lines": [],
+      "input": {
+        "type": "auto-continue",
+        "delay": 0.01,
+        "allowSkip": false,
+        "action": [
+          "q.dialogue.close();"
+        ]
+      }
+    }
+  ]
+}

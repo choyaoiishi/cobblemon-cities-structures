@@ -1,7 +1,7 @@
 {
   "initializationAction": [
     "v.min_level=20;",
-    "v.advancement='ccs:johto/leaders/bugsy';",
+    "v.advancement='ccs:johto/azalea/bugsy';",
     "q.npc.data.advancement=v.advancement;",
     "q.npc.data.trainer_id='leader_bugsy';",
     "q.npc.data.battle_type = 'single';",

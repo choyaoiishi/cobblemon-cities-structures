@@ -1,0 +1,25 @@
+{
+    "init": {
+        "route": "route__kurt"
+    },
+    "bring_apricorns": {
+        "lines": [
+            "I make Poké Balls from Apricorns. Collect them from trees and bring 'em to me.",
+            "I'll make Poké Balls out of them."
+        ]
+    },
+    "proud": {
+        "lines": [
+            "Hm!",
+            "So you made every single Apricorn Balls.",
+            "Took you long enough.",
+            "I used to worry this craft would die out with old Kurt.",
+            "Seeing a young whippersnapper do it right... well, it ain't bad.",
+            "Now get out and use 'em!"
+        ],
+        "on_end": [
+            "v.var_name = 'proud';",
+            "q.run_script('ccs:set_npc_variable');"
+        ]
+    }
+}

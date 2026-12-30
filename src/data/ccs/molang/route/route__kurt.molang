@@ -1,0 +1,23 @@
+v.var_name = 'proud';
+q.player.has_advancement('cobblemon:catching/craft_apricorn_balls') && q.run_script('ccs:get_npc_variable') == 0 ? return 'kurt_proud';
+
+v.var_name = 'working_cooldown';
+t.working_cooldown = q.run_script('ccs:get_npc_variable');
+
+v.msg = 'working_cooldown:' + t.working_cooldown;
+q.run_script('ccs:print');
+
+
+t.working_cooldown != 0 ? {
+
+q.player.world.game_time < t.working_cooldown ? return 'kurt_is_working';
+
+return 'kurt_is_done';
+};
+
+
+
+
+q.player.main_held_item.is_in('#cobblemon:apricorns') ? return 'kurt_has_apricorns';
+
+return 'kurt_bring_apricorns';

@@ -1,0 +1,9 @@
+[
+    {
+        "processor_type": "lithostitched:block_swap",
+        "blocks": {
+            "minecraft:black_wool": "minecraft:blue_wool",
+            "minecraft:gray_wool": "minecraft:light_blue_wool"
+        }
+    }
+]

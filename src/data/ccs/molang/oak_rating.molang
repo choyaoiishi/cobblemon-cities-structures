@@ -1,85 +1,53 @@
-t.caught_count = v.pokedex.caught_count();
+'text';
+v.texts = 0;
+v.texts.t_0 = 'You still have lots to do. Go into every patch of grass and look for Pokémon!';
+v.texts.t_10 = 'It looks as if you\'re getting on the right track!';
+v.texts.t_20 = 'Your Kanto Pokédex could use a bit more volume still!';
+v.texts.t_30 = 'Good, it\'s apparent that you\'re trying hard!';
+v.texts.t_40 = 'Your Kanto Pokédex is coming along quite well!';
+v.texts.t_50 = 'Ah, you\'ve finally hit halfway through Kanto!';
+v.texts.t_60 = 'Hoho! This is turning into quite the respectable Kanto Pokédex!';
+v.texts.t_70 = 'Very good! I think you\'ll find even more Pokémon by fishing!';
+v.texts.t_80 = 'Wonderful! Let me guess... You like to collect things, don\'t you?';
+v.texts.t_90 = 'I\'m impressed! It must have been difficult to do!';
+v.texts.t_100 = 'You\'ve completed the Kanto Pokédex! I can\'t believe how good you are!';
 
-v.var_name = 'rating_last_reward';
-t.last_reward = q.run_script('ccs:get_npc_variable');
+'rewards';
+v.rewards = 0;
 
-t.caught_count >= 50 && t.last_reward < 50 ? {
-	v.reward_type = 'item';
-	v.reward = 'cobblemon:power_weight';
-	v.last_reward = 50;
-	v.reward_text = 'Power Weight is an item to be held by a Pokémon. The Pokémon will receive 8 HP EVs when gaining experience in battle';
-};
+v.rewards.t_10.reward_type = 'tm';
+v.rewards.t_10.reward = 'flash';
+v.rewards.t_10.reward_text = 'That TM holds Flash. Use it on a Pokémon to lower the foe\'s accuracy.';
 
-t.caught_count >= 40 && t.last_reward < 40 ? {
-	v.reward_type = 'item';
-	v.reward = 'cobblemon:power_anklet';
-	v.last_reward = 40;
-	v.reward_text = 'Power Anklet is an item to be held by a Pokémon. The Pokémon will receive 8 Speed EVs when gaining experience in battle.';
-};
+v.rewards.t_20.reward_type = 'item';
+v.rewards.t_20.reward = 'cobblemon:link_cable';
+v.rewards.t_20.reward_text = 'Use this Link Cable on your Pokémon. It evolves ones that normally need trading.';
 
-t.caught_count >= 30 && t.last_reward < 30 ? {
-	v.reward_type = 'item';
-	v.reward = 'cobblemon:exp_share';
-	v.last_reward = 30;
-	v.reward_text = 'Exp. Share is an item to be held by a Pokémon. The Pokémon will receive a share of the Exp. Points without having to battle.';
-};
+v.rewards.t_30.reward_type = 'item';
+v.rewards.t_30.reward = 'cobblemon:exp_share';
+v.rewards.t_30.reward_text = 'Give this Exp. Share to your Pokémon. It gets Exp. without having to battle.';
 
-t.caught_count >= 20 && t.last_reward < 20 ? {
-	v.reward_type = 'item';
-	v.reward = 'cobblemon:link_cable';
-	v.last_reward = 20;
-	v.reward_text = 'Link Cable is an evolution item. It evolve a Pokémon that would require trading.';
-};
+v.rewards.t_40.reward_type = 'item';
+v.rewards.t_40.reward = 'cobblemon:fire_stone';
+v.rewards.t_40.reward_text = 'Use this Fire Stone on your Pokémon. Certain ones evolve when exposed to it.';
 
-t.caught_count >= 10 && t.last_reward < 10 ? {
-	v.reward_type = 'tm';
-	v.reward = 'flash';
-	v.last_reward = 10;
-	v.reward_text = 'The TM contains Flash. It flashes a bright light at the foe and lowers its accuracy.';
-};
+v.rewards.t_50.reward_type = 'item';
+v.rewards.t_50.reward = 'cobblemon:moon_stone';
+v.rewards.t_50.reward_text = 'Use this Moon Stone on your Pokémon. Some species evolve when exposed to it.';
 
-t.caught_count >= 110 ? {
-	return 'Outstanding! You\'ve become a real pro at this!';
-};
+v.rewards.t_60.reward_type = 'item';
+v.rewards.t_60.reward = 'cobblemon:protein';
+v.rewards.t_60.reward_text = 'Protein is a stat booster. Give it to your Pokémon to raise their Attack.';
 
-t.caught_count >= 100 ? {
-	return 'You\'ve finally hit 100 species! I can\'t believe how good you are!';
-};
+v.rewards.t_70.reward_type = 'item';
+v.rewards.t_70.reward = 'cobblemon:iron';
+v.rewards.t_70.reward_text = 'Iron is a stat booster. Give it to your Pokémon to raise their Defense.';
 
-t.caught_count >= 90 ? {
-	return 'I\'m impressed! It must have been difficult to do!';
-};
+v.rewards.t_80.reward_type = 'item';
+v.rewards.t_80.reward = 'cobblemon:rare_candy';
+v.rewards.t_80.reward_text = 'Hoho! Here is a treat for your Pokémon!';
 
-t.caught_count >= 80 ? {
-	return 'Wonderful! Let me guess... You like to collect things, don\'t you?';
-};
 
-t.caught_count >= 70 ? {
-	return 'Very good! I think you\'ll collect even more Pokémon by going fishing!';
-};
+v.dex_region = 'kanto';
 
-t.caught_count >= 60 ? {
-	return 'Hoho! This is turning into quite the respectable Pokédex!';
-};
-
-t.caught_count >= 50 ? {
-	return 'Ah, you\'ve finally topped 50 species!';
-};
-
-t.caught_count >= 40 ? {
-	return 'Your Pokédex is coming along quite well!';
-};
-
-t.caught_count >= 30 ? {
-	return 'Good, it\'s apparent that you\'re trying hard!';
-};
-
-t.caught_count >= 20 ? {
-	return 'Your Pokédex could use a bit more volume still! Try to catch other species of Pokémon!';
-};
-
-t.caught_count >= 10 ? {
-	return 'It looks as if you\'re getting on the right track!';
-};
-
-return 'You still have lots to do. Go into every patch of grass you see and look for Pokémon!';
+return q.run_script('ccs:prof_rating');

@@ -1,7 +1,7 @@
 {
   "initializationAction": [
     "v.min_level=35;",
-    "v.advancement='ccs:johto/leaders/chuck';",
+    "v.advancement='ccs:johto/cianwood/chuck';",
     "q.npc.data.advancement=v.advancement;",
     "q.npc.data.trainer_id='leader_chuck';",
     "q.npc.data.battle_type = 'single';",

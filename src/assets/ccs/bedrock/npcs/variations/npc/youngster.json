@@ -4,13 +4,13 @@
   "variations": [
     {
       "aspects": [],
-      "poser": "cobblemon:standard",
+      "poser": "ccs:youngster",
       "model": "cobblemon:steve.geo",
       "texture": "ccs:textures/npcs/baked/npc/youngster_var_0.png"
     },
     {
       "aspects": ["orange"],
-      "poser": "cobblemon:standard",
+      "poser": "ccs:youngster",
       "model": "cobblemon:steve.geo",
       "texture": "ccs:textures/npcs/youngster_2.png"
     },
@@ -18,7 +18,7 @@
       "aspects": [
         "yellow_2"
       ],
-      "poser": "cobblemon:standard",
+      "poser": "ccs:youngster",
       "model": "cobblemon:steve.geo",
       "texture": "ccs:textures/npcs/youngster_3.png"
     }

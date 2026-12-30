@@ -1,0 +1,18 @@
+v.reward_type='item';
+v.var_name = 'working_balls';
+v.reward=q.run_script('ccs:get_npc_variable');
+v.var_name = 'working_count';
+v.reward_qty=q.run_script('ccs:get_npc_variable');
+q.run_script('ccs:give_reward');
+
+v.var_name = 'working_cooldown';
+v.var_value = -1;
+q.run_script('ccs:set_npc_variable');
+
+v.var_name = 'working_balls';
+v.var_value = -1;
+q.run_script('ccs:set_npc_variable');
+
+v.var_name = 'working_count';
+v.var_value = -1;
+q.run_script('ccs:set_npc_variable');

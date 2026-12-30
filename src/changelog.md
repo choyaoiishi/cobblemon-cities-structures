@@ -1,3 +1,25 @@
+### 30-12-2026 - 1.1.02
+#### added
+- added send out, win, and lose animations to give npcs more personality and make them feel livelier
+- kurt now crafts poke balls if you give him apricorns
+- kurt now has special dialogue if you craft all 7 apricorn balls
+- add advancements for defeating npc trainers
+
+#### changed
+- poke rods given by npcs now use different bobbers
+- added billboard and bus stop street decorations to big cities
+- updated the design of the bench street decoration
+- oak's pokedex rating now uses percentages, tracks only the kanto pokedex, and includes more milestone rewards
+- elm now rates your johto pokedex and gives johto-related rewards at milestones
+- switched npc scaling from render scale to hitbox scale, as render scaling caused the poke ball to disappear during the send out animation
+- set the minimum number of pokemon for trainers to 2 so players can switch all battles to double battles if prefer
+- reworked advancements to be more general instead of having one per gym/ trainer
+- reworked getting and setting npc variables to save them in an object instead of using long variable names
+- trainer with no fixed moves now use moveset builders to build their moves, they will use matching (atk or sp.atk) offensive moves, tm, and status
+
+#### fixed
+- fixed johto exploration maps not working
+
 ### 26-12-2026 - 1.1.01
 #### added
 - add skin variations for youngsters and lass

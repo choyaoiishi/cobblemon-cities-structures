@@ -1,0 +1,72 @@
+{
+  "criteria": {
+    "Pewter": {
+      "trigger": "minecraft:impossible"
+    },
+    "Cerulean": {
+      "trigger": "minecraft:impossible"
+    },
+    "Vermilion": {
+      "trigger": "minecraft:impossible"
+    },
+    "Celadon": {
+      "trigger": "minecraft:impossible"
+    },
+    "Fuchsia": {
+      "trigger": "minecraft:impossible"
+    },
+    "Saffron": {
+      "trigger": "minecraft:impossible"
+    },
+    "Cinnabar": {
+      "trigger": "minecraft:impossible"
+    },
+    "Viridian": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false,
+    "icon": {
+      "id": "cobblemon:red_apricorn"
+    },
+    "title": {
+      "text": "See You at the Plateau"
+    },
+    "description": {
+      "text": "Collect every Kanto gym badge"
+    }
+  },
+  "requirements": [
+    [
+      "Pewter"
+    ],
+    [
+      "Cerulean"
+    ],
+    [
+      "Vermilion"
+    ],
+    [
+      "Celadon"
+    ],
+    [
+      "Fuchsia"
+    ],
+    [
+      "Saffron"
+    ],
+    [
+      "Cinnabar"
+    ],
+    [
+      "Viridian"
+    ]
+  ],
+  "rewards": {
+    "function": "ccs:badges/kanto_all_gyms"
+  },
+  "parent": "ccs:kanto/any_gym"
+}

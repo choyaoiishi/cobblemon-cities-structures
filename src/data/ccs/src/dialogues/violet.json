@@ -11,7 +11,7 @@
             "...For pity's sake! My dad's cherished bird Pokémon... But a defeat is a defeat. All right. Take this Badge.",
             "There are Pokémon Gyms in cities and towns ahead. You should test your skills at these Gyms. As for your next move... I would suggest Azalea Town.",
             "15",
-            "ccs:johto/leaders/falkner"
+            "ccs:johto/violet/falkner"
         ],
         "reward": [
             "tm",
@@ -32,7 +32,7 @@
             "Hmmm... The way you battle is quite elegant. You should be able to stand up to Falkner.",
             "I hope you learn and grow from your journey.",
             "10",
-            "ccs:johto/azalea/elder_li"
+            "ccs:johto/violet/elder_li"
         ],
         "reward": [
             "tm",

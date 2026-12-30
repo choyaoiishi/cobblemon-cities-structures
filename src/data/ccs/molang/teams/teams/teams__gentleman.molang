@@ -1,7 +1,7 @@
 'generated';
 v.level_variation_min = -7;
 v.level_variation_max = 0;
-v.loop_count = math.random_integer(1, 4);
+v.loop_count = math.random_integer(2, 4);
 v.pokeball = 'luxury_ball';
 v.base_level < 30 ? {
 	return q.array(

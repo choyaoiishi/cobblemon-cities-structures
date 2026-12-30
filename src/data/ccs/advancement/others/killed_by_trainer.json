@@ -1,0 +1,32 @@
+{
+  "criteria": {
+    "kill": {
+      "trigger": "minecraft:entity_killed_player",
+      "conditions": {
+        "entity": {
+          "type": "cobblemon:npc"
+        }
+      }
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": true,
+    "icon": {
+      "id": "minecraft:dropper"
+    },
+    "title": {
+      "text": "Uno Reverse"
+    },
+    "description": {
+      "text": "You started it. They finished it."
+    }
+  },
+  "requirements": [
+    [
+      "kill"
+    ]
+  ],
+  "parent": "ccs:others/kill_trainer"
+}

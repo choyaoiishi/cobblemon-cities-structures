@@ -1,0 +1,192 @@
+{
+  "criteria": {
+    "NewBark": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:johto/new_bark"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "Violet": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:johto/violet"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "Azalea": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:johto/azalea"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "Goldenrod": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:johto/goldenrod"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "Ecruteak": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:johto/ecruteak"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "Olivine": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:johto/olivine"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "Cianwood": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:johto/cianwood"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "Mahogany": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:johto/mahogany"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "Blackthorn": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:johto/blackthorn"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false,
+    "icon": {
+      "id": "cobblemon:heavy_duty_boots"
+    },
+    "title": {
+      "text": "Just Passing Through"
+    },
+    "description": {
+      "text": "Visit every city in Johto"
+    }
+  },
+  "requirements": [
+    [
+      "NewBark"
+    ],
+    [
+      "Violet"
+    ],
+    [
+      "Azalea"
+    ],
+    [
+      "Goldenrod"
+    ],
+    [
+      "Ecruteak"
+    ],
+    [
+      "Olivine"
+    ],
+    [
+      "Cianwood"
+    ],
+    [
+      "Mahogany"
+    ],
+    [
+      "Blackthorn"
+    ]
+  ],
+  "parent": "ccs:johto/any_city"
+}

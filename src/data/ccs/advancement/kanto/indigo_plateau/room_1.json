@@ -10,5 +10,5 @@
     ]
   ],
   "sends_telemetry_event": false,
-  "parent": "ccs:kanto/misc"
+  "parent": "ccs:misc"
 }

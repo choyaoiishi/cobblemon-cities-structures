@@ -1,0 +1,89 @@
+{
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    }
+  },
+  "pages": [
+    {
+      "id": "1",
+      "speaker": "npc",
+      "lines": [
+        "You have Apricorns for me?"
+      ],
+      "input": [
+        "q.run_script('ccs:kurt_set_apricorns_var');",
+        "q.dialogue.set_page('2');"
+      ]
+    },
+    {
+      "id": "2",
+      "speaker": "npc",
+      "lines": [
+        "Fine! I'll turn them into Poké Balls."
+      ],
+      "input": [
+        "q.dialogue.set_page('3');"
+      ]
+    },
+    {
+      "id": "3",
+      "speaker": "npc",
+      "lines": [
+        {
+          "type": "expression",
+          "expression": "'You got ' + v.item.count + ' ' + v.item.name + '.\n'"
+        },
+        {
+          "type": "expression",
+          "expression": "'It\\'ll take ' + v.item.time_need + ' mins to make you '  + v.item.count + ' ' + v.item.result_name + '.'"
+        }
+      ],
+      "input": {
+        "type": "option",
+        "vertical": true,
+        "options": [
+          {
+            "text": "Do it",
+            "value": "yes",
+            "action": [
+              "q.run_script('ccs:kurt_start_working');",
+              "q.dialogue.set_page('start_working');"
+            ]
+          },
+          {
+            "text": "Forget it",
+            "value": "no",
+            "action": [
+              "q.dialogue.set_page('bye');"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "start_working",
+      "speaker": "npc",
+      "lines": [
+        "Good. Come back when they're done."
+      ],
+      "input": [
+        "q.dialogue.close;"
+      ]
+    },
+    {
+      "id": "bye",
+      "speaker": "npc",
+      "lines": [
+        "Oh... That's a letdown."
+      ],
+      "input": [
+        "q.dialogue.close;"
+      ]
+    }
+  ]
+}

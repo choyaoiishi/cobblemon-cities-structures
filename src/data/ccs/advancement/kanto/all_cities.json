@@ -1,0 +1,211 @@
+{
+  "criteria": {
+    "Pallet": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:pallet"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "Lavender": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:lavender"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "Pewter": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:pewter"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "Cerulean": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:cerulean"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "Vermilion": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:vermilion"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "Celadon": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:celadon"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "Fuchsia": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:fuchsia"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "Saffron": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:saffron"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "Cinnabar": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:cinnabar"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "Viridian": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:viridian"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false,
+    "icon": {
+      "id": "cobblemon:heavy_duty_boots"
+    },
+    "title": {
+      "text": "No Running Shoes Required"
+    },
+    "description": {
+      "text": "Visit every city in Kanto"
+    }
+  },
+  "requirements": [
+    [
+      "Pallet"
+    ],
+    [
+      "Lavender"
+    ],
+    [
+      "Pewter"
+    ],
+    [
+      "Cerulean"
+    ],
+    [
+      "Vermilion"
+    ],
+    [
+      "Celadon"
+    ],
+    [
+      "Fuchsia"
+    ],
+    [
+      "Saffron"
+    ],
+    [
+      "Cinnabar"
+    ],
+    [
+      "Viridian"
+    ]
+  ],
+  "parent": "ccs:kanto/any_city"
+}

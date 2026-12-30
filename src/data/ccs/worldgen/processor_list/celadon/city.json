@@ -1,0 +1,20 @@
+[
+    {
+        "processor_type": "lithostitched:apply_random",
+        "mode": "per_piece",
+        "processor_lists": [
+            {
+                "weight": 1,
+                "data": "ccs:billboard/blue"
+            },
+            {
+                "weight": 1,
+                "data": "ccs:billboard/pink"
+            },
+            {
+                "weight": 1,
+                "data": "ccs:billboard/green"
+            }
+        ]
+    }
+]

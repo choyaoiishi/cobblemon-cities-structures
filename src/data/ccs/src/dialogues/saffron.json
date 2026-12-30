@@ -35,7 +35,7 @@
         ],
         "reward": [
             "item",
-            "cobblemon:poke_rod[custom_name='\"Super Rod\"',lore=[\\'{\"text\":\"An awesome, high-tech fishing rod.\",\"color\":\"gray\"}\\'],enchantments={levels:{\"lure\":3}},rarity=\"epic\"]",
+            "cobblemon:ultra_rod[custom_name=\\'\"Super Rod\"\\',lore=[\\'{\"text\":\"An awesome, high-tech fishing rod.\",\"color\":\"gray\"}\\'],enchantments={levels:{\"lure\":3}},rarity=\"epic\"]",
             "Take this and fish!",
             "Use the Super Rod in any water to catch different Pokémon!"
         ]

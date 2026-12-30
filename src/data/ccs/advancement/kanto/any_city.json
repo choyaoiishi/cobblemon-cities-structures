@@ -1,0 +1,193 @@
+{
+  "criteria": {
+    "pallet": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:pallet"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "lavender": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:lavender"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "pewter": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:pewter"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "cerulean": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:cerulean"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "vermilion": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:vermilion"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "celadon": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:celadon"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "fuchsia": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:fuchsia"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "saffron": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:saffron"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "cinnabar": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:cinnabar"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "viridian": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "ccs:viridian"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false,
+    "icon": {
+      "id": "minecraft:compass"
+    },
+    "title": {
+      "text": "Wish You Were Here"
+    },
+    "description": {
+      "text": "Visit any city in Kanto"
+    }
+  },
+  "requirements": [
+    [
+      "pallet",
+      "lavender",
+      "pewter",
+      "cerulean",
+      "vermilion",
+      "celadon",
+      "fuchsia",
+      "saffron",
+      "cinnabar",
+      "viridian"
+    ]
+  ],
+  "parent": "ccs:root"
+}

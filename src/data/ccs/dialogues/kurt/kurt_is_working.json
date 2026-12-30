@@ -1,0 +1,28 @@
+{
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    }
+  },
+  "pages": [
+    {
+      "id": "1",
+      "speaker": "npc",
+      "lines": [
+        "I'm working! Don't bother me!",
+        "§7§oCooldown remaining:",
+        {
+          "type": "expression",
+          "expression": "'§7§o' + q.run_script('ccs:player_cooldown_remaining_time');"
+        }
+      ],
+      "input": [
+        "q.dialogue.close();"
+      ]
+    }
+  ]
+}

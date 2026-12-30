@@ -44,10 +44,10 @@
       "id": "4",
       "speaker": "npc",
       "lines": [
-        "The amount of progress you've made on your Pokédex is:",
+        "The amount of progress you've made on your Kanto Pokédex is:",
         {
           "type": "expression",
-          "expression": "v.pokedex.seen_count() + ' Pokémon seen and '+ v.pokedex.caught_count() +' Pokémon owned.'"
+          "expression": "v.pokedex.dex_seen_count('kanto') + ' Pokémon seen and '+ v.pokedex.dex_caught_count('kanto') +' Pokémon owned.'"
         }
       ],
       "input": [
@@ -75,7 +75,7 @@
         "Congratulations! Here you go!"
       ],
       "input": [
-        "v.var_name = 'rating_last_reward';",
+        "v.var_name = 'last_reward';",
         "v.var_value = v.last_reward;",
         "q.run_script('ccs:set_npc_variable');",
         "q.run_script('ccs:give_reward');",

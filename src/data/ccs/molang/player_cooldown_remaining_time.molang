@@ -1,0 +1,10 @@
+v.var_name = v.cooldown_var != 0 ? v.cooldown_var : 'working_cooldown';
+
+t.cooldown_time = q.run_script('ccs:get_npc_variable');
+
+t.remaining_ticks = t.cooldown_time - q.player.world.game_time;
+
+t.total_seconds = math.max(0, math.floor(t.remaining_ticks / 20));
+t.minutes = math.floor(t.total_seconds / 60);
+t.seconds = math.mod(t.total_seconds, 60);
+return t.minutes + 'm ' + t.seconds + 's';

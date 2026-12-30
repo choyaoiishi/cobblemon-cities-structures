@@ -1,0 +1,25 @@
+t.item = q.player.main_held_item;
+
+v.item = 0;
+
+v.item.count = t.item.count();
+
+t.id = q.to_string(t.item.item());
+
+v.item.name = q.replace( q.replace(t.id, 'cobblemon:', ''), '_', ' ');
+
+v.item.time_need = v.item.count * 5;
+
+t.results = 0;
+t.results.red = 'Poke';
+t.results.yellow = 'Citrine';
+t.results.green = 'Verdant';
+t.results.blue = 'Azure';
+t.results.pink = 'Roseate';
+t.results.black = 'Slate';
+t.results.white = 'Premier';
+
+t.ball_name = q.get_variable(t.results, q.replace(v.item.name, ' apricorn', ''));
+
+v.item.result_name = t.ball_name + ' Ball';
+v.item.result_id = q.to_lower('cobblemon:' + t.ball_name + '_ball');

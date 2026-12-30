@@ -22,7 +22,7 @@
     {
       "type": "set_variables",
       "variableValues": {
-        "npc_render_scale": "0.95"
+        "npc_box_scale": "0.95"
       }
     }
   ],

@@ -1,0 +1,32 @@
+'rating logic';
+t.caught_pct = math.floor(v.pokedex.dex_caught_percent(v.dex_region));
+t.rating_tier = math.floor(t.caught_pct / 10) * 10;
+
+t.current_text = q.get_variable(v.texts, 't_' + t.rating_tier);
+
+v.var_name = 'last_reward';
+t.last_reward = q.run_script('ccs:get_npc_variable');
+
+v.msg = 'rating_tier:' + t.rating_tier + ' current_text:' + t.current_text + ' last_reward:' + t.last_reward;
+q.run_script('ccs:print');
+
+t.check_tier = 10;
+t.found_reward = 0;
+
+loop(10, {
+	t.found_reward == 0 && t.check_tier <= t.rating_tier ? {
+		t.check_tier > t.last_reward ? {
+			t.tier_reward = q.get_variable(v.rewards, 't_' + t.check_tier);
+			!q.is_blank(t.tier_reward.reward) ? {
+				v.reward_type = t.tier_reward.reward_type;
+				v.reward = t.tier_reward.reward;
+				v.reward_text = t.tier_reward.reward_text;
+				v.last_reward = t.check_tier;
+				t.found_reward = 1;
+			};
+		};
+	};
+	t.check_tier = t.check_tier + 10;
+});
+
+return t.current_text; 

@@ -104,8 +104,12 @@ loop(1024, {
                 };
             };
 
-
             t.props = t.pokemon + t.iv_ev + t.constants + ' level=' + t.level;
+
+            ! q.is_included(t.pokemon, 'moves=') ? {
+                'dont have custom moves';
+                t.props = t.props + ' moveset_builders=ccs:trainer';
+            };
             
             v.msg = 'pokemon:' + t.props;
             q.run_script('ccs:print');

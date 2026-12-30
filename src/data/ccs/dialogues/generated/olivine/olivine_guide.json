@@ -54,14 +54,6 @@
             ]
           },
           {
-            "text": "Map",
-            "value": "map",
-            "action": [
-              "q.dialogue.close();",
-              "q.npc.run_dialogue(q.player, 'ccs:olivine_give_map');"
-            ]
-          },
-          {
             "text": "Nothing",
             "value": "nothing",
             "action": [

@@ -14,7 +14,7 @@
         ],
         "reward": [
             "item",
-            "cobblemon:poke_rod[custom_name=\\'\"Good Rod\"\\',lore=[\\'{\"text\":\"A new, good-quality fishing rod.\",\"color\":\"gray\"}\\'],enchantments={levels:{\"lure\":2}},rarity=\"rare\"]",
+            "cobblemon:great_rod[custom_name=\\'\"Good Rod\"\\',lore=[\\'{\"text\":\"A new, good-quality fishing rod.\",\"color\":\"gray\"}\\'],enchantments={levels:{\"lure\":2}},rarity=\"rare\"]",
             "Take this and fish, young one!",
             "Fishing is a way of life! From the seas to rivers, go out and land the big one, young one!"
         ]

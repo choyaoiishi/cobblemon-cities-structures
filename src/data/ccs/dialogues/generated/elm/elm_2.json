@@ -63,7 +63,7 @@
       "id": "line_6",
       "speaker": "npc",
       "lines": [
-        "Your Pok\u00e9mon seem to really like you, so why don't you...take the Pok\u00e9mon Gym challenge?"
+        "Oh, that gives me an idea! Could you also fill out Johto Pok\u00e9dex as you travel?"
       ],
       "input": [
         "q.dialogue.set_page('line_7');"
@@ -73,7 +73,7 @@
       "id": "line_7",
       "speaker": "npc",
       "lines": [
-        "If you manage to defeat all the Gym Leaders, you'll eventually challenge the Pok\u00e9mon League Champion!"
+        "Recording the Pok\u00e9mon around here would be a huge help for my research too."
       ],
       "input": [
         "q.dialogue.set_page('line_8');"
@@ -83,7 +83,7 @@
       "id": "line_8",
       "speaker": "npc",
       "lines": [
-        "...Or not! Ha ha!"
+        "Your Pok\u00e9mon seem to really like you, so why don't you...take the Pok\u00e9mon Gym challenge?"
       ],
       "input": [
         "q.dialogue.set_page('line_9');"
@@ -91,6 +91,26 @@
     },
     {
       "id": "line_9",
+      "speaker": "npc",
+      "lines": [
+        "If you manage to defeat all the Gym Leaders, you'll eventually challenge the Pok\u00e9mon League Champion!"
+      ],
+      "input": [
+        "q.dialogue.set_page('line_10');"
+      ]
+    },
+    {
+      "id": "line_10",
+      "speaker": "npc",
+      "lines": [
+        "...Or not! Ha ha!"
+      ],
+      "input": [
+        "q.dialogue.set_page('line_11');"
+      ]
+    },
+    {
+      "id": "line_11",
       "speaker": "npc",
       "lines": [
         "Becoming the Champion is not at all easy, but you can certainly challenge Violet City's Gym."

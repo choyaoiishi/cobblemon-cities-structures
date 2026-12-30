@@ -2,8 +2,8 @@
     "values": [
         "ccs:cerulean",
         "ccs:ss_anne",
-        "ccs:cianwood",
-        "ccs:olivine",
+        "ccs:johto/cianwood",
+        "ccs:johto/olivine",
         {
             "id": "bca:village/water_large",
             "required": false

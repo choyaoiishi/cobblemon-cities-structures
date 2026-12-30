@@ -8,29 +8,71 @@ output_dir = base_dir / ".." / "advancement"
 namespace = "ccs"
 
 
+def make_structure_criterion(structure_id):
+    # build location check for one structure
+    return {
+        "trigger": "minecraft:location",
+        "conditions": {
+            "player": [
+                {
+                    "condition": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "location": {
+                            "structures": structure_id
+                        }
+                    }
+                }
+            ]
+        }
+    }
+
+
+def make_impossible_criterion():
+    # build manual trigger criterion
+    return {
+        "trigger": "minecraft:impossible"
+    }
+
+
+def make_key_from_name(raw_name, used_keys, title_case=False):
+    # strip namespace and region prefix for keys
+    cleaned = raw_name.split(":")[-1]
+    if cleaned.startswith("johto/"):
+        cleaned = cleaned[len("johto/"):]
+    cleaned = cleaned.replace("/", "_")
+    base_key = cleaned.replace("_", " ").title().replace(" ", "") if title_case else cleaned
+    key = base_key
+    count = 2
+    while key in used_keys:
+        key = f"{base_key}_{count}"
+        count += 1
+    used_keys.add(key)
+    return key
+
+
+def build_icon(icon_cfg):
+    # support item id string or full icon object
+    if isinstance(icon_cfg, dict):
+        return icon_cfg
+    return {"id": icon_cfg or "cobblemon:poke_ball"}
+
+
 def process_advancement_item(adv_id, cfg, relative_folder=Path(""), previous_adv_id=None):
-    # handle hidden record advancement without display
+    # handle hidden record without display
     if isinstance(cfg, dict) and cfg.get("hidden_record"):
         criteria_key = cfg.get("criteria_key", "impossible")
-        criteria = cfg.get("criteria")
-        # fall back to impossible trigger if no criteria given
-        if not criteria:
-            criteria = {
-                criteria_key: {
-                    "trigger": "minecraft:impossible"
-                }
-            }
-
+        criteria = cfg.get("criteria") or {
+            criteria_key: make_impossible_criterion()
+        }
         requirements = cfg.get("requirements", [[k] for k in criteria.keys()])
         advancement_json = {
             "criteria": criteria,
             "requirements": requirements,
             "sends_telemetry_event": False
         }
-
         if "rewards" in cfg:
             advancement_json["rewards"] = cfg["rewards"]
-
         if "parent" in cfg:
             advancement_json["parent"] = cfg["parent"]
 
@@ -41,65 +83,67 @@ def process_advancement_item(adv_id, cfg, relative_folder=Path(""), previous_adv
 
     criteria = {}
     requirements = None
+    used_keys = set()
 
-    # handle any_of or condition shorthand
-    if "any_of" in cfg:
+    # detect any structure using or logic
+    if "any_structure" in cfg:
+        keys = []
+        for struct_id in cfg["any_structure"]:
+            key = make_key_from_name(struct_id, used_keys)
+            criteria[key] = make_structure_criterion(struct_id)
+            keys.append(key)
+        requirements = [keys]
+
+    # detect all structures using and logic and title case keys
+    elif "all_structures" in cfg:
+        keys = []
+        for struct_id in cfg["all_structures"]:
+            key = make_key_from_name(struct_id, used_keys, title_case=True)
+            criteria[key] = make_structure_criterion(struct_id)
+            keys.append(key)
+        requirements = [[k] for k in keys]
+
+    # detect any manual entry using or logic
+    elif "any_impossible" in cfg:
+        keys = []
+        for name in cfg["any_impossible"]:
+            key = make_key_from_name(name, used_keys, title_case=True)
+            criteria[key] = make_impossible_criterion()
+            keys.append(key)
+        requirements = [keys]
+
+    # detect all manual entries using and logic and title case keys
+    elif "all_impossible" in cfg:
+        keys = []
+        for name in cfg["all_impossible"]:
+            key = make_key_from_name(name, used_keys, title_case=True)
+            criteria[key] = make_impossible_criterion()
+            keys.append(key)
+        requirements = [[k] for k in keys]
+
+    # keep any_of support
+    elif "any_of" in cfg:
         or_keys = []
         for idx, item in enumerate(cfg["any_of"]):
             crit_id = item.get("id", f"condition_{idx}")
             if "structure" in item:
-                criteria[crit_id] = {
-                    "trigger": "minecraft:location",
-                    "conditions": {
-                        "player": [
-                            {
-                                "condition": "minecraft:entity_properties",
-                                "entity": "this",
-                                "predicate": {
-                                    "location": {
-                                        "structures": item["structure"]
-                                    }
-                                }
-                            }
-                        ]
-                    }
-                }
+                criteria[crit_id] = make_structure_criterion(item["structure"])
             elif "trigger" in item:
                 criteria[crit_id] = {"trigger": item["trigger"]}
             or_keys.append(crit_id)
-
         requirements = [or_keys]
 
-    # handle single structure shorthand
+    # single structure shorthand
     elif "structure" in cfg:
         criteria = {
-            "entered_structure": {
-                "trigger": "minecraft:location",
-                "conditions": {
-                    "player": [
-                        {
-                            "condition": "minecraft:entity_properties",
-                            "entity": "this",
-                            "predicate": {
-                                "location": {
-                                    "structures": cfg["structure"]
-                                }
-                            }
-                        }
-                    ]
-                }
-            }
+            "entered_structure": make_structure_criterion(cfg["structure"])
         }
 
-    # fallback to provided criteria or impossible trigger
+    # fallback criteria
     else:
-        criteria = cfg.get("criteria")
-        if not criteria:
-            criteria = {
-                "manual_trigger": {
-                    "trigger": "minecraft:impossible"
-                }
-            }
+        criteria = cfg.get("criteria") or {
+            "manual_trigger": make_impossible_criterion()
+        }
 
     if not requirements:
         requirements = cfg.get("requirements", [[k] for k in criteria.keys()])
@@ -108,7 +152,7 @@ def process_advancement_item(adv_id, cfg, relative_folder=Path(""), previous_adv
         "announce_to_chat": cfg.get("announce_to_chat", True),
         "show_toast": cfg.get("show_toast", True),
         "hidden": cfg.get("hidden", False),
-        "icon": {"id": cfg.get("icon", "cobblemon:poke_ball")},
+        "icon": build_icon(cfg.get("icon")),
         "title": {"text": cfg.get("title", "")},
         "description": {"text": cfg.get("desc", "")},
     }
@@ -127,7 +171,7 @@ def process_advancement_item(adv_id, cfg, relative_folder=Path(""), previous_adv
     if "rewards" in cfg:
         advancement_json["rewards"] = cfg["rewards"]
 
-    # handle parent reference
+    # set parent path
     if "parent" in cfg:
         parent_val = cfg["parent"]
         if parent_val.startswith("~"):
@@ -154,7 +198,7 @@ def process_advancement_item(adv_id, cfg, relative_folder=Path(""), previous_adv
 def parse_node(node_dict, current_dir=Path("")):
     last_adv_id = None
     for key, value in node_dict.items():
-        # check if node is an advancement or a folder
+        # check if item is advancement or folder
         is_advancement = isinstance(value, dict) and any(
             k in value for k in [
                 "title",
@@ -165,6 +209,10 @@ def parse_node(node_dict, current_dir=Path("")):
                 "parent",
                 "rewards",
                 "structure",
+                "any_structure",
+                "all_structures",
+                "any_impossible",
+                "all_impossible",
                 "any_of",
                 "hidden_record",
             ]
@@ -189,7 +237,7 @@ def build_advancements():
     data = json.loads(src_path.read_text(encoding="utf-8"))
     parse_node(data, current_dir=Path(""))
 
-    print("advancement files generated with hidden record support")
+    print("advancement files generated")
 
 
 if __name__ == "__main__":

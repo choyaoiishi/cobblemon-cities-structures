@@ -4,7 +4,7 @@
   "variations": [
     {
       "aspects": [],
-      "poser": "cobblemon:standard",
+      "poser": "ccs:japan",
       "model": "cobblemon:steve.geo",
       "texture": "ccs:textures/npcs/baked/leader/erika_var_0.png"
     }

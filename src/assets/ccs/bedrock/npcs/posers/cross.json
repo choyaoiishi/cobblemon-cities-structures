@@ -1,0 +1,65 @@
+{
+	"animations": {
+		"lose": "q.bedrock_primary('npc', 'cross_no', q.curve('symmetrical_wide'))",
+		"punch_left": "q.primary_animation(q.punch('head', 'body', 'arm_left', 'arm_right', false), q.curve('symmetrical_wide'), q.exclude_labels('look'))",
+		"punch_right": "q.primary_animation(q.punch('head', 'body', 'arm_right', 'arm_left', true), q.curve('symmetrical_wide'), q.exclude_labels('look'))",
+		"recall": "q.bedrock_primary('trainer_generic', 'return', q.curve('symmetrical_wide'), q.exclude_labels('look'))",
+		"send_out": "q.bedrock_primary('npc', 'gentle_send_out', q.curve('symmetrical'), q.exclude_labels('look'))",
+		"win": "q.bedrock_primary('npc', 'cross_yes', q.curve('symmetrical_wide'))"
+	},
+	"portraitScale": 2.3,
+	"portraitTranslation": [
+		0.0,
+		1.1,
+		0.0
+	],
+	"poses": {
+		"battle-standing": {
+			"animations": [
+				"q.look('head')",
+				"q.bedrock('trainer_generic', 'idle_battle')"
+			],
+			"condition": "q.in_battle() == true",
+			"poseTypes": [
+				"STAND",
+				"WALK",
+				"FLOAT",
+				"SWIM",
+				"PORTRAIT",
+				"PROFILE"
+			],
+			"quirks": [
+				"q.bedrock_quirk('npc', 'cross_yes')"
+			]
+		},
+		"standing": {
+			"animations": [
+				"q.look('head')",
+				"q.bedrock('trainer_generic', 'idle')"
+			],
+			"condition": "q.in_battle() == false",
+			"poseTypes": [
+				"STAND",
+				"WALK",
+				"FLOAT",
+				"SWIM",
+				"PORTRAIT",
+				"PROFILE"
+			],
+			"quirks": [
+				"q.bedrock_quirk('trainer_generic', 'blink')"
+			]
+		}
+	},
+	"profileScale": 1.0,
+	"profileTranslation": [
+		0.0,
+		-0.5,
+		0.0
+	],
+	"properties": {
+		"item_display_context": "THIRD_PERSON_RIGHT_HAND",
+		"item_left_display_context": "THIRD_PERSON_LEFT_HAND",
+		"item_right_display_context": "THIRD_PERSON_RIGHT_HAND"
+	}
+}

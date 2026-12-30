@@ -1,4 +1,4 @@
-v.loop_count = math.random_integer(1,3);
+v.loop_count = math.random_integer(2,3);
 
 return q.array(
 'eevee', 

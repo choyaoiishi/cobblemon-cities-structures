@@ -1,0 +1,14 @@
+v.var_name = 'working_cooldown';
+v.var_value =  q.player.world.game_time + (q.to_int(v.item.time_need) * 20 * 60);
+
+q.run_script('ccs:set_npc_variable');
+
+v.var_name = 'working_balls';
+v.var_value = v.item.result_id;
+q.run_script('ccs:set_npc_variable');
+
+v.var_name = 'working_count';
+v.var_value = v.item.count;
+q.run_script('ccs:set_npc_variable');
+
+q.run_command('/item modify entity ' + q.player.username() + ' weapon.mainhand {"function": "minecraft:set_count","count": -' + v.item.count + ',"add": true}');

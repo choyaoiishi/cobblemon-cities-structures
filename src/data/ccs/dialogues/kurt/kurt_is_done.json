@@ -1,0 +1,37 @@
+{
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    }
+  },
+  "pages": [
+    {
+      "id": "1",
+      "speaker": "npc",
+      "lines": [
+        "Ah!",
+        "I just finished your Poké Ball. Here!"
+      ],
+      "escapeAction": "q.dialogue.input();",
+      "input": [
+        "q.run_script('ccs:kurt_is_done');",
+        "q.dialogue.set_page('2')"
+      ]
+    },
+    {
+      "id": "2",
+      "speaker": "npc",
+      "lines": [
+        "That turned out great.",
+        "Try catching Pokémon with it."
+      ],
+      "input": [
+        "q.dialogue.close();"
+      ]
+    }
+  ]
+}

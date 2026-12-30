@@ -1,7 +1,11 @@
-t.data = q.player.data(); 
-t.var_id = q.npc.config.dialogue_selection + '__' + v.var_name;
+t.data = q.player.data();
+t.dialogue_id = q.run_script('ccs:get_dialogue_id');
 
-v.msg = t.data[t.var_id];
+t.dialogue_data = t.data[t.dialogue_id];
+
+t.dialogue_data == 0 ? return 0;
+
+v.msg = 'SET ' + t.dialogue_data;
 q.run_script('ccs:print');
 
-return t.data[t.var_id];
+return q.get_variable(t.dialogue_data, v.var_name);

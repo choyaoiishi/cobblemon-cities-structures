@@ -1,0 +1,55 @@
+{
+  "criteria": {
+    "Pewter": {
+      "trigger": "minecraft:impossible"
+    },
+    "Cerulean": {
+      "trigger": "minecraft:impossible"
+    },
+    "Vermilion": {
+      "trigger": "minecraft:impossible"
+    },
+    "Celadon": {
+      "trigger": "minecraft:impossible"
+    },
+    "Fuchsia": {
+      "trigger": "minecraft:impossible"
+    },
+    "Saffron": {
+      "trigger": "minecraft:impossible"
+    },
+    "Cinnabar": {
+      "trigger": "minecraft:impossible"
+    },
+    "Viridian": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false,
+    "icon": {
+      "id": "cobblemon:red_apricorn_seed"
+    },
+    "title": {
+      "text": "Just the Warm Up"
+    },
+    "description": {
+      "text": "Defeat any Kanto gym leader"
+    }
+  },
+  "requirements": [
+    [
+      "Pewter",
+      "Cerulean",
+      "Vermilion",
+      "Celadon",
+      "Fuchsia",
+      "Saffron",
+      "Cinnabar",
+      "Viridian"
+    ]
+  ],
+  "parent": "ccs:kanto/any_city"
+}

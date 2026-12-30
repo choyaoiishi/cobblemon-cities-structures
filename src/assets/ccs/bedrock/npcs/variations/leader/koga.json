@@ -4,7 +4,7 @@
   "variations": [
     {
       "aspects": [],
-      "poser": "cobblemon:standard",
+      "poser": "ccs:cross",
       "model": "cobblemon:steve.geo",
       "texture": "ccs:textures/npcs/baked/leader/koga_var_0.png"
     }

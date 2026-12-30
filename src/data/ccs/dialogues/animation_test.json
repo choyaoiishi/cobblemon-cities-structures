@@ -1,0 +1,67 @@
+{
+  "initializationAction": [
+    "t.next_page = q.player.main_held_item.is_of('minecraft:oak_log') ? 'win' : 0;",
+    "t.next_page = t.next_page == 0 && q.player.main_held_item.is_of('minecraft:oak_wood') ? 'lose' : t.next_page;",
+    "t.next_page = t.next_page == 0 && q.player.main_held_item.is_of('minecraft:stripped_oak_log') ? 'send_out' : t.next_page;",
+    "q.dialogue.set_page(t.next_page);"
+  ],
+  "speakers": {
+    "npc": {
+      "name": {
+        "type": "expression",
+        "expression": "q.npc.name"
+      },
+      "face": "q.npc.face();"
+    }
+  },
+  "pages": [
+    {
+      "id": "win",
+      "speaker": "npc",
+      "lines": [
+        "win"
+      ],
+      "input": {
+        "type": "auto-continue",
+        "delay": 0.1,
+        "allowSkip": false,
+        "action": "q.dialogue.close();"
+      },
+      "clientActions": [
+        "q.face.play_animation('win');"
+      ]
+    },
+    {
+      "id": "lose",
+      "speaker": "npc",
+      "lines": [
+        "lose"
+      ],
+      "input": {
+        "type": "auto-continue",
+        "delay": 0.1,
+        "allowSkip": false,
+        "action": "q.dialogue.close();"
+      },
+      "clientActions": [
+        "q.face.play_animation('lose');"
+      ]
+    },
+    {
+      "id": "send_out",
+      "speaker": "npc",
+      "lines": [
+        "sendout"
+      ],
+      "input": {
+        "type": "auto-continue",
+        "delay": 0.1,
+        "allowSkip": false,
+        "action": "q.dialogue.close();"
+      },
+      "clientActions": [
+        "q.face.play_animation('send_out');"
+      ]
+    }
+  ]
+}

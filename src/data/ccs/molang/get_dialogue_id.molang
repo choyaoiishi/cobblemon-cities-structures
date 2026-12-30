@@ -1,0 +1,1 @@
+return q.replace(q.npc.config.dialogue_selection, 'ccs:', '');

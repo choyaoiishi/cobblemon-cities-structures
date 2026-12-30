@@ -33,7 +33,7 @@
       "id": "line_3",
       "speaker": "npc",
       "lines": [
-        "Don't forget about my research!"
+        "Don't forget about my research, and keep filling out that Pok\u00e9dex!"
       ],
       "input": [
         "q.dialogue.close();"

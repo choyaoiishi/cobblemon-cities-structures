@@ -1,0 +1,28 @@
+[
+    {
+        "processor_type": "lithostitched:apply_random",
+        "mode": "per_piece",
+        "processor_lists": [
+            {
+                "weight": 1,
+                "data": "ccs:billboard/blue"
+            },
+            {
+                "weight": 1,
+                "data": "ccs:billboard/orange"
+            },
+            {
+                "weight": 1,
+                "data": "ccs:billboard/green"
+            }
+        ]
+    },
+    {
+        "processor_type": "lithostitched:block_swap",
+        "blocks": {
+            "minecraft:white_carpet": "minecraft:gray_carpet",
+            "minecraft:smooth_stone": "minecraft:polished_deepslate",
+            "minecraft:smooth_stone_slab": "minecraft:polished_deepslate_slab"
+        }
+    }
+]

@@ -1,7 +1,7 @@
 {
   "initializationAction": [
     "v.min_level=30;",
-    "v.advancement='ccs:johto/leaders/morty';",
+    "v.advancement='ccs:johto/ecruteak/morty';",
     "q.npc.data.advancement=v.advancement;",
     "q.npc.data.trainer_id='leader_morty';",
     "q.npc.data.battle_type = 'single';",

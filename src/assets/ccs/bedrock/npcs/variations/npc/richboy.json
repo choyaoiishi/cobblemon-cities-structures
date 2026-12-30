@@ -4,7 +4,7 @@
   "variations": [
     {
       "aspects": [],
-      "poser": "cobblemon:standard",
+      "poser": "ccs:youngster",
       "model": "cobblemon:steve.geo",
       "texture": "ccs:textures/npcs/baked/npc/richboy_var_0.png"
     }
